@@ -11,12 +11,12 @@ const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const expected = {
   '115-colonial-drive': 19,
   '4005-smallboat-ct': 11,
-  '1106-cherokee-rd-unit-8': 3,
+  '1106-cherokee-rd-unit-8': 9,
   '1824-w-madison': 15,
   '208-sloemer-ave': 0,
   '8008-troutwood-ct': 0
 };
-const fileCounts = { '115-colonial-drive': 19, '4005-smallboat-ct': 11 };
+const fileCounts = { '115-colonial-drive': 19, '4005-smallboat-ct': 11, '1106-cherokee-rd-unit-8': 9 };
 const axePath = process.env.OAKTOWN_AXE_PATH;
 const result = { base, hosted, assets: [], properties: [], accessibility: [], errors: [] };
 
@@ -115,7 +115,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
     }
     assert.deepEqual(result.errors, []);
     assert.ok(result.accessibility.every(scan => !scan.violations.length), 'See recorded axe violations');
-    console.log('PASS: six records, 30 byte-identical imports, 48 ordered image selections, eight responsive language/width pairs.');
+    console.log('PASS: six records, 39 byte-identical imports, 54 ordered image selections, eight responsive language/width pairs.');
   } finally {
     if (process.env.OAKTOWN_REPORT) writeFileSync(process.env.OAKTOWN_REPORT, JSON.stringify(result, null, 2) + '\n');
     await browser.close();

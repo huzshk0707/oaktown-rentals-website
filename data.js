@@ -65,9 +65,15 @@ window.OAKTOWN_DATA = {
       "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1795190282755-JNAICWKW4YP1EI9EPF98/15%2B-%2BColonial%2BDrive%2B-%2BUtility%2BArea%2Band%2BShelving.jpeg"
     ],
     cherokee8: [
-      "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1792672013892-AK3DDJ2L7BDB10QCYPWN/IMG_3991.jpeg",
-      "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1792672014495-NT99GKQ6FM1K2YNA31EU/IMG_3992.jpeg",
-      "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1792672015412-P5E4CINR1CTHE32NSLFW/IMG_3994.jpeg"
+      "/assets/properties/1106-cherokee-rd-unit-8/01.jpg",
+      "/assets/properties/1106-cherokee-rd-unit-8/02.png",
+      "/assets/properties/1106-cherokee-rd-unit-8/03.jpg",
+      "/assets/properties/1106-cherokee-rd-unit-8/04.png",
+      "/assets/properties/1106-cherokee-rd-unit-8/05.jpg",
+      "/assets/properties/1106-cherokee-rd-unit-8/06.jpg",
+      "/assets/properties/1106-cherokee-rd-unit-8/07.png",
+      "/assets/properties/1106-cherokee-rd-unit-8/08.png",
+      "/assets/properties/1106-cherokee-rd-unit-8/09.png"
     ],
     sloemer: [], // Owner originals held pending publication clearance.
     troutwood: [], // Verified front exterior pending; never substitute another home.
