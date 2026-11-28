@@ -1,3 +1,7 @@
+# Final content candidate verified · Ravi released
+
+Tested runtime `b74984e` on PR #29. This evidence checkpoint follows it. The release keeps six rental listings and 54 gallery selections. See [verified content](docs/oaktown-signature/release/CONTENT-RESOLUTION.md) and [the owner checklist](docs/oaktown-signature/release/OWNER-APPROVAL.md). Next: apply the owner’s Afterglow selection, verify the final preview, then merge and confirm production. Main is the development foundation after production verification.
+
 # Release blocker resolution · Ravi
 
 Inquiry copy and photo exclusions complete. Felix Junior recorded Cherokee publication approval and all nine exact Drive uploads are integrated. Six Smallboat edits and eight Sloemer originals remain held. Next: verify the candidate on desktop and mobile and obtain the production hero selection from the [single owner checklist](docs/oaktown-signature/release/OWNER-APPROVAL.md).

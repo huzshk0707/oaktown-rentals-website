@@ -14,3 +14,9 @@ Madison and Sloemer use inquiry wording for current rental terms and availabilit
 The branch removes 14 photo files from the deployable asset tree and keeps the originals at checkpoint `6c6ff47fbe111bdbe1f5f4f5bfb10d06ec0927b5` and in Felix Junior’s branch. Restore individual source bytes and their catalogue entries after clearance. The surviving photos retain their bytes and relative order. The reduced galleries and inquiry wording resolve their earlier publication holds for this candidate. [Felix Junior coordination](https://github.com/huzshk0707/oaktown-rentals-website/pull/28) · [Owner approval checklist](OWNER-APPROVAL.md)
 
 Cherokee uses the approved kitchen JPEG at slot 05 and the exact owner uploads at 07–09. All nine files were checked against the canonical Drive source and decoded. [Cherokee byte manifest](cherokee-media.json) · [Canonical Drive folder](https://drive.google.com/drive/folders/1zYHPqlRQUSF0YnuZFq6_lnjKIczKpa8I).
+
+## Candidate verification
+
+Cloudflare deployed tested runtime `b74984e`. Hosted Chromium verified 14 routes at desktop and phone widths, all six listings, 54 ordered gallery selections, 39 local rental photo hashes and 13 other runtime asset hashes. All 14 excluded asset URLs returned HTTP 404 on the candidate. The 72 axe scans reported zero confirmed violations. Mobile checks used emulated Chromium and verified the light, dark and forced-dark color settings. Syntax, 11 unit and CMS tests, and the browser, Signature, motion, audit and disposable admin checks passed. [Test results and mobile measurements](final-content-checks).
+
+Production returned HTTP 200 and its homepage matched main at `be37dba83e21667d1b5291888153f8d5afaaa823`. Production still serves file mode. The Afterglow decision is the only owner publication decision for this candidate.

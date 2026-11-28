@@ -1,0 +1,22 @@
+> test
+> node --test tests/cms.test.mjs tests/property-cards.test.mjs tests/property-expansion.test.mjs
+
+✔ Access requires a signed, unexpired app token for the right issuer, audience and approved account (97.411584ms)
+✔ draft/save/publish/archive lifecycle, stale writes, duplicate URLs, CSRF, audit trail and private photos (152.920592ms)
+✔ empty database is authoritative and file fallback is explicit only when unconfigured (11.540437ms)
+✔ money never invents a zero or emits NaN for missing/invalid data (21.842492ms)
+✔ only explicit supported availability yields a badge label (0.224311ms)
+✔ image resizing never rewrites private media or lookalike hosts (0.964482ms)
+✔ reusable renderer retains unit identity, CMS escaping, explicit total and language switches (0.782504ms)
+✔ only present structured specifications are displayed; empty gallery is safe (2.139745ms)
+✔ six unique catalogue records and verified new facts (2.177571ms)
+✔ en card and detail output handles unconfirmed terms and photo absence (2.977761ms)
+✔ es card and detail output handles unconfirmed terms and photo absence (2.08236ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 726.742621
