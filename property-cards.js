@@ -40,7 +40,7 @@
     function render(p,index=0,total=1) {
       const language=getLanguage(),images=gallery(data,p);
       const specs=specifications(p,language,t);
-      const action=p.contactOnly?(language==='es'?'Consultar novedades':'Ask for updates'):t('availability');
+      const action=p.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t('availability');
       const icons=[isNumber(p.bedrooms)?bed:'',isNumber(p.bathrooms)?bath:''].filter(Boolean);
       return `<article class="property-card reveal" data-neighborhood="${p.neighborhood||''}" data-property-slug="${p.slug}" data-selected-photo="0">
         <div class="card-media"><a class="property-image-wrap" href="#home/${p.slug}" aria-label="${t('details')}: ${p.name}" data-image-error="${t('photoUnavailable')}">

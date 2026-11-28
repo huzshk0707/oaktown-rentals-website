@@ -1,5 +1,7 @@
 # Release blocker resolution · Ravi
 
+Inquiry copy and photo exclusions complete. Next: verify the candidate on desktop and mobile and obtain the production hero selection from the [single owner checklist](docs/oaktown-signature/release/OWNER-APPROVAL.md).
+
 Ravi claimed PR #29 at 2026-11-28T08:03:33+00:00. Claim expires 2026-11-28T08:33:33+00:00. Verified shared base `6c6ff47`. Next: update inquiry wording and prepare the clearance fallbacks and exact Afterglow comparison.
 
 # Release candidate held for publication evidence

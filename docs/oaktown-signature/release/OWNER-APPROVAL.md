@@ -1,0 +1,3 @@
+# Owner and Leslie publication checklist
+
+- [ ] **Choose the Afterglow homepage photograph.** Confirm that the enhanced image accurately depicts the property and approve it for production, or choose the genuine original, which has recorded reuse permission. Compare the roofline and brick façade, door and window trim, and grounds. The source photos use different framing and lighting. [Original beside enhancement](afterglow-original-vs-enhanced.jpg) · [Full-size genuine original](../phase1b/genuine-afterglow.png) · [Full-size enhanced source](../phase1b/enhanced-afterglow.png) · [Source and ownership record](../phase1b/README.md#asset-provenance-and-approval)

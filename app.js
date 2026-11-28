@@ -199,7 +199,7 @@
   function detailPage(p, startPhoto=0) {
     const image = photo(p,startPhoto);
     const known = n=>typeof n==='number'&&Number.isFinite(n);
-    const action=p.contactOnly?(language==='es'?'Consultar novedades':'Ask for updates'):t('requestShowing');
+    const action=p.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t('requestShowing');
     const cardAction=p.contactOnly?action:t('availability');
     const price=p.hideRent?'':money(p.rent);
     const period=!p.hideRent&&known(p.rent)?t('perMonth'):'';
@@ -531,7 +531,7 @@
     if(!skyHeader)langButton.textContent=language==='en'?'EN / ES':'ES / EN';
     const mobileInquiry=document.getElementById('mobile-inquiry');
     mobileInquiry.href=p?showingUrl(p):'sms:+15025001070';
-    mobileInquiry.textContent=p?.contactOnly?(language==='es'?'Consultar novedades':'Ask for updates'):t(p?'availability':'textUs');
+    mobileInquiry.textContent=p?.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t(p?'availability':'textUs');
     mobileInquiry.parentElement.toggleAttribute('data-contact-only',!!p?.contactOnly);
     if(skyHeader)skyHeader.update(language);
     else closeMenu();

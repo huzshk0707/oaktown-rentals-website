@@ -1,5 +1,7 @@
 # Signature release candidate
 
+[Current content resolution](CONTENT-RESOLUTION.md) and [owner approval checklist](OWNER-APPROVAL.md) supersede the historical publication findings below.
+
 The shared candidate incorporates #33, #34 and #35 through `b145c82`, the light vacation feature #32 through `26b0344`, #26 review evidence through `0b65477` and Felix Junior’s full #28 photography through `e03255d`. The tested website checkpoint is `08d441294c67574f3fde0917922a2baddffb1f6d`. [Combined preview](https://integration-oaktown-signature-oaktown.rentals10.workers.dev/) · [Open release PR #29](https://github.com/huzshk0707/oaktown-rentals-website/pull/29).
 
 Both sides of #32’s coordination logs were retained. #26’s head is in the candidate’s ancestry, with its historic prototype evidence and updated captures. The current prototype and newer runtime were retained when their history differed. The review-only vacation clone now follows the light vacation feature. #27 was previously closed after its head was integrated. #26 and #28 were closed as superseded. #25 was retired after recording its branch, SHA, provider acceptance and recovery in [issue #37](https://github.com/huzshk0707/oaktown-rentals-website/issues/37). All source branches and existing worktrees were preserved.

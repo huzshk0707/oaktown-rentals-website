@@ -1,3 +1,9 @@
+# Final publication decision
+
+- [x] Replace unconfirmed dates and terms with inquiry copy. Keep unverified new photos outside the deployable gallery. [Content decisions](docs/oaktown-signature/release/CONTENT-RESOLUTION.md)
+- [ ] Owner or Leslie selects the production Afterglow photograph. [Approval checklist](docs/oaktown-signature/release/OWNER-APPROVAL.md)
+- [ ] Ravi verifies the approved candidate, publishes PR #29 and checks production before switching the development foundation to main.
+
 # Phase 4B step 2 — Universal public navigation
 
 [Current consolidation and publication decision](docs/oaktown-signature/release/README.md). The six Smallboat draft replacements are now included. Their public rights and condition checks supersede the older draft hold below.

@@ -72,7 +72,7 @@ const base=(process.env.OAKTOWN_BASE_URL||'http://localhost:8787').replace(/\/$/
  check('Spanish static hero copy clears CTA at 320px',()=>assert.ok(space.copy<space.button));
  for(const [slug,heading,term] of [
    ['115-colonial-drive','Un lugar para sentirte en casa','Los inquilinos pagan los servicios públicos'],
-   ['1824-w-madison','Una casa con espacio en el sótano','Contrato de un año'],
+   ['1824-w-madison','Una casa con espacio en el sótano','Consulta con Oaktown el alquiler'],
    ['4005-smallboat-ct','Comodidad en cada rincón','Es necesario confirmar las visitas'],
    ['1106-cherokee-rd-unit-8','Un toque más de encanto','Los inquilinos pagan LG&E']
  ]){

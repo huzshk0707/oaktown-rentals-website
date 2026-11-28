@@ -21,7 +21,7 @@ for(const language of ['en','es']){
   const t=k=>k, localized=(p,k)=>language==='es'&&p[k+'Es']?p[k+'Es']:p[k];
   const renderer=C.create({data:DATA,getLanguage:()=>language,t,localized,imageEl:()=>'<img>',inquiryUrl:()=> 'sms:test'});
   const price=language==='en'?'Ask for pricing':'Consultar precio';
-  const status=language==='en'?'Coming January 2027':'Próximamente en enero de 2027';
+  const status=language==='en'?'Coming soon':'Próximamente';
   const sh=renderer.render(s,4,6),th=renderer.render(tr,5,6);
   assert.ok(sh.includes(price));assert.ok(sh.includes('05 / 06'));
   assert.ok(th.includes(status));assert.ok(!th.includes(price));

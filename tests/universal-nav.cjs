@@ -16,10 +16,10 @@ const routes = {
   'lobster-nirvana': ['/mint-mojo/', '.mint-hero'],
   '404': ['/404.html', '[data-sky-error]'],
   '115-colonial-drive': ['/#home/115-colonial-drive', '.detail-cover-photo', 19],
-  '4005-smallboat-ct': ['/#home/4005-smallboat-ct', '.detail-cover-photo', 17],
-  '1106-cherokee-rd-unit-8': ['/#home/1106-cherokee-rd-unit-8', '.detail-cover-photo', 9],
+  '4005-smallboat-ct': ['/#home/4005-smallboat-ct', '.detail-cover-photo', 11],
+  '1106-cherokee-rd-unit-8': ['/#home/1106-cherokee-rd-unit-8', '.detail-cover-photo', 3],
   '1824-w-madison': ['/#home/1824-w-madison', '.detail-cover-photo', 15],
-  '208-sloemer-ave': ['/#home/208-sloemer-ave', '.detail-cover-photo', 8],
+  '208-sloemer-ave': ['/#home/208-sloemer-ave', '.listing-photo-pending', 0],
   '8008-troutwood-ct': ['/#home/8008-troutwood-ct', '.listing-photo-pending', 0]
 };
 const application = 'https://oaktownrentalsapplication.fillout.com/95';
@@ -79,11 +79,11 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
               await viewer.locator('[data-close-gallery]').click();
               assert.equal(await page.locator('[data-gallery-index="0"]').getAttribute('aria-pressed'), 'true');
             }
-          } else {
+          } else if (name === '8008-troutwood-ct') {
             assert.equal(await page.locator('.details-bar a, #gallery').count(), 0);
             assert.equal(await header.locator('[data-application-link]').isVisible(), false);
           }
-          if (name === '208-sloemer-ave') {
+          if (name === '208-sloemer-ave' || name === '1824-w-madison') {
             assert.match(await page.locator('.details-bar').innerText(), /Ask for pricing/);
             assert.equal(await page.locator('.listing-availability .availability-badge').count(), 0);
           }

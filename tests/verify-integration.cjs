@@ -10,13 +10,13 @@ const hosted = new URL(base).protocol === 'https:';
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const expected = {
   '115-colonial-drive': 19,
-  '4005-smallboat-ct': 17,
-  '1106-cherokee-rd-unit-8': 9,
+  '4005-smallboat-ct': 11,
+  '1106-cherokee-rd-unit-8': 3,
   '1824-w-madison': 15,
-  '208-sloemer-ave': 8,
+  '208-sloemer-ave': 0,
   '8008-troutwood-ct': 0
 };
-const fileCounts = { '115-colonial-drive': 19, '4005-smallboat-ct': 17, '1106-cherokee-rd-unit-8': 6, '208-sloemer-ave': 8 };
+const fileCounts = { '115-colonial-drive': 19, '4005-smallboat-ct': 11 };
 const axePath = process.env.OAKTOWN_AXE_PATH;
 const result = { base, hosted, assets: [], properties: [], accessibility: [], errors: [] };
 
@@ -66,7 +66,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
       await page.locator('.page-intro h1').waitFor();
       const thumbs = page.locator('[data-gallery-index]');
       assert.equal(await thumbs.count(), photos.length, slug);
-      if (!photos.length) assert.equal(await page.locator('#gallery,[data-cover-gallery],.detail-actions .text-link').count(), 0);
+      if (!photos.length) assert.equal(await page.locator('#gallery,[data-cover-gallery]').count(), 0);
       for (const path of local) await verifyAsset(path);
       for (const [index, path] of photos.entries()) {
         const url = new URL(path, base).href.split('?')[0];
@@ -82,14 +82,20 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
       const view = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
       view.on('pageerror', error => result.errors.push(error.message));
       await view.addInitScript(lang => localStorage.setItem('oaktown-language', lang), language);
-      for (const route of ['homes', 'home/208-sloemer-ave', 'home/8008-troutwood-ct']) {
+      for (const route of ['homes', 'home/1824-w-madison', 'home/208-sloemer-ave', 'home/8008-troutwood-ct']) {
         await view.goto(base + '/#' + route);
         await view.locator(route === 'homes' ? '.property-card' : '.page-intro h1').first().waitFor();
         assert.equal(await view.locator('html').getAttribute('lang'), language);
         assert.equal(await view.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, width + ' ' + route);
+        if (route.endsWith('madison') || route.endsWith('sloemer-ave')) {
+          assert.match(await view.locator('.details-bar').innerText(), language === 'en' ? /Ask for pricing/ : /Consultar precio/i);
+          assert.equal(await view.locator('.listing-availability .availability-badge').count(), 0);
+        }
         if (route.endsWith('troutwood-ct')) {
+          assert.equal(await view.locator('.listing-availability .availability-badge').textContent(), language === 'en' ? 'Coming soon' : 'Próximamente');
+          assert.doesNotMatch(await view.locator('.listing-intro-copy').innerText(), /2027/);
           const updates = view.locator('.listing-availability a');
-          assert.equal((await updates.textContent()).trim(), language === 'en' ? 'Ask for updates' : 'Consultar novedades');
+          assert.equal((await updates.textContent()).trim(), language === 'en' ? 'Contact for Updates' : 'Consultar novedades');
           assert.equal(await updates.evaluate(el => getComputedStyle(el).borderRadius), '12px');
           assert.equal(await view.locator('#gallery,.detail-actions a[target=_blank]').count(), 0);
         }
@@ -109,7 +115,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
     }
     assert.deepEqual(result.errors, []);
     assert.ok(result.accessibility.every(scan => !scan.violations.length), 'See recorded axe violations');
-    console.log('PASS: six records, 50 byte-identical imports, 68 ordered image selections, eight responsive language/width pairs.');
+    console.log('PASS: six records, 30 byte-identical imports, 48 ordered image selections, eight responsive language/width pairs.');
   } finally {
     if (process.env.OAKTOWN_REPORT) writeFileSync(process.env.OAKTOWN_REPORT, JSON.stringify(result, null, 2) + '\n');
     await browser.close();

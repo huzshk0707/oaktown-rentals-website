@@ -35,22 +35,16 @@ window.OAKTOWN_DATA = {
       "/assets/properties/115-colonial-drive/19.jpg"
     ],
     smallboat: [
-      "/assets/properties/4005-smallboat-ct/14.jpg",
       "/assets/properties/4005-smallboat-ct/01.jpg",
       "/assets/properties/4005-smallboat-ct/02.jpg",
-      "/assets/properties/4005-smallboat-ct/03.jpg",
-      "/assets/properties/4005-smallboat-ct/15.jpg",
       "/assets/properties/4005-smallboat-ct/04.jpg",
-      "/assets/properties/4005-smallboat-ct/16.jpg",
       "/assets/properties/4005-smallboat-ct/05.jpg",
       "/assets/properties/4005-smallboat-ct/06.jpg",
       "/assets/properties/4005-smallboat-ct/07.jpg",
-      "/assets/properties/4005-smallboat-ct/17.jpg",
       "/assets/properties/4005-smallboat-ct/08.jpg",
       "/assets/properties/4005-smallboat-ct/09.jpg",
       "/assets/properties/4005-smallboat-ct/10.jpg",
       "/assets/properties/4005-smallboat-ct/11.jpg",
-      "/assets/properties/4005-smallboat-ct/12.jpg",
       "/assets/properties/4005-smallboat-ct/13.jpg"
     ],
     madison: [
@@ -71,26 +65,11 @@ window.OAKTOWN_DATA = {
       "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1795190282755-JNAICWKW4YP1EI9EPF98/15%2B-%2BColonial%2BDrive%2B-%2BUtility%2BArea%2Band%2BShelving.jpeg"
     ],
     cherokee8: [
-      "/assets/properties/1106-cherokee-rd-unit-8/01.jpg",
-      "/assets/properties/1106-cherokee-rd-unit-8/02.png",
-      "/assets/properties/1106-cherokee-rd-unit-8/03.jpg",
-      "/assets/properties/1106-cherokee-rd-unit-8/04.png",
-      "/assets/properties/1106-cherokee-rd-unit-8/05.jpg",
-      "/assets/properties/1106-cherokee-rd-unit-8/06.jpg",
       "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1792672013892-AK3DDJ2L7BDB10QCYPWN/IMG_3991.jpeg",
       "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1792672014495-NT99GKQ6FM1K2YNA31EU/IMG_3992.jpeg",
       "https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1792672015412-P5E4CINR1CTHE32NSLFW/IMG_3994.jpeg"
     ],
-    sloemer: [
-      '/assets/properties/208-sloemer-ave/01.jpeg',
-      '/assets/properties/208-sloemer-ave/02.jpeg',
-      '/assets/properties/208-sloemer-ave/03.jpeg',
-      '/assets/properties/208-sloemer-ave/04.jpeg',
-      '/assets/properties/208-sloemer-ave/05.jpeg',
-      '/assets/properties/208-sloemer-ave/06.jpeg',
-      '/assets/properties/208-sloemer-ave/07.jpeg',
-      '/assets/properties/208-sloemer-ave/08.jpeg'
-    ],
+    sloemer: [], // Owner originals held pending publication clearance.
     troutwood: [], // Verified front exterior pending; never substitute another home.
     cudejoe: [
       'https://images.squarespace-cdn.com/content/v1/63e14d1decec832bd1971c00/1675783417395-1GBMGQGOPJZ81AQPED2M/IMG_5886%2B%281%29.jpg',
@@ -173,7 +152,7 @@ window.OAKTOWN_DATA = {
     },
     {
       slug: '1824-w-madison', name: '1824 W Madison', neighborhood: 'Russell', city: 'Louisville, Kentucky',
-      rent: 1100, deposit: 1100, bedrooms: 3, bathrooms: 1, imageKey: 'madison', availability: 'coming_soon',
+      rent: null, deposit: null, bedrooms: 3, bathrooms: 1, imageKey: 'madison',
       label: 'A house with room downstairs', labelEs: 'Una casa con espacio en el sótano',
       summary: 'Three bedrooms, a second living area downstairs, and a deck overlooking a fenced yard.',
       summaryEs: 'Tres dormitorios, una segunda sala en el sótano y una terraza con vistas al patio cercado.',
@@ -181,8 +160,8 @@ window.OAKTOWN_DATA = {
       descriptionEs: ['La planta principal tiene dos dormitorios, un baño completo, cocina, comedor y sala. En el sótano hay un tercer dormitorio, otra sala, lavandería y espacio de almacenamiento.'],
       features: ['Hard-surface floors', 'Fenced backyard', 'Deck', 'Dishwasher'],
       featuresEs: ['Pisos de superficie dura', 'Patio cercado', 'Terraza', 'Lavavajillas'],
-      terms: ['One-year lease', 'Tenants pay utilities and supply the stove and refrigerator', '$60 application fee', 'Approved pets require a photo, $25 monthly per pet and a $150 nonrefundable deposit per pet'],
-      termsEs: ['Contrato de un año', 'El inquilino paga los servicios y aporta la estufa y el refrigerador', 'Solicitud: $60', 'Para cada mascota aprobada se requiere foto, $25 al mes y un depósito no reembolsable de $150'],
+      terms: ['Contact Oaktown for current rent, deposit, fees, lease terms and availability.'],
+      termsEs: ['Consulta con Oaktown el alquiler, el depósito, los cargos, las condiciones del contrato y la disponibilidad actuales.'],
       sourceUrl: 'https://tuba-parsnip-36cr.squarespace.com/1824-w-madison'
     },
     {
@@ -202,11 +181,10 @@ window.OAKTOWN_DATA = {
     {
       slug: '8008-troutwood-ct', name: '8008 Troutwood Ct', neighborhood: 'Fern Creek', city: 'Louisville, KY 40291',
       rent: null, deposit: null, bedrooms: null, bathrooms: null, imageKey: 'troutwood', availability: 'coming_soon',
-      availabilityText: 'Coming January 2027', availabilityTextEs: 'Próximamente en enero de 2027',
       hideRent: true, contactOnly: true,
       label: 'A new addition to the collection', labelEs: 'Una nueva incorporación a la colección',
-      summary: 'Renovations underway. Planned for January 2027; details and availability to be confirmed.',
-      summaryEs: 'Renovaciones en curso. Prevista para enero de 2027; detalles y disponibilidad por confirmar.',
+      summary: 'Renovations underway. Contact Oaktown for updates.',
+      summaryEs: 'Renovaciones en curso. Contacta con Oaktown para conocer las novedades.',
       description: ['This Louisville home is undergoing renovations in preparation for its next residents. Contact Oaktown for updates as the work progresses.'],
       descriptionEs: ['Esta casa en Louisville está en proceso de renovación para sus próximos residentes. Contacta con Oaktown para conocer las novedades.'],
       features: ['Renovations underway'], featuresEs: ['Renovaciones en curso'],
