@@ -1,3 +1,7 @@
+# Final photography integration · Ravi
+
+Ravi took over Felix Junior’s assignment at the owner’s request. Claim 2026-11-29T01:42:27+00:00, expires 2026-11-29T02:12:27+00:00. Base `2d1efaf`. NEXT STEP: reconcile all approved Drive bytes, assess publication clearance and integrate the cleared galleries on this isolated branch.
+
 # Approved production release · Ravi
 
 Ravi claimed PR #29 at 2026-11-29T00:00:25+00:00. Claim expires 2026-11-29T00:30:25+00:00. Verified base `bed3170`. Next: record owner approval of the enhanced Afterglow hero, merge the verified candidate, and check production before moving new work to main.
