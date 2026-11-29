@@ -1,5 +1,7 @@
 # CMS integration and admin acceptance · Ravi
 
+Ravi heartbeat 2026-11-29T00:29:38+00:00. Claim expires 2026-11-29T00:59:38+00:00. Draft PR #39. CMS now preserves approved catalogue fields and photo references. The offline reconciliation planner accounts for draft conflicts. NEXT STEP: verify the guarded SQL and actual public and admin workflows in disposable SQLite and object storage.
+
 Ravi claimed `ravi/cms-integration` at 2026-11-29T00:24:48+00:00. Claim expires 2026-11-29T00:54:48+00:00. Base `2d1efaf`. NEXT STEP: compare the live file catalogue and CMS schemas, then reconcile and verify six listings in an isolated database.
 
 # Approved production release · Ravi

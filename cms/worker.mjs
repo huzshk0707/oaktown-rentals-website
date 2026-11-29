@@ -1,5 +1,5 @@
 import { authenticate } from './auth.mjs';
-import { validateProperty, imageType, fail, MAX_JSON_BYTES, MAX_PHOTO_BYTES } from './model.mjs';
+import { validateProperty, isCataloguePhoto, imageType, fail, MAX_JSON_BYTES, MAX_PHOTO_BYTES } from './model.mjs';
 
 const json = (value, status = 200) => new Response(JSON.stringify(value), { status, headers: { 'Content-Type':'application/json; charset=utf-8', 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff' } });
 const idPattern = /^[a-zA-Z0-9-]{1,100}$/;
@@ -29,8 +29,13 @@ async function getProperty(db, id) {
   const row = await db.prepare('SELECT * FROM properties WHERE id = ?').bind(id).first();
   if (!row) fail('Property not found.',404); return row;
 }
-async function checkPhotos(db, id, photos) {
-  for (const photo of photos) {
+async function checkPhotos(env, id, property, origin) {
+  const { DB: db, ASSETS } = env;
+  for (const photo of property.photos) {
+    if (isCataloguePhoto(photo.url,property.slug)) {
+      const asset = await ASSETS.fetch(new Request(new URL(photo.url,origin),{method:'HEAD'}));
+      if (!asset.ok || !/^image\/(?:jpeg|png|webp)(?:;|$)/i.test(asset.headers.get('Content-Type') || '')) fail('A listing photo is missing from this website release.');
+    }
     if (!photo.url.startsWith('/media/')) continue;
     const media = await db.prepare('SELECT id FROM media WHERE id = ? AND property_id = ?').bind(photo.url.slice(7),id).first();
     if (!media) fail('One of the photos does not belong to this property.');
@@ -42,7 +47,8 @@ async function mutate(db, statement, actor, id, action, now) {
 }
 async function adminAPI(request, env, actor, path) {
   const db = env.DB;
-  if (path === '/api/admin/session' && request.method==='GET') return json({ email:actor, photosEnabled:!!env.PHOTOS });
+  const origin = new URL(request.url).origin;
+  if (path === '/api/admin/session' && request.method==='GET') return json({ email:actor, photosEnabled:!!env.PHOTOS, catalogueMode:catalogueMode(env) });
   if (path === '/api/admin/properties') {
     if (request.method==='GET') {
       const rows = await db.prepare('SELECT * FROM properties ORDER BY updated_at DESC, id').all();
@@ -51,6 +57,7 @@ async function adminAPI(request, env, actor, path) {
     if (request.method==='POST') {
       const property = validateProperty(await readJSON(request));
       if (property.photos.some(p => p.url.startsWith('/media/'))) fail('Save the new property before uploading photos.');
+      await checkPhotos(env,null,property,origin);
       const id = crypto.randomUUID(), now = new Date().toISOString();
       await mutate(db,db.prepare('INSERT INTO properties (id,slug,draft_json,state,created_at,updated_at) VALUES (?,?,?,\'draft\',?,?)').bind(id,property.slug,JSON.stringify(property),now,now),actor,id,'created',now);
       return json(serialize(await getProperty(db,id)),201);
@@ -79,11 +86,11 @@ async function adminAPI(request, env, actor, path) {
       if (!action) {
         const property = validateProperty(input.property);
         if (property.slug!==row.slug) fail('The web address cannot be changed after creation.');
-        await checkPhotos(db,id,property.photos);
+        await checkPhotos(env,id,property,origin);
         statement = db.prepare('UPDATE properties SET draft_json=?,version=version+1,updated_at=? WHERE id=? AND version=?').bind(JSON.stringify(property),now,id,row.version);
       } else if (action==='publish') {
         const property = validateProperty(JSON.parse(row.draft_json),true);
-        await checkPhotos(db,id,property.photos);
+        await checkPhotos(env,id,property,origin);
         statement = db.prepare("UPDATE properties SET published_json=?,state='published',version=version+1,updated_at=?,published_at=? WHERE id=? AND version=?").bind(JSON.stringify(property),now,now,id,row.version);
       } else {
         statement = db.prepare('UPDATE properties SET state=?,published_json=NULL,version=version+1,updated_at=? WHERE id=? AND version=?').bind(action==='archive'?'archived':'draft',now,id,row.version);
@@ -118,6 +125,8 @@ function adminHeaders(response) {
   result.headers.set('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https://images.squarespace-cdn.com blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
   return result;
 }
+const catalogueMode = env => !env.DB || env.PUBLIC_CATALOGUE_SOURCE === 'file' ? 'file' : 'database';
+
 export function createApp({ authorize = authenticate } = {}) {
   return {
     async fetch(request, env) {
@@ -137,8 +146,8 @@ export function createApp({ authorize = authenticate } = {}) {
           return adminHeaders(await env.ASSETS.fetch(request));
         }
         if (path==='/api/properties' && request.method==='GET') {
-          if (!env.DB || env.PUBLIC_CATALOGUE_SOURCE === 'file') return json({mode:'file'});
-          const rows = await env.DB.prepare("SELECT published_json FROM properties WHERE state='published' ORDER BY created_at,id").all();
+          if (catalogueMode(env) === 'file') return json({mode:'file'});
+          const rows = await env.DB.prepare("SELECT published_json FROM properties WHERE state='published' ORDER BY json_extract(published_json, '$.catalogueOrder') IS NULL, json_extract(published_json, '$.catalogueOrder'), created_at,id").all();
           return json({mode:'database',properties:rows.results.map(row=>JSON.parse(row.published_json))});
         }
         const media = path.match(/^\/media\/([a-zA-Z0-9-]+)$/);

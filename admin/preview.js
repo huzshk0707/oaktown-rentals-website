@@ -18,8 +18,9 @@
       return window.parent!==window&&address.origin===window.origin&&address.pathname.startsWith('/admin/')&&location.href.startsWith('about:srcdoc');
     } catch { return false; }
   }
-  function photographURL(value) {
+  function photographURL(value,slug) {
     if(typeof value!=='string')return '';
+    if(/^\/assets\/properties\/[a-z0-9-]+\/[A-Za-z0-9_-]+\.(?:jpe?g|png|webp)$/.test(value)&&value.startsWith('/assets/properties/'+slug+'/'))return value;
     if(/^\/media\/[a-zA-Z0-9-]+$/.test(value))return '/api/admin'+value;
     try {
       const url=new URL(value);
@@ -30,15 +31,17 @@
   function cleanSnapshot(input) {
     if(!input||typeof input!=='object'||Array.isArray(input))throw new Error('Choose a property to preview.');
     const property={slug:'private-preview',imageKey:'private-preview'};
-    for(const key of ['name','city','neighborhood','label','labelEs','summary','summaryEs'])property[key]=escape(typeof input[key]==='string'?input[key].slice(0,key.startsWith('summary')?1000:160):'');
+    for(const key of ['name','city','neighborhood','label','labelEs','summary','summaryEs','availabilityText','availabilityTextEs'])property[key]=escape(typeof input[key]==='string'?input[key].slice(0,key.startsWith('summary')?1000:160):'');
     if(!property.name)property.name='Your property';
     if(!property.label)property.label=property.name;
-    for(const key of ['rent','deposit','bedrooms','bathrooms'])property[key]=typeof input[key]==='number'&&Number.isFinite(input[key])&&input[key]>=0?Math.min(input[key],key==='rent'||key==='deposit'?1000000:100):0;
+    for(const key of ['rent','deposit','bedrooms','bathrooms'])property[key]=typeof input[key]==='number'&&Number.isFinite(input[key])&&input[key]>=0?Math.min(input[key],key==='rent'||key==='deposit'?1000000:100):null;
+    property.contactOnly=input.contactOnly===true;
+    property.hideRent=input.hideRent===true;
     for(const key of ['description','descriptionEs','features','featuresEs','terms','termsEs'])property[key]=Array.isArray(input[key])?input[key].filter(value=>typeof value==='string').slice(0,40).map(value=>escape(value.slice(0,5000))):[];
     property.availability=['available','coming_soon','rented'].includes(input.availability)?input.availability:'unknown';
     property.sourceUrl='';
     try { const source=new URL(input.sourceUrl);if(source.protocol==='https:'&&!source.username&&!source.password&&!source.hash)property.sourceUrl=escape(source.href); } catch {}
-    const photos=(Array.isArray(input.photos)?input.photos:[]).slice(0,20).map(photo=>({url:photographURL(photo?.url),alt:escape(typeof photo?.alt==='string'?photo.alt.slice(0,300):'')})).filter(photo=>photo.url);
+    const photos=(Array.isArray(input.photos)?input.photos:[]).slice(0,20).map(photo=>({url:photographURL(photo?.url,input.slug),alt:escape(typeof photo?.alt==='string'?photo.alt.slice(0,300):'')})).filter(photo=>photo.url);
     return {property,photos};
   }
   function apply(message) {

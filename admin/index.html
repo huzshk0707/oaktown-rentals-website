@@ -16,6 +16,7 @@
   </aside>
   <main id="workspace">
     <header class="workspace-header"><div><h2>Your properties</h2><p>Make a change, check the preview, then publish when you’re ready.</p></div><button id="new-property" class="primary" disabled>+ Add property</button></header>
+    <p id="catalogue-mode" class="notice" hidden>The public site reads the file catalogue. Publishing here updates the CMS snapshot for a future switch.</p>
     <p id="notice" class="notice" role="status" aria-live="polite">Connecting to your properties…</p>
     <details class="usage-guide"><summary>A quick guide to editing</summary><ol><li>Open a property and choose the section you want to change.</li><li><strong>Save draft</strong> keeps your work private. It does not update the website.</li><li><strong>Preview listing</strong> lets you check the result before publishing.</li><li><strong>Publish listing</strong> reviews your changes before updating the website.</li></ol><p>Use <strong>Listing actions</strong> to unpublish or archive a property. Your property stays here for later.</p></details>
     <section id="collection" aria-label="Properties" hidden>
@@ -40,13 +41,19 @@
             <label>Neighborhood<input name="neighborhood" maxlength="160" list="neighborhoods"><datalist id="neighborhoods"><option>St. Matthews</option><option>The Highlands</option><option>Cherokee Triangle</option><option>Okolona</option></datalist></label>
             <label>City<input name="city" maxlength="160" value="Louisville, Kentucky"></label>
             <label>Availability<select name="availability"><option value="unknown">Contact for availability</option><option value="available">Available</option><option value="coming_soon">Coming soon</option><option value="rented">Rented</option></select><small>This is separate from whether the listing is on the website.</small></label>
-            <label>Monthly rent ($)<input name="rent" type="number" min="0" max="1000000" step="0.01" required value="0" inputmode="decimal"></label>
-            <label>Security deposit ($)<input name="deposit" type="number" min="0" max="1000000" step="0.01" required value="0" inputmode="decimal"></label>
-            <label>Bedrooms<input name="bedrooms" type="number" min="0" max="100" step="1" required value="0" inputmode="numeric"></label>
-            <label>Bathrooms<input name="bathrooms" type="number" min="0" max="100" step="0.5" required value="1" inputmode="decimal"></label>
+            <label>Monthly rent ($)<input name="rent" type="number" min="0" max="1000000" step="0.01" inputmode="decimal"><small>Leave blank for inquiry pricing.</small></label>
+            <label>Security deposit ($)<input name="deposit" type="number" min="0" max="1000000" step="0.01" inputmode="decimal"></label>
+            <label>Bedrooms<input name="bedrooms" type="number" min="0" max="100" step="1" inputmode="numeric"></label>
+            <label>Bathrooms<input name="bathrooms" type="number" min="0" max="100" step="0.5" inputmode="decimal"></label>
           </div></fieldset>
           <details id="advanced-settings" class="advanced-settings"><summary>Advanced settings</summary><p>These settings rarely need to change.</p><div class="fields">
             <label>Web address<input name="slug" maxlength="100" pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="115-colonial-drive" autocomplete="off"><small>Created from the address. Permanent after the first save.</small></label>
+            <label>Square footage (optional)<input name="squareFootage" type="number" min="1" max="1000000" step="1" inputmode="numeric"></label>
+            <label>Coming soon label (optional)<input name="availabilityText" maxlength="160"></label>
+            <label>Coming soon label in Spanish (optional)<input name="availabilityTextEs" maxlength="160"></label>
+            <label>Listing actions<select name="contactOnly"><option value="">Showing and application</option><option value="yes">Contact for updates only</option></select></label>
+            <label>Price display<select name="hideRent"><option value="">Show rental terms</option><option value="yes">Hide rent and deposit</option></select></label>
+            <label>Gallery status<select name="photoPending"><option value="">Photo required to publish</option><option value="yes">Photos pending</option></select></label>
             <label>Original listing link (optional)<input name="sourceUrl" type="url" maxlength="2048" placeholder="https://" inputmode="url"></label>
           </div></details>
         </section>
