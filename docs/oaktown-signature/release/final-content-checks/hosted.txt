@@ -1,0 +1,1 @@
+PASS: six records, 39 byte-identical imports, 54 ordered image selections, eight responsive language/width pairs.

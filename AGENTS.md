@@ -62,6 +62,16 @@ scope, approval, draft-only work, merging and deployment.
     task or blocker. This setup's main push is authorized for handoff documents
     only; it does not authorize merging existing feature PRs.
 
+### Signature release
+
+Use `main` as the development foundation after the verified production release of
+[PR #29](https://github.com/huzshk0707/oaktown-rentals-website/pull/29). Start
+isolated feature branches from its current tip. Ravi coordinates release
+verification, Felix owns website design follow-ups and Felix Junior owns photo
+provenance. Preserve the source branches and existing worktrees. Booking staging
+continues separately under [issue #37](https://github.com/huzshk0707/oaktown-rentals-website/issues/37).
+See [release records](docs/oaktown-signature/release/README.md).
+
 ### Where to resume
 
 - `main`'s `HANDOFF.md` is the repository landing snapshot and `TASKS.md` is the

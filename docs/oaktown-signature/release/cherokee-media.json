@@ -1,0 +1,92 @@
+[
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/01.jpg",
+    "driveFileId": "1MithOkCHsnTSAdTUJLhxIDtTfgW9uIRS",
+    "bytes": 120543,
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256": "b32b57ba4561b393dba05e6c5c8312174232663964ff7c355cd8789607affcea"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/02.png",
+    "driveFileId": "19j-Cl7yU7DYL6nMgIeitAMgUJeKaiqML",
+    "bytes": 2010667,
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "sha256": "f7f7626e924d3664f719ae8a30a594138da5a42444036da61e0c607c13bd1e0a"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/03.jpg",
+    "driveFileId": "1FYfQ5yXz6XoPD0ap3MX8sZGlZQsEZTKp",
+    "bytes": 94488,
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256": "dae9f90982aa3e82d83f31ffc7cb50b22c49e4028f956cb4bf432fbae802e969"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/04.png",
+    "driveFileId": "1fH_Ve3zpaSWNvVua_QzLfKuOXT2XYpN9",
+    "bytes": 338713,
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256": "27c75fdff5ab489aaeed2c2a68c562b9115f40b1e82ca511681b9f157a010845"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/05.jpg",
+    "driveFileId": "1Fksvppfg9xmaUcRJPKPm5MG2G4ksNvdc",
+    "bytes": 92957,
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256": "9fe7010ac642936c368273bfe5ceb07ff2574836d7ef1b8e85d60da663a72187"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/06.jpg",
+    "driveFileId": "1gSBBeaHlwZNZ3VgcG-iVVsEXRO3aM0oV",
+    "bytes": 94148,
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256": "ba0def40fc52c0c1bd5946d3786e1675cc415abb4a42ab3d72864be0e0770c6e"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/07.png",
+    "driveFileId": "1AYavHsHEHI-rSw8WBF3DsfKsOZt2XDvv",
+    "bytes": 606999,
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256": "eba12926aa55d9f45ab0d166759f8881782982a044e2990df63f87bd105df62b"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/08.png",
+    "driveFileId": "1_VCSJ8k51t7drjh4SzMu1hVrVx0BGRYZ",
+    "bytes": 669779,
+    "dimensions": [
+      640,
+      480
+    ],
+    "sha256": "a89370e924d49e4f485f33049d2ff172696740ae728320cef4f5b752554b03d5"
+  },
+  {
+    "path": "/assets/properties/1106-cherokee-rd-unit-8/09.png",
+    "driveFileId": "1PfrnHO_JjqgO5101D09Ka9omwllJfO_2",
+    "bytes": 441013,
+    "dimensions": [
+      480,
+      640
+    ],
+    "sha256": "4bbcd7c6151d4084d4795e9e43efb9e85e6bac5d164f0b5c51c4e36677e881e6"
+  }
+]
