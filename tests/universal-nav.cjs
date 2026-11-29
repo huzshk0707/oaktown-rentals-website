@@ -16,10 +16,10 @@ const routes = {
   'lobster-nirvana': ['/mint-mojo/', '.mint-hero'],
   '404': ['/404.html', '[data-sky-error]'],
   '115-colonial-drive': ['/#home/115-colonial-drive', '.detail-cover-photo', 19],
-  '4005-smallboat-ct': ['/#home/4005-smallboat-ct', '.detail-cover-photo', 11],
+  '4005-smallboat-ct': ['/#home/4005-smallboat-ct', '.detail-cover-photo', 13],
   '1106-cherokee-rd-unit-8': ['/#home/1106-cherokee-rd-unit-8', '.detail-cover-photo', 9],
   '1824-w-madison': ['/#home/1824-w-madison', '.detail-cover-photo', 15],
-  '208-sloemer-ave': ['/#home/208-sloemer-ave', '.listing-photo-pending', 0],
+  '208-sloemer-ave': ['/#home/208-sloemer-ave', '.detail-cover-photo', 8],
   '8008-troutwood-ct': ['/#home/8008-troutwood-ct', '.listing-photo-pending', 0]
 };
 const application = 'https://oaktownrentalsapplication.fillout.com/95';

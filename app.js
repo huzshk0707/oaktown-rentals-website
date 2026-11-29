@@ -109,13 +109,14 @@
     if(!src)return '';
     if(alt && DATA.photoAlts?.[src])alt=DATA.photoAlts[src];
     const thumbnail=className==='gallery-thumbnail';
+    const photoSource=(thumbnail && DATA.photoThumbnails?.[src]) || imageUrl(src,thumbnail?300:1200);
     const widths=thumbnail?[100,300,500]:[500,1000,1500,2500];
     const sizes=thumbnail?'(max-width: 600px) 95px, 140px':className==='story-photo'
       ?'100vw'
       :className==='detail-cover-photo'?'(max-width: 850px) calc(100vw - 44px), (max-width: 1328px) calc((100vw - 96px) * .45), 554px'
       :className==='property-image'?'auto, (max-width: 600px) calc(100vw - 44px), (max-width: 850px) 70vw, 38vw':'auto, (max-width: 1328px) calc(100vw - 48px), 1280px';
     const responsive=window.OaktownCards.isSquarespacePhoto(src)?`srcset="${widths.map(w=>imageUrl(src,w)+' '+w+'w').join(', ')}" sizes="${sizes}"`:'';
-    return `<img class="${className}" src="${imageUrl(src,thumbnail?300:1200)}" ${responsive} alt="${alt}" loading="${extra==='eager'?'eager':'lazy'}" decoding="async" ${extra==='eager'?'fetchpriority="high"':''}>`;
+    return `<img class="${className}" src="${photoSource}" ${responsive} alt="${alt}" loading="${extra==='eager'?'eager':'lazy'}" decoding="async" ${extra==='eager'?'fetchpriority="high"':''}>`;
 
   };
   // Use the verified property-specific showing fallback until a public Zillow rental is confirmed.

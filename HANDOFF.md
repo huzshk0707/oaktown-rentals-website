@@ -1,3 +1,7 @@
+# Final photography verification · Ravi
+
+Ravi heartbeat 2026-11-29T01:47:01+00:00, claim expires 2026-11-29T02:17:01+00:00. Draft PR #40. Audited all 104 canonical Drive files and integrated the cleared 64 gallery photos. The 39 tracked broker images remain held in Drive. NEXT STEP: verify requests, hashes, browser behavior and hosted deploy, then merge the cleared scope and check production. [Photo provenance](docs/oaktown-photography/README.md)
+
 # Final photography integration · Ravi
 
 Ravi took over Felix Junior’s assignment at the owner’s request. Claim 2026-11-29T01:42:27+00:00, expires 2026-11-29T02:12:27+00:00. Base `2d1efaf`. NEXT STEP: reconcile all approved Drive bytes, assess publication clearance and integrate the cleared galleries on this isolated branch.
