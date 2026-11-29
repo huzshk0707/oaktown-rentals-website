@@ -141,7 +141,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
           assert.equal(await updates.evaluate(el => getComputedStyle(el).borderRadius), '12px');
           assert.equal(await view.locator('.detail-actions a[target=_blank]').count(), 0);
           assert.equal(await view.locator('#gallery [data-gallery-index]').count(), expected['8008-troutwood-ct']);
-          assert.equal(await view.locator('#listing-photo-history').textContent(), language === 'en' ? 'Gallery photos are from the 2015 listing.' : 'Las fotos de la galería son del anuncio de 2015.');
+          assert.equal(await view.locator('#listing-photo-history').count(), 0);
         }
         if (axePath) {
           if (!await view.evaluate(() => !!window.axe)) await view.addScriptTag({ path: axePath });
