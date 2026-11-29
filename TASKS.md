@@ -1,3 +1,8 @@
+# Gallery marketing order
+
+- [x] Review and arrange the five published galleries and remove the bilingual Troutwood note. [Order and rename map](docs/oaktown-photography/README.md#marketing-gallery-order)
+- [ ] Apply the Drive filenames once authenticated folder access is available.
+
 # Final property photography
 
 - [x] Reconcile all 104 approved Drive files, integrate the 64 cleared rental images and match the existing Afterglow hero and derivatives. [Provenance and preview evidence](docs/oaktown-photography/README.md)

@@ -1,5 +1,6 @@
 # Marketing gallery order follow-up · Felix
 
+Candidate implements the owner’s Troutwood copy change and five gallery sequences. NEXT STEP: complete browser and hosted asset checks. Heartbeat 2026-11-29T02:11:36Z, expires 2026-11-29T02:41:36Z.
 Five exact image sets reviewed and reordered. Troutwood order and files preserved. Bilingual Troutwood note removed. NEXT STEP: verify candidate and live assets. Heartbeat 2026-11-29T02:10:44Z, expires 2026-11-29T02:40:44Z.
 Claimed 2026-11-29T02:09:47Z, expires 2026-11-29T02:39:47Z. Base production 49e2a4c. NEXT STEP: review exact PR #41 photos, plan the order and remove the Troutwood note.
 
