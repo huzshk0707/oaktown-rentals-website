@@ -86,7 +86,7 @@ async function task(fn) {
   finally{lock(false);updateEditorState();}
 }
 function propertyChanges(property,live) {
-  if(!live)return [{label:'Publication',value:'This home is not on the website. Publishing will make this draft visible.'}];
+  if(!live)return [{label:'Publication',value:fileMode?'There is no published CMS snapshot. Publishing will record this draft in the CMS.':'This home is not on the website. Publishing will make this draft visible.'}];
   const changes=[];
   for(const [key,label,format] of [['rent','Monthly rent',money],['deposit','Security deposit',money],['availability','Availability',availability],['bedrooms','Bedrooms',String],['bathrooms','Bathrooms',String]])if(property[key]!==live[key])changes.push({label,value:`${format(live[key])} → ${format(property[key])}`});
   const groups=[['Property details',['name','neighborhood','city','squareFootage','contactOnly','hideRent','availabilityText','availabilityTextEs','photoPending']],['Description',['label','summary','description','features','labelEs','summaryEs','descriptionEs','featuresEs']],['Rental terms',['terms','termsEs']],['Listing link',['sourceUrl']]];
@@ -161,7 +161,7 @@ function openEditor(record,panel='details'){
   if(record)fillFields(record.property);
   form.elements.slug.readOnly=!!record;
   $('#editor-title').textContent=record?record.property.name:'Add a property';
-  $('#editor-hint').textContent=record?.state==='published'?'You are editing a private draft. The website changes only when you publish.':'Start with the details, then add photos and a description. Save your draft at any time.';
+  $('#editor-hint').textContent=record?.state==='published'?(fileMode?'You are editing a private draft. Publishing updates the CMS snapshot.':'You are editing a private draft. The website changes only when you publish.'):'Start with the details, then add photos and a description. Save your draft at any time.';
   $('#archive').hidden=!record||record.state==='archived';$('#unpublish').hidden=!record||record.state!=='published';
   $('#collection').hidden=true;$('#editor').hidden=false;$('#new-property').hidden=true;document.body.classList.add('is-editing');
   dirty=false;renderPhotos();renderQueue();photoStatus();notice();selectPanel(panel);updateEditorState();window.scrollTo({top:0,behavior:'instant'});
@@ -243,7 +243,7 @@ $('#confirm-publish').addEventListener('click',()=>{if(!pendingPublish||busy)ret
   await save(property);current=await send('/properties/'+current.id+'/publish','POST',{version:current.version});pendingPublish=null;$('#publish-dialog').close();openEditor(current,'review');await refresh();notice(fileMode?'Listing published in the CMS. The public site reads the file catalogue.':'Listing published. The website now uses this version.');
 });});
 for(const action of ['archive','unpublish'])$('#'+action).addEventListener('click',()=>task(async()=>{
-  if(!current||!window.confirm(`${action==='archive'?'Archive':'Unpublish'} ${current.property.name}? This removes it from the public website.${dirty?' Unsaved form edits will be discarded.':''}`))return;
+  if(!current||!window.confirm(`${action==='archive'?'Archive':'Unpublish'} ${current.property.name}? ${fileMode?'This changes the CMS publication state.':'This removes it from the public website.'}${dirty?' Unsaved form edits will be discarded.':''}`))return;
   current=await send('/properties/'+current.id+'/'+action,'POST',{version:current.version});dirty=false;await refresh();showCollection();notice(action==='archive'?'Property archived. You can edit and republish it later.':'Listing unpublished and kept as a draft.');
 }));
 photoList.addEventListener('keydown',event=>{const handle=event.target.closest('[data-drag]');if(!handle||busy)return;const from=Number(handle.dataset.drag);const target={ArrowLeft:from-1,ArrowUp:from-1,ArrowRight:from+1,ArrowDown:from+1,Home:0,End:photos.length-1}[event.key];if(target===undefined)return;event.preventDefault();movePhoto(from,Math.max(0,Math.min(photos.length-1,target)),'handle');});
@@ -285,4 +285,4 @@ $('#close-preview').addEventListener('click',()=>$('#preview-dialog').close());
 $('#preview-dialog').addEventListener('close',()=>{previewGeneration++;clearTimeout(previewTimeout);previewProperty=null;previewReady=false;previewRequest=null;$('#preview-frame').srcdoc='';$('#preview-content').textContent='';});
 document.addEventListener('error',event=>{if(event.target instanceof HTMLImageElement)event.target.setAttribute('data-failed','');},true);
 window.addEventListener('beforeunload',event=>{if(dirty||uploadQueue.some(item=>item.status!=='complete')){event.preventDefault();event.returnValue='';}});
-try{const session=await api('/session');photosEnabled=session.photosEnabled;fileMode=session.catalogueMode==='file';$('#catalogue-mode').hidden=!fileMode;$('#account-email').textContent=session.email;await refresh();$('#collection').hidden=false;$('#new-property').disabled=false;notice(photosEnabled?'':'Photo uploads will be available once photo storage is connected.');}catch(error){$('#account-email').textContent='Sign-in required';notice(error.message,true);}
+try{const session=await api('/session');photosEnabled=session.photosEnabled;fileMode=session.catalogueMode==='file';$('#catalogue-mode').hidden=!fileMode;if(fileMode)$('#publish-instructions').textContent='This version will be saved as the published CMS snapshot. The public site currently reads the file catalogue.';$('#account-email').textContent=session.email;await refresh();$('#collection').hidden=false;$('#new-property').disabled=false;notice(photosEnabled?'':'Photo uploads will be available once photo storage is connected.');}catch(error){$('#account-email').textContent='Sign-in required';notice(error.message,true);}

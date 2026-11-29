@@ -1,3 +1,7 @@
+# CMS staging acceptance · Ravi
+
+Heartbeat 2026-11-29T00:44:47+00:00. Claim expires 2026-11-29T01:14:47+00:00. Draft PR #39. Six-listing parity and desktop/mobile workflow passed against disposable CMS data. Local Wrangler D1 applied all six and wrote zero rows on retry. NEXT STEP: finalize the reproducible evidence and production handoff, then verify the draft head.
+
 # CMS integration and admin acceptance · Ravi
 
 Ravi heartbeat 2026-11-29T00:29:38+00:00. Claim expires 2026-11-29T00:59:38+00:00. Draft PR #39. CMS now preserves approved catalogue fields and photo references. The offline reconciliation planner accounts for draft conflicts. NEXT STEP: verify the guarded SQL and actual public and admin workflows in disposable SQLite and object storage.

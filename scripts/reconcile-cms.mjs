@@ -19,7 +19,7 @@ export function candidateCatalogue() {
   const context = { window: {} };
   const source = readFileSync(new URL('../data.js',import.meta.url),'utf8');
   runInNewContext(source,context,{timeout:1000});
-  const { properties, images } = context.window.OAKTOWN_DATA;
+  const { properties, images } = JSON.parse(JSON.stringify(context.window.OAKTOWN_DATA));
   const media = [];
   const records = properties.map((record,catalogueOrder) => {
     const urls = images[record.imageKey];
@@ -104,10 +104,16 @@ export function planReconciliation(exported, approvals={}, now=new Date().toISOS
 export function reconciliationSQL(plan) {
   if(plan.blockers.length) throw new Error('Resolve all conflicts before generating SQL.');
   if(!plan.targets.length) return '';
-  const table = rows => `SELECT ${fields.map(key => `json_extract(value, '$.${key}') AS ${key}`).join(', ')} FROM json_each(${sqlString(JSON.stringify(rows))})`;
+  const field = index => `json_extract(value, '$[${index}]')`;
+  const expressions = fields.map((key,index) =>
+    (key==='draft_json' ? `coalesce(${field(index)}, ${field(fields.indexOf('published_json'))})` : field(index)) + ` AS ${key}`);
+  const table = rows => {
+    const packed = rows.map(row=>fields.map(key=>key==='draft_json' && row.draft_json===row.published_json ? null : row[key]));
+    return `SELECT ${expressions.join(', ')} FROM json_each(${sqlString(JSON.stringify(packed))})`;
+  };
   const columns = fields.join(', ');
   // This is one statement. A changed snapshot makes every write a no-op.
-  return `-- Apply only after export review and separate production authorization.
+  const sql = `-- Apply only after export review and separate production authorization.
 WITH expected AS (${table(plan.snapshot)}),
 candidate AS (${table(plan.targets)}),
 unchanged AS MATERIALIZED (
@@ -121,6 +127,8 @@ ON CONFLICT(slug) DO UPDATE SET
   version=excluded.version, updated_at=excluded.updated_at, published_at=excluded.published_at
 RETURNING slug,version;
 `;
+  if(Buffer.byteLength(sql)>100000) throw new Error('The guarded statement exceeds D1’s 100 KB SQL length limit. Rehearse a bound-parameter application before proceeding.');
+  return sql;
 }
 
 if (process.argv[1] && import.meta.url===pathToFileURL(resolve(process.argv[1])).href) {
