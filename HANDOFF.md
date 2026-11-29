@@ -1,3 +1,7 @@
+# Final photography release evidence · Ravi
+
+Ravi heartbeat 2026-11-29T01:51:34Z, claim expires 2026-11-29T02:21:34Z. PR #40 from `felix-junior/final-photography-integration` to `main`. Local unit, browser, admin, CMS and gallery regressions passed. Hosted runtime `bf8472a` passed SHA-256, gallery order, responsive and accessibility checks. [Photo evidence](docs/oaktown-photography/README.md). The 39 holds and exact source records remain in the manifest. Rollback reference `2d1efaf9e57d11b0b1e6ac3eadaf21db2377afad`. NEXT STEP: merge the verified photography-only PR #40, then run `OAKTOWN_BASE_URL=https://oaktownrentals.com node tests/verify-integration.cjs` against the updated Cloudflare deployment. See PR #40 for the final release record and claim release.
+
 # Final photography verification · Ravi
 
 Ravi heartbeat 2026-11-29T01:47:01+00:00, claim expires 2026-11-29T02:17:01+00:00. Draft PR #40. Audited all 104 canonical Drive files and integrated the cleared 64 gallery photos. The 39 tracked broker images remain held in Drive. NEXT STEP: verify requests, hashes, browser behavior and hosted deploy, then merge the cleared scope and check production. [Photo provenance](docs/oaktown-photography/README.md)

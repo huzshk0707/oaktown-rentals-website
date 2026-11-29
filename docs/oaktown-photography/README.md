@@ -22,3 +22,22 @@ Ravi took over Felix Junior’s assignment on draft PR #40. The photo catalogue 
 ## Optimization
 
 The 64 cleared source photos total 20,246,966 bytes. The 64 full gallery assets total 10,463,091 bytes. Exact existing files are retained. New images use quality-90 WebP where it reduces size, with original composition, aspect ratio and orientation and no upscaling. The 64 lazy-loaded WebP thumbnails total 925,210 bytes and are bounded to 320 × 440 pixels. Property and fullscreen views resolve the full gallery assets. The homepage uses the existing lazy-loaded card leads and loads other images on interaction. No files for the 39 held approvals are included in published asset directories.
+
+The previous catalogue’s 54 full gallery files totalled 17,081,337 bytes, including the measured Squarespace 1200w responses for Madison. The updated 64-file collection is 38.7% smaller in total. With all thumbnails included, the updated collection totals 11,388,301 bytes. These are catalogue totals. Chromium recorded four visible card lead requests on the initial 1440px homepage and zero gallery or thumbnail requests. [Baseline bytes](evidence/baseline-bytes.json) · [Browser request report](evidence/preview-verification.json)
+
+## Hosted preview evidence
+
+Chromium verified runtime `bf8472a36f80b56a64d2e695a6657c5bcf14b3ca` on the [Cloudflare branch preview](https://felix-junior-final-photography-integration-oaktown.rentals10.workers.dev/). All 145 checked responses matched the repository by SHA-256, including 64 full gallery assets, 64 thumbnails and four Afterglow derivatives. The gallery test opened all 64 photographs in order and verified responsive English and Spanish layouts. Local gallery playback tests covered fullscreen, controls and keyboard navigation. [Asset and gallery results](evidence/preview-verification.json)
+
+| Listing | Desktop | Mobile |
+| --- | --- | --- |
+| Colonial | [Gallery](evidence/gallery/desktop-115-colonial-drive.jpg) | [Gallery](evidence/gallery/mobile-115-colonial-drive.jpg) |
+| Smallboat | [Gallery](evidence/gallery/desktop-4005-smallboat-ct.jpg) | [Gallery](evidence/gallery/mobile-4005-smallboat-ct.jpg) |
+| Cherokee #8 | [Gallery](evidence/gallery/desktop-1106-cherokee-rd-unit-8.jpg) | [Gallery](evidence/gallery/mobile-1106-cherokee-rd-unit-8.jpg) |
+| Madison | [Gallery](evidence/gallery/desktop-1824-w-madison.jpg) | [Gallery](evidence/gallery/mobile-1824-w-madison.jpg) |
+| Sloemer | [Gallery](evidence/gallery/desktop-208-sloemer-ave.jpg) | [Gallery](evidence/gallery/mobile-208-sloemer-ave.jpg) |
+| Troutwood | [Photo-pending view](evidence/gallery/desktop-8008-troutwood-ct.jpg) | [Photo-pending view](evidence/gallery/mobile-8008-troutwood-ct.jpg) |
+
+Desktop captures use English at 1440 × 1000. Mobile captures use Spanish at 390 × 844. Browser media emulation covered light, dark and forced-dark mobile color rendering. [Navigation](evidence/navigation-checks.json) · [Homepage accessibility](evidence/homepage-accessibility.json) · [Mobile colors](evidence/mobile-colors.json)
+
+See [PR #40](https://github.com/huzshk0707/oaktown-rentals-website/pull/40) for exact regression results, the release commit and the post-merge production verification. The previous production checkpoint is `2d1efaf9e57d11b0b1e6ac3eadaf21db2377afad`.
