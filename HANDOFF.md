@@ -1,3 +1,7 @@
+# Complete approved property photography · Ravi
+
+Ravi claimed `ravi/complete-approved-photography` at 2026-11-29T01:56:13Z. Claim expires 2026-11-29T02:26:13Z. Base and rollback `a867c7db6a8f980fe177ca1a4c6833b956671c8b`. PR #40 was production-verified at that commit. The owner directed publication of all approved photos and confirmed the previously held photos came from their own property listings. NEXT STEP: release Smallboat 14–17 and Troutwood 01–35 from the exact same canonical Drive files in the approved order, then run browser checks for the 103-image catalogue.
+
 # Final photography release evidence · Ravi
 
 Ravi heartbeat 2026-11-29T01:51:34Z, claim expires 2026-11-29T02:21:34Z. PR #40 from `felix-junior/final-photography-integration` to `main`. Local unit, browser, admin, CMS and gallery regressions passed. Hosted runtime `bf8472a` passed SHA-256, gallery order, responsive and accessibility checks. [Photo evidence](docs/oaktown-photography/README.md). The 39 holds and exact source records remain in the manifest. Rollback reference `2d1efaf9e57d11b0b1e6ac3eadaf21db2377afad`. NEXT STEP: merge the verified photography-only PR #40, then run `OAKTOWN_BASE_URL=https://oaktownrentals.com node tests/verify-integration.cjs` against the updated Cloudflare deployment. See PR #40 for the final release record and claim release.
