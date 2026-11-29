@@ -1,3 +1,7 @@
+# Approved production release · Ravi
+
+Ravi claimed PR #29 at 2026-11-29T00:00:25+00:00. Claim expires 2026-11-29T00:30:25+00:00. Verified base `bed3170`. Next: record owner approval of the enhanced Afterglow hero, merge the verified candidate, and check production before moving new work to main.
+
 # Final content candidate verified · Ravi released
 
 Tested runtime `b74984e` on PR #29. This evidence checkpoint follows it. The release keeps six rental listings and 54 gallery selections. See [verified content](docs/oaktown-signature/release/CONTENT-RESOLUTION.md) and [the owner checklist](docs/oaktown-signature/release/OWNER-APPROVAL.md). Next: apply the owner’s Afterglow selection, verify the final preview, then merge and confirm production. Main is the development foundation after production verification.
