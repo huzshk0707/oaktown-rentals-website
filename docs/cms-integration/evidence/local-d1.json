@@ -1,0 +1,37 @@
+{
+  "engine": "Wrangler D1 local disposable database",
+  "writes": 6,
+  "retryWrites": 0,
+  "rows": [
+    {
+      "slug": "115-colonial-drive",
+      "version": 2,
+      "photos": 19
+    },
+    {
+      "slug": "4005-smallboat-ct",
+      "version": 2,
+      "photos": 11
+    },
+    {
+      "slug": "1106-cherokee-rd-unit-8",
+      "version": 2,
+      "photos": 9
+    },
+    {
+      "slug": "1824-w-madison",
+      "version": 2,
+      "photos": 15
+    },
+    {
+      "slug": "208-sloemer-ave",
+      "version": 1,
+      "photos": 0
+    },
+    {
+      "slug": "8008-troutwood-ct",
+      "version": 1,
+      "photos": 0
+    }
+  ]
+}

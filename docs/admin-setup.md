@@ -1,5 +1,7 @@
 # Property admin — deployment and operating guide
 
+For the current six-listing Signature catalogue, use the [CMS integration report and production procedure](cms-integration/README.md). This guide also records the earlier four-listing setup. Use the conflict-aware planner for current rows.
+
 The public website and `/admin/` are in the same repository and Cloudflare Worker. D1 stores property content; a private R2 bucket stores uploaded photos. Cloudflare Access handles sign-in. The Worker additionally verifies the signed Access JWT (issuer, audience, signature, expiration, app-token type and approved email) on every admin page, asset and API request. There is no local/demo sign-in bypass in the production Worker.
 
 ## Current state

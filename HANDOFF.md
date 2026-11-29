@@ -1,3 +1,9 @@
+# CMS rehearsal complete · Ravi released
+
+Ravi released the claim at 2026-11-29T00:46:54+00:00. Draft [PR #39](https://github.com/huzshk0707/oaktown-rentals-website/pull/39) on `ravi/cms-integration` is based on `2d1efaf`. The latest runtime and browser checkpoint is `1356a21`, followed by the documented evidence checkpoint. The production file catalogue matched the release bytes. Isolated tests verified six listings, 54 ordered selections, 39 local image hashes, private draft protection and the full staff workflow. Local Wrangler D1 applied six records and wrote zero on retry. The custom hostname returns Worker 401 without an Access redirect. Actual D1 rows, dashboard Access coverage and Leslie’s email-code sign-in remain unverified.
+
+**NEXT STEP** The Cloudflare owner provides an authorized read-only D1 export and checks existing Access route coverage. Ravi compares the fresh private export under the [production procedure](docs/cms-integration/PRODUCTION.md) and records decisions before any approved write or source switch. See [audit and desktop/mobile evidence](docs/cms-integration/README.md).
+
 # CMS staging acceptance · Ravi
 
 Heartbeat 2026-11-29T00:44:47+00:00. Claim expires 2026-11-29T01:14:47+00:00. Draft PR #39. Six-listing parity and desktop/mobile workflow passed against disposable CMS data. Local Wrangler D1 applied all six and wrote zero rows on retry. NEXT STEP: finalize the reproducible evidence and production handoff, then verify the draft head.

@@ -1,0 +1,25 @@
+{
+  "source": "Disposable SQLite and in-memory photo bucket. Legacy seed fixture.",
+  "catalogueSha256": "786bf8d5ee93be745308be7469f4bf3c919f5631c2ac2393de5cf307cd5a8898",
+  "parity": {
+    "listings": 6,
+    "orderedGallerySelections": 54,
+    "localMediaHashes": 39,
+    "renderedParity": [
+      "1440px English",
+      "390px Spanish"
+    ]
+  },
+  "workflow": [
+    "create",
+    "private upload and reorder",
+    "set primary photo",
+    "private preview",
+    "publish",
+    "edit rent, deposit and availability",
+    "draft isolation",
+    "archive",
+    "republish",
+    "public detail checked"
+  ]
+}

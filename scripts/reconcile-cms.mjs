@@ -98,7 +98,7 @@ export function planReconciliation(exported, approvals={}, now=new Date().toISOS
   for (const item of extras) {
     if(item.state==='published') blockers.push({slug:item.slug,reason:'This additional CMS listing is published. Reconcile it separately before switching sources.'});
   }
-  return {catalogueSha256,media,changes,extras,blockers,expectedWrites:targets.length,snapshot,targets};
+  return {catalogueSha256,media,changes,extras,blockers,expectedWrites:targets.length,candidate:records,snapshot,targets};
 }
 
 export function reconciliationSQL(plan) {
@@ -138,7 +138,8 @@ if (process.argv[1] && import.meta.url===pathToFileURL(resolve(process.argv[1]))
   mkdirSync(outputPath,{recursive:true,mode:0o700});
   rmSync(sqlPath,{force:true});
   const plan = planReconciliation(JSON.parse(readFileSync(exportPath,'utf8')),approvalsPath?JSON.parse(readFileSync(approvalsPath,'utf8')):{});
-  const {snapshot,targets,...report} = plan;
+  const {candidate,snapshot,targets,...report} = plan;
+  writeFileSync(resolve(outputPath,'candidate.json'),JSON.stringify(candidate,null,2)+'\n',{mode:0o600});
   writeFileSync(resolve(outputPath,'plan.json'),JSON.stringify(report,null,2)+'\n',{mode:0o600});
   if(!plan.blockers.length && plan.expectedWrites) writeFileSync(sqlPath,reconciliationSQL(plan),{mode:0o600});
   console.log(`${plan.changes.length} planned or retained, ${plan.blockers.length} blocked. Review ${resolve(outputPath,'plan.json')}.`);

@@ -1,3 +1,11 @@
+# CMS integration and admin acceptance
+
+- [x] Verify the live Signature file catalogue and rehearse the exact six records in isolated CMS storage. [Draft PR #39](https://github.com/huzshk0707/oaktown-rentals-website/pull/39)
+- [x] Verify EN/ES render and gallery parity, Leslie’s desktop and mobile workflow, private draft preservation and the guarded reconciliation.
+- [x] Diagnose the public custom-domain admin response and record the migration and rollback procedure. [CMS report](docs/cms-integration/README.md)
+- [ ] Review a fresh authorized D1 export and current Access route configuration. Leslie completes a real email-code sign-in. [Production procedure](docs/cms-integration/PRODUCTION.md)
+- [ ] After explicit approval, apply the reviewed reconciliation and switch the live catalogue source.
+
 # Final publication decision
 
 - [x] Replace unconfirmed dates and terms with inquiry copy. Keep unverified new photos outside the deployable gallery. [Content decisions](docs/oaktown-signature/release/CONTENT-RESOLUTION.md)

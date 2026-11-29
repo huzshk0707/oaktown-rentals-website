@@ -17,7 +17,7 @@ The table compares the live approved file catalogue with the repository’s hist
 
 The candidate reads the six live entries in order and preserves the addresses, neighborhoods, English and Spanish descriptions, features, rental terms, original listing links and gallery URLs. The public renderer generates the verified property-specific SMS destinations and uses the existing canonical application URL. Troutwood uses the update inquiry and hides application actions. The 54 selections include 39 exact repository files and 15 existing Madison CDN URLs. The 14 held Smallboat and Sloemer files remain excluded. Existing file photos keep the renderer’s localized default alternative text until staff add a caption. Newly uploaded R2 photos require captions, remain tied to their listing and stay private until published.
 
-The original `INSERT OR IGNORE` seed is unsuitable for reconciliation. The planner compares each existing row with the candidate. A differing row requires approval of its exact fingerprint. It retains row IDs and timestamps used by the admin, preserves an existing distinct draft byte-for-byte, and protects unrelated archived and draft rows. Additional published rows block the cutover plan. One atomic statement checks the entire export immediately before writing and returns zero rows if it is stale. The importer stores explicit public order without a schema migration. A genuine private draft should be reviewed against the new published snapshot before Leslie publishes it.
+The original `INSERT OR IGNORE` seed is unsuitable for reconciliation. The planner compares each existing row with the candidate. A differing row requires approval of its exact fingerprint. It retains row IDs and creation timestamps, increments the version of each updated row, preserves an existing distinct draft byte-for-byte, and protects unrelated archived and draft rows. Additional published rows block the cutover plan. One atomic statement checks the entire export immediately before writing and returns zero rows if it is stale. The importer stores explicit public order without a schema migration. A genuine private draft should be reviewed against the new published snapshot before Leslie publishes it.
 
 ## Admin authentication
 
@@ -30,3 +30,17 @@ After separately approved Access changes, an anonymous browser visit to the cust
 ## Acceptance and production boundary
 
 The draft’s compatibility code leaves the production configuration in file mode. The admin displays the active source and labels a published snapshot as “Published in CMS” while the public site reads the file. Backend compatibility and workflow evidence use the existing disposable test harness and a local Wrangler D1 rehearsal. Production migration requires a fresh authorized export, inventory reconciliation, backup review, staff sign-in and explicit cutover approval. [Production procedure and rollback](PRODUCTION.md)
+
+## Verification and evidence
+
+- `npm run check` and `npm test` passed on Node 24. The 13 tests cover JWT enforcement, same-origin writes, private media and draft isolation, six-listing reconciliation, preserved private and archived rows, stale-export rejection and idempotent retry.
+- `npm run test:cms-acceptance` ran against the real Worker routes with disposable SQLite and an in-memory photo bucket. Chromium compared 1440px English and 390px Spanish collection and detail views in both modes. All 54 photos loaded in order, with 39 exact local image hashes and matching localized gallery alternative text. The source switch preserved listing text, price and availability, showing and apply actions and the photo-pending states.
+- The acceptance workflow added a test property, uploaded and reordered two photos, selected the primary photo, previewed it, published, edited rent, deposit and availability, and saved the edits privately before publishing them. Archiving removed the public record and its photos. Republishing restored the result. No staff account or production records were used.
+- Local Wrangler applied the same guarded statement to isolated D1. Six rows were written once, and retry wrote zero. [Local D1 result](evidence/local-d1.json)
+- The existing admin, photo ordering, browser, design, Signature, collection, gallery, browsing, audit, refinement, shared-header and Mint Mojo suites passed. The live file-mode audit checked six routes, 54 selections and 39 photo hashes. [Regression transcripts](evidence/regressions.txt) · [Live audit result](evidence/live-file-audit.json) · [Rehearsal result](evidence/result.json)
+
+| Desktop | Mobile |
+| --- | --- |
+| [Six-listing admin collection](evidence/desktop-admin-six-listings.jpg) | [Reorder and set the primary photo](evidence/mobile-admin-reorder.jpg) |
+| [Review saved private changes](evidence/desktop-review-private-changes.jpg) | [Private listing preview](evidence/mobile-private-preview.jpg) |
+| [Published test listing](evidence/desktop-published-rehearsal.jpg) | |

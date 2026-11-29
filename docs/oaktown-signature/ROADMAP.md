@@ -8,7 +8,7 @@
 | Felix | Finish lower property detail sections. Redesign the dedicated Lobster Nirvana experience. |
 | Felix | Add the premium bilingual homepage FAQ in [issue #36](https://github.com/huzshk0707/oaktown-rentals-website/issues/36). Review existing FAQ, Community and Contact pages. |
 | Felix | Complete website-wide micro-interaction polish after the page work. |
-| Ravi | Rehearse CMS migration on isolated staging. Production currently serves the file catalogue. |
+| Ravi | CMS reconciliation rehearsal completed in draft PR #39. Review the live D1 export and Leslie’s sign-in before any approved source switch. [CMS report](../cms-integration/README.md) |
 | Booking team and owner | Complete isolated booking staging acceptance under [issue #37](https://github.com/huzshk0707/oaktown-rentals-website/issues/37). |
 | Ravi and owner | Complete final content, accessibility and performance review and resolve the publication holds. |
 
