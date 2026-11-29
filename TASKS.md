@@ -1,8 +1,8 @@
 # Final publication decision
 
 - [x] Replace unconfirmed dates and terms with inquiry copy. Keep unverified new photos outside the deployable gallery. [Content decisions](docs/oaktown-signature/release/CONTENT-RESOLUTION.md)
-- [ ] Owner or Leslie selects the production Afterglow photograph. [Approval checklist](docs/oaktown-signature/release/OWNER-APPROVAL.md)
-- [ ] Ravi verifies the approved candidate, publishes PR #29 and checks production before switching the development foundation to main.
+- [x] Owner confirmed the enhanced Afterglow hero and authorized publication. [Approval checklist](docs/oaktown-signature/release/OWNER-APPROVAL.md)
+- [x] Ravi verified the approved candidate for release. See [PR #29](https://github.com/huzshk0707/oaktown-rentals-website/pull/29) for the merge, production verification and rollback checkpoint.
 
 # Phase 4B step 2 — Universal public navigation
 
