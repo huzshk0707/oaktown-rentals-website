@@ -708,7 +708,7 @@
         ]
       },
       "approvedGalleryPosition": 2,
-      "publishedGalleryPosition": 1
+      "publishedGalleryPosition": 2
     },
     {
       "property": "4005-smallboat-ct",
@@ -743,7 +743,7 @@
         ]
       },
       "approvedGalleryPosition": 3,
-      "publishedGalleryPosition": 2
+      "publishedGalleryPosition": 3
     },
     {
       "property": "4005-smallboat-ct",
@@ -778,7 +778,7 @@
         ]
       },
       "approvedGalleryPosition": 4,
-      "publishedGalleryPosition": 3
+      "publishedGalleryPosition": 4
     },
     {
       "property": "4005-smallboat-ct",
@@ -813,7 +813,7 @@
         ]
       },
       "approvedGalleryPosition": 6,
-      "publishedGalleryPosition": 4
+      "publishedGalleryPosition": 6
     },
     {
       "property": "4005-smallboat-ct",
@@ -848,7 +848,7 @@
         ]
       },
       "approvedGalleryPosition": 8,
-      "publishedGalleryPosition": 5
+      "publishedGalleryPosition": 8
     },
     {
       "property": "4005-smallboat-ct",
@@ -883,7 +883,7 @@
         ]
       },
       "approvedGalleryPosition": 9,
-      "publishedGalleryPosition": 6
+      "publishedGalleryPosition": 9
     },
     {
       "property": "4005-smallboat-ct",
@@ -918,7 +918,7 @@
         ]
       },
       "approvedGalleryPosition": 10,
-      "publishedGalleryPosition": 7
+      "publishedGalleryPosition": 10
     },
     {
       "property": "4005-smallboat-ct",
@@ -953,7 +953,7 @@
         ]
       },
       "approvedGalleryPosition": 12,
-      "publishedGalleryPosition": 8
+      "publishedGalleryPosition": 12
     },
     {
       "property": "4005-smallboat-ct",
@@ -988,7 +988,7 @@
         ]
       },
       "approvedGalleryPosition": 13,
-      "publishedGalleryPosition": 9
+      "publishedGalleryPosition": 13
     },
     {
       "property": "4005-smallboat-ct",
@@ -1023,7 +1023,7 @@
         ]
       },
       "approvedGalleryPosition": 14,
-      "publishedGalleryPosition": 10
+      "publishedGalleryPosition": 14
     },
     {
       "property": "4005-smallboat-ct",
@@ -1058,7 +1058,7 @@
         ]
       },
       "approvedGalleryPosition": 15,
-      "publishedGalleryPosition": 11
+      "publishedGalleryPosition": 15
     },
     {
       "property": "4005-smallboat-ct",
@@ -1093,7 +1093,7 @@
         ]
       },
       "approvedGalleryPosition": 16,
-      "publishedGalleryPosition": 12
+      "publishedGalleryPosition": 16
     },
     {
       "property": "4005-smallboat-ct",
@@ -1128,7 +1128,7 @@
         ]
       },
       "approvedGalleryPosition": 17,
-      "publishedGalleryPosition": 13
+      "publishedGalleryPosition": 17
     },
     {
       "property": "4005-smallboat-ct",
@@ -1142,9 +1142,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "Legacy broker exterior, with original broker notice and reuse terms outstanding.",
-      "approvedGalleryPosition": 1
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/14.webp",
+        "sha256": "63070dee7b3132558d5bc7c3c7c3d7b747505a805a51734c973fa629ff6dc407",
+        "bytes": 669958,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/14-thumb.webp",
+        "sha256": "d9e6a24f80b7c52ffe9703874311381ced3e271e4e376ea709b78a7e4a4c7b71",
+        "bytes": 27310,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
     },
     {
       "property": "4005-smallboat-ct",
@@ -1158,9 +1178,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "Legacy broker kitchen image, with original broker notice and reuse terms outstanding.",
-      "approvedGalleryPosition": 5
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/15.webp",
+        "sha256": "411bcb633e1e1c530a4fbe567c2434dafa772f794f325a96e2e808bbf3a0ae80",
+        "bytes": 253430,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/15-thumb.webp",
+        "sha256": "b757f420725bb087e24488808b893e069c7634f3aee16547ade8a4cfa2237df5",
+        "bytes": 12076,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 5
     },
     {
       "property": "4005-smallboat-ct",
@@ -1174,9 +1214,29 @@
         1086,
         1448
       ],
-      "disposition": "held in Drive",
-      "hold": "Legacy cabinet-wall source, with reuse terms outstanding.",
-      "approvedGalleryPosition": 7
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/16.webp",
+        "sha256": "98233dfc49a305515e812a49e65ea6a388609ff489ba75f54d711f34b83cf6e0",
+        "bytes": 298960,
+        "dimensions": [
+          1086,
+          1448
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/16-thumb.webp",
+        "sha256": "0077a35d9839862f66ef32f98df6ec856a7d2c27a8ef1e891f9ace61c10b342e",
+        "bytes": 15602,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 7
     },
     {
       "property": "4005-smallboat-ct",
@@ -1190,9 +1250,29 @@
         1086,
         1448
       ],
-      "disposition": "held in Drive",
-      "hold": "Legacy carpeted-room source, with reuse terms outstanding.",
-      "approvedGalleryPosition": 11
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/17.webp",
+        "sha256": "7a735e0355d30154415e7ac0c953079c5b0c636440364fd026e1cf754942d764",
+        "bytes": 341690,
+        "dimensions": [
+          1086,
+          1448
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/17-thumb.webp",
+        "sha256": "e059b296921c22c5a298c9faf6c9ea069e3190f7d36ea3a92b682cbcf20f83e8",
+        "bytes": 11386,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 11,
+      "publishedGalleryPosition": 11
     },
     {
       "property": "1106-cherokee-rd-unit-8",
@@ -2326,9 +2406,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 1
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/01.webp",
+        "sha256": "0681aa96f9e6188bca018112bbc8d55ab905e3972e2ff94dbf4786cfa39af01e",
+        "bytes": 67722,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/01-thumb.webp",
+        "sha256": "4a321bffabb2421ec1b3c1092a8ee740c204e781eb5ff0df56655f0ab133bd27",
+        "bytes": 16916,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
     },
     {
       "property": "8008-troutwood-ct",
@@ -2342,9 +2442,29 @@
         384,
         288
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 2
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/02.webp",
+        "sha256": "efe6f1161027b14e316045e179f44f7cc2584608d5467819c23d7b5ef8728396",
+        "bytes": 38232,
+        "dimensions": [
+          384,
+          288
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/02-thumb.webp",
+        "sha256": "9536128c9645d59ce335f978f1f5e7b3ea796d2fbdbdd914fc99c74ae5d4ba40",
+        "bytes": 22940,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 2,
+      "publishedGalleryPosition": 2
     },
     {
       "property": "8008-troutwood-ct",
@@ -2358,9 +2478,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 3
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/03.webp",
+        "sha256": "829d1e153540b89a3724825e8c70d450db12ad8b8a802907fd8c197a871fd046",
+        "bytes": 97222,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/03-thumb.webp",
+        "sha256": "fbeb75504cdfbe984c41da55350612db423cdcf658aa3aeec894f4f0d5896bd2",
+        "bytes": 23546,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 3,
+      "publishedGalleryPosition": 3
     },
     {
       "property": "8008-troutwood-ct",
@@ -2374,9 +2514,29 @@
         480,
         640
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 4
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/04.webp",
+        "sha256": "846b79559a3aba1c3d6c017428f512cfcade9fe18c919ea5c63c0a4d8b0e39ca",
+        "bytes": 40398,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/04-thumb.webp",
+        "sha256": "d800814cda6f92e3c06bedc88c2f831d8ca220967508a9bca63d2aa0a34633e6",
+        "bytes": 17488,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 4,
+      "publishedGalleryPosition": 4
     },
     {
       "property": "8008-troutwood-ct",
@@ -2390,9 +2550,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 5
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/05.webp",
+        "sha256": "0f6960f2f99d27caf6f7f43b5f63d82a411ccfcc335e453056aae76b6b3faf0b",
+        "bytes": 45394,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/05-thumb.webp",
+        "sha256": "9007cb8129048aeb3042c84bd8f55e5cd815a7ec0aa679801cf4b139b1bde301",
+        "bytes": 12392,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 5
     },
     {
       "property": "8008-troutwood-ct",
@@ -2406,9 +2586,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 6
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/06.webp",
+        "sha256": "4c342cf531d58160c65eac027b8571fa6490b4a39f2cc91408f43008b1a6fcfb",
+        "bytes": 45616,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/06-thumb.webp",
+        "sha256": "d60c74131441d743f6db62ca0fb00c35af11418f2cdd0811f00bcb3bc25d3990",
+        "bytes": 11846,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 6,
+      "publishedGalleryPosition": 6
     },
     {
       "property": "8008-troutwood-ct",
@@ -2422,9 +2622,29 @@
         480,
         640
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 7
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/07.webp",
+        "sha256": "83510ca8cbee188fb350ee4e14fb7b8c65081e2b74ffec8ff636ca7dbe7168ca",
+        "bytes": 46286,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/07-thumb.webp",
+        "sha256": "41238ca9c278b667cb0477f17943a0cdae71783fd201aa80ae1075a1b604d2bf",
+        "bytes": 19290,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 7
     },
     {
       "property": "8008-troutwood-ct",
@@ -2438,9 +2658,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 8
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/08.webp",
+        "sha256": "8a982a3762701692c7e9bc33389cc3523763ad00fb68c5fff04260859774671b",
+        "bytes": 41630,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/08-thumb.webp",
+        "sha256": "a6a95433c49aabc96e09885244fee857b826fd0b6224c616f2358a1238dc971e",
+        "bytes": 10412,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 8,
+      "publishedGalleryPosition": 8
     },
     {
       "property": "8008-troutwood-ct",
@@ -2454,9 +2694,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 9
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/09.webp",
+        "sha256": "f1069ead2219c01f17fb736e62ee7c5038ee8a77c111e3c8142c7d3f02bec7c8",
+        "bytes": 37966,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/09-thumb.webp",
+        "sha256": "2cf0d592966825cca229f9359f3c17e64c549a901dcc6ade32eb409cb8f31da2",
+        "bytes": 10156,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 9,
+      "publishedGalleryPosition": 9
     },
     {
       "property": "8008-troutwood-ct",
@@ -2470,9 +2730,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 10
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/10.webp",
+        "sha256": "d77b984b788e2994d0408f2f651ae953c55164dcbf5a0ad19a12eb8273b697d9",
+        "bytes": 56184,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/10-thumb.webp",
+        "sha256": "893f227d818d59f0001500f7434b53d06f544aef13337a682fd39e771a9d4fdb",
+        "bytes": 15152,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 10,
+      "publishedGalleryPosition": 10
     },
     {
       "property": "8008-troutwood-ct",
@@ -2486,9 +2766,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 11
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/11.webp",
+        "sha256": "17340a5592ae8e1c9ffe812009d94433f950e8e482f408e4175e445c37631d11",
+        "bytes": 53268,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/11-thumb.webp",
+        "sha256": "0e882467b080933efc232a18c07669bcbd865b3598fa307930f54d1e70fe8e1b",
+        "bytes": 14868,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 11,
+      "publishedGalleryPosition": 11
     },
     {
       "property": "8008-troutwood-ct",
@@ -2502,9 +2802,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 12
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/12.webp",
+        "sha256": "87610c976269d1b15ab2677b1e5655421b79ebcad66fe2c8a38a8565dfb777ee",
+        "bytes": 53122,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/12-thumb.webp",
+        "sha256": "d8e747ac04951af0ebde7af5b42c1e637493ae302f8ffe4d90a82597e2f25059",
+        "bytes": 14638,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 12,
+      "publishedGalleryPosition": 12
     },
     {
       "property": "8008-troutwood-ct",
@@ -2518,9 +2838,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 13
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/13.webp",
+        "sha256": "1225d1561c82400efeccaa7788a3b0ea7fc7532131261c7d91d52ce0dde35777",
+        "bytes": 52854,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/13-thumb.webp",
+        "sha256": "0cf0e5c7c63df969fb15f9bfe4a93a28a254aa51c6064c00d1f8d089d82676b4",
+        "bytes": 11058,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 13,
+      "publishedGalleryPosition": 13
     },
     {
       "property": "8008-troutwood-ct",
@@ -2534,9 +2874,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 14
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/14.webp",
+        "sha256": "6f34d55a123aa6547418833aee38df43fbf26f6c37402ab6d4f19725545bbccf",
+        "bytes": 49676,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/14-thumb.webp",
+        "sha256": "0de9604c934699e546181637a05c188e794fc5ed4a90d4f1bb42b69727e40e2f",
+        "bytes": 13906,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 14,
+      "publishedGalleryPosition": 14
     },
     {
       "property": "8008-troutwood-ct",
@@ -2550,9 +2910,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 15
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/15.webp",
+        "sha256": "98881d0e95049a28f5563c703db0907b0d239f1f3b4a6346ce9fa71b42039c75",
+        "bytes": 59558,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/15-thumb.webp",
+        "sha256": "915900435e63678abaf77abd8ef512d0e86d259f252746ba3000bd9fa6ebc3b6",
+        "bytes": 15930,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 15,
+      "publishedGalleryPosition": 15
     },
     {
       "property": "8008-troutwood-ct",
@@ -2566,9 +2946,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 16
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/16.webp",
+        "sha256": "89a790e4a8f79e126ec03d0e8f74a0a897b07dc4cc305bd9507b7acc52da5273",
+        "bytes": 43552,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/16-thumb.webp",
+        "sha256": "acc798b31aeccdddebdb5d7a65ed8f582f4004f7f4e8f8b0b6449d0c4a9badde",
+        "bytes": 12126,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 16,
+      "publishedGalleryPosition": 16
     },
     {
       "property": "8008-troutwood-ct",
@@ -2582,9 +2982,29 @@
         480,
         640
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 17
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/17.webp",
+        "sha256": "49b8bc797ab2c044889e811aad59ff24d27818aa1f9d5f3a490cd28ee2bb794f",
+        "bytes": 25588,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/17-thumb.webp",
+        "sha256": "3be1b2d9ce3a9c804dc722569c63129c9ae268cd80acb9193a9cf49b86d02d4c",
+        "bytes": 11812,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 17,
+      "publishedGalleryPosition": 17
     },
     {
       "property": "8008-troutwood-ct",
@@ -2598,9 +3018,29 @@
         480,
         640
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 18
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/18.webp",
+        "sha256": "2def5e9d2fb0d846661aa203928b825fbb5ea772e4a5133e3965d4a3abb9cdd0",
+        "bytes": 18984,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/18-thumb.webp",
+        "sha256": "f2911c30402c727a1008df7c515fbc776b1ad2c3b041ce3653bf8fe4bc1b138a",
+        "bytes": 7600,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 18,
+      "publishedGalleryPosition": 18
     },
     {
       "property": "8008-troutwood-ct",
@@ -2614,9 +3054,29 @@
         640,
         480
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 19
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/19.webp",
+        "sha256": "13f93b14b4f0e1ae4a16bab6ee2af0665c7a13872e2eeec4bf4d8c79aa23229a",
+        "bytes": 43106,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/19-thumb.webp",
+        "sha256": "0575ab1874afd08e168c83d252ffb3890bd91003ea3c0db041d852d679335f0f",
+        "bytes": 11448,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 19,
+      "publishedGalleryPosition": 19
     },
     {
       "property": "8008-troutwood-ct",
@@ -2630,9 +3090,29 @@
         480,
         640
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 20
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/20.webp",
+        "sha256": "bc3d0ac09a42602d03446ff266b76c6a6a1c02a68a4dee1cc1bec03bb7110eee",
+        "bytes": 52824,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/20-thumb.webp",
+        "sha256": "33ed98d47356979b3a6d9641e5ee43431645c6ea2d991735a0ea8509e2546452",
+        "bytes": 23554,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 20,
+      "publishedGalleryPosition": 20
     },
     {
       "property": "8008-troutwood-ct",
@@ -2646,9 +3126,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 21
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/21.webp",
+        "sha256": "b0f9d4fc1b50720031578eb11550c63844be18ce81a7c26edb42fa682296aa78",
+        "bytes": 533204,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/21-thumb.webp",
+        "sha256": "97f31c5377509ff94306f146dcae19eec558006d028758f659a4d4c8b7bbf2e7",
+        "bytes": 19148,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 21,
+      "publishedGalleryPosition": 21
     },
     {
       "property": "8008-troutwood-ct",
@@ -2662,9 +3162,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 22
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/22.webp",
+        "sha256": "51cdfb90cdb6add2aa980b4c2909478a21169d32dcf8325f69184fca0864a32d",
+        "bytes": 340254,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/22-thumb.webp",
+        "sha256": "84e05073a674fc4dc8bd5e6a6f3f4b2e6e886a223a70060fad0fcebc9c79dd5f",
+        "bytes": 13556,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 22,
+      "publishedGalleryPosition": 22
     },
     {
       "property": "8008-troutwood-ct",
@@ -2678,9 +3198,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 23
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/23.webp",
+        "sha256": "e39a0bd0802de14d9093b9096e4ad995944dd5ce8d763d7aad4f3f1db574cc73",
+        "bytes": 482032,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/23-thumb.webp",
+        "sha256": "3c2169e9b6cd9541c941cccd1fcf6951e777518b39e48fe56540b0ced1f31e6b",
+        "bytes": 19232,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 23,
+      "publishedGalleryPosition": 23
     },
     {
       "property": "8008-troutwood-ct",
@@ -2694,9 +3234,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 24
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/24.webp",
+        "sha256": "48886c7acbabee6dec12e361d90982eaa97a0f31325620218193b6e324c2fe17",
+        "bytes": 237400,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/24-thumb.webp",
+        "sha256": "0e312831b9b6dc0d22a13c4ea9c02524babf906b1ec6dc599a026ee7a4edc64b",
+        "bytes": 10204,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 24,
+      "publishedGalleryPosition": 24
     },
     {
       "property": "8008-troutwood-ct",
@@ -2710,9 +3270,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 25
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/25.webp",
+        "sha256": "39e72c4d6789bd2b5c64b11cbee7b918520995dfe84d9c4c1eba4e58d6315245",
+        "bytes": 253308,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/25-thumb.webp",
+        "sha256": "1ce7aea4b4d78e2b0cddf1c5e61c077f548e7fd453f463de45a102305ac7a30a",
+        "bytes": 9500,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 25,
+      "publishedGalleryPosition": 25
     },
     {
       "property": "8008-troutwood-ct",
@@ -2726,9 +3306,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 26
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/26.webp",
+        "sha256": "38d3a70e2245e2ca131ec1e7fa2b9f3d5c24c8582cb7fb168f54c4d56946f7da",
+        "bytes": 228092,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/26-thumb.webp",
+        "sha256": "6e38136c7e9a3b718be8c7110658b8f41a9f6b13251032bdb37cee04d55e632f",
+        "bytes": 12320,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 26,
+      "publishedGalleryPosition": 26
     },
     {
       "property": "8008-troutwood-ct",
@@ -2742,9 +3342,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 27
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/27.webp",
+        "sha256": "df55a1d2a396a12965c0da8fb43e9497efa4a48b38be778373d2eefc4bbb1703",
+        "bytes": 290394,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/27-thumb.webp",
+        "sha256": "18b1ff8e962d7c5cdbd6b5950b7a551c68cb80ecd3077790b6402f0dc33c6a0e",
+        "bytes": 11680,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 27,
+      "publishedGalleryPosition": 27
     },
     {
       "property": "8008-troutwood-ct",
@@ -2758,9 +3378,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 28
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/28.webp",
+        "sha256": "981457e7dcdae82ac984d543ed1482974b79aa1cb7fb6112245b539974dcdf94",
+        "bytes": 158966,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/28-thumb.webp",
+        "sha256": "62417fec5863ee2cb83dedad6d66992323e229901b2eff7d4390f258be300c72",
+        "bytes": 11118,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 28,
+      "publishedGalleryPosition": 28
     },
     {
       "property": "8008-troutwood-ct",
@@ -2774,9 +3414,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 29
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/29.webp",
+        "sha256": "f29fe6f3fcdb7fd19d2c3f7ff32190907c0341eb20e3f2786277519cc43eddbc",
+        "bytes": 142204,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/29-thumb.webp",
+        "sha256": "fde1e6d5efc2f255a22543ae434c1b933bb8ed260e033c98c1d522a82519cc88",
+        "bytes": 9494,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 29,
+      "publishedGalleryPosition": 29
     },
     {
       "property": "8008-troutwood-ct",
@@ -2790,9 +3450,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 30
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/30.webp",
+        "sha256": "1228507d3cf271b975e824347a5452a2c9a98eeed99025ebe301a55fad47a65c",
+        "bytes": 372122,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/30-thumb.webp",
+        "sha256": "8ceb53e4617a918454d8fa22ef7fbff766243c7737e329ab511d00a30b3e654e",
+        "bytes": 20592,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 30,
+      "publishedGalleryPosition": 30
     },
     {
       "property": "8008-troutwood-ct",
@@ -2806,9 +3486,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 31
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/31.webp",
+        "sha256": "a90acbfb58a0f333aba3be9d2c1f6417e18da6c17699feb367a17dac740345ba",
+        "bytes": 633122,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/31-thumb.webp",
+        "sha256": "83aa52f4456581c2ecbc507bd4c9ceeaa0d50e7997ffb91ba2a3e52c948a7743",
+        "bytes": 23630,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 31,
+      "publishedGalleryPosition": 31
     },
     {
       "property": "8008-troutwood-ct",
@@ -2822,9 +3522,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 32
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/32.webp",
+        "sha256": "12c2f4c611ba3e667259898ceef845333c68644513c579a56df1a7f3cec7d2d8",
+        "bytes": 646684,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/32-thumb.webp",
+        "sha256": "c82807d438e02ac25900c1b6c2ba6c7688ba76dc8ad190a73151ff94e0b97faf",
+        "bytes": 27492,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 32,
+      "publishedGalleryPosition": 32
     },
     {
       "property": "8008-troutwood-ct",
@@ -2838,9 +3558,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 33
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/33.webp",
+        "sha256": "d9a0517c010da4ebda7b28ee88089a000f3dd621621b635974f8353f349966ec",
+        "bytes": 568826,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/33-thumb.webp",
+        "sha256": "6a13df78b2c725eafefeb61766b0f29e761686c41de001d8550872f47ed6a7a5",
+        "bytes": 24140,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 33,
+      "publishedGalleryPosition": 33
     },
     {
       "property": "8008-troutwood-ct",
@@ -2854,9 +3594,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 34
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/34.webp",
+        "sha256": "cd5c3b6bb27c66221ff7b00edea54e74b33a8fb8fb307b79079b70625cac99ce",
+        "bytes": 566996,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/34-thumb.webp",
+        "sha256": "25b09fc6750cb18fc5e1cf8fd0d8aa2511ce218af2e84761d16aa549f7077dae",
+        "bytes": 22882,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 34,
+      "publishedGalleryPosition": 34
     },
     {
       "property": "8008-troutwood-ct",
@@ -2870,9 +3630,29 @@
         1448,
         1086
       ],
-      "disposition": "held in Drive",
-      "hold": "2015 historical broker source or derivative, with reuse and attribution terms outstanding.",
-      "approvedGalleryPosition": 35
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/35.webp",
+        "sha256": "c0384888615efd7c8c08b4b0aaacf1fa2891e882cc5238a8e08368d829b53b55",
+        "bytes": 398106,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/35-thumb.webp",
+        "sha256": "1ffc06adec4acd6bb296b3d74a20d4cc7f3e55acec7ec811e68813b0d24a3237",
+        "bytes": 13834,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 35,
+      "publishedGalleryPosition": 35
     },
     {
       "property": "8216-afterglow-drive",
