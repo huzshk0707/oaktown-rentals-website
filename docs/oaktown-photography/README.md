@@ -1,6 +1,21 @@
 # Final property photography
 
-## Full owner-approved collection
+## Marketing gallery order
+
+PR #42 follows the completed release in [PR #41](https://github.com/huzshk0707/oaktown-rentals-website/pull/41). The photo IDs below refer to the originals listed in the source manifest. The public lists lead with the clearest selling features of each property and group lower-priority views toward the end.
+
+| Property | Public order by original photo ID |
+| --- | --- |
+| 115 Colonial Drive | 01, 02, 04, 06, 08, 09, 11, 12, 13, 03, 05, 07, 10, 17, 18, 16, 19, 14, 15 |
+| 4005 Smallboat Court | 14, 03, 08, 06, 05, 15, 04, 16, 01, 02, 07, 09, 10, 11, 17, 13, 12 |
+| 1106 Cherokee Road #8 | 01, 05, 03, 06, 04, 02, 08, 07, 09 |
+| 1824 W Madison | 01, 02, 05, 04, 06, 08, 10, 12, 03, 07, 09, 11, 13, 14, 15 |
+| 208 Sloemer Avenue | 01, 02, 04, 03, 05, 07, 06, 08 |
+| 8008 Troutwood Court | 01 through 35, existing order |
+
+The source filenames and original IDs remain in the manifest. The [Drive rename map](marketing-order.csv) maps the five reviewed galleries to two-digit marketing prefixes and the exact published asset. Drive requires authenticated access to apply those names. Troutwood’s historical source record is retained here. Its public listing omits the English and Spanish source note.
+
+## Full owner-approved collection at PR #41
 
 The owner confirmed that the remaining photographs came from Oaktown’s own property listings and expressly directed publication of every approved photograph. PR #41 adds the four canonical Smallboat files and all 35 canonical Troutwood files. The authorization and property identification are owner-confirmed. Earlier provenance research recorded `©2015 Listing Broker` on the source versions of Smallboat 14 and 15. That source notice is retained here for attribution review. The Troutwood detail page identifies the gallery as historical listing photography in English and Spanish. Its availability, terms and contact-only behavior are preserved.
 

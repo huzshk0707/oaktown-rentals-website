@@ -1,3 +1,9 @@
+# Marketing gallery order follow-up · Felix
+
+Candidate implements the owner’s Troutwood copy change and five gallery sequences. NEXT STEP: complete browser and hosted asset checks. Heartbeat 2026-11-29T02:11:36Z, expires 2026-11-29T02:41:36Z.
+Five exact image sets reviewed and reordered. Troutwood order and files preserved. Bilingual Troutwood note removed. NEXT STEP: verify candidate and live assets. Heartbeat 2026-11-29T02:10:44Z, expires 2026-11-29T02:40:44Z.
+Claimed 2026-11-29T02:09:47Z, expires 2026-11-29T02:39:47Z. Base production 49e2a4c. NEXT STEP: review exact PR #41 photos, plan the order and remove the Troutwood note.
+
 # Complete approved property photography · Ravi
 
 Ravi heartbeat 2026-11-29T02:03:40Z, claim expires 2026-11-29T02:33:40Z. PR #41 from `ravi/complete-approved-photography` to `main`. Base and rollback `a867c7db6a8f980fe177ca1a4c6833b956671c8b`. The owner confirmed Oaktown listing provenance and authorized all approved photos. The 103-photo catalogue includes Smallboat 14–17 and Troutwood 01–35 in approved order. All relevant local regressions passed. Hosted runtime `c0f0b7b` verified 223 asset hashes, 103 ordered photo selections, bilingual desktop/mobile layouts and 72 axe scans. [Provenance and screenshots](docs/oaktown-photography/README.md). NEXT STEP: merge the verified photography-only PR #41, then run `OAKTOWN_BASE_URL=https://oaktownrentals.com node tests/verify-integration.cjs` against the updated production site. Find the production verification and claim release in PR #41.
