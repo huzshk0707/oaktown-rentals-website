@@ -70,10 +70,16 @@ await test('motion toggle and reduced-motion provide a static opening and workin
  await page.locator('[name=neighborhood]').selectOption('Okolona');await page.locator('#home-search [type=submit]').click();assert.equal(await page.locator('.property-card:visible').count(),1);
 });
 await test('all real rental detail routes, galleries, showing/application links and Escape focus',async()=>{
- for(const [slug,count] of [['115-colonial-drive',19],['4005-smallboat-ct',13],['1106-cherokee-rd-unit-8',9],['1824-w-madison',15],['208-sloemer-ave',8]]){
+ for(const [slug,count] of [['115-colonial-drive',19],['4005-smallboat-ct',17],['1106-cherokee-rd-unit-8',9],['1824-w-madison',15],['208-sloemer-ave',8],['8008-troutwood-ct',35]]){
   await page.goto(base+'/#home/'+slug);await page.locator('.page-intro h1').waitFor();assert.equal(await page.locator('[data-gallery-index]').count(),count);
-  const showing=await page.locator('.listing-availability a').getAttribute('href');assert.match(showing,/^sms:/);assert.ok(decodeURIComponent(showing).includes('showing'));
-  assert.equal(await page.locator('.detail-actions .text-link').getAttribute('href'),'https://oaktownrentalsapplication.fillout.com/95');
+  const showing=await page.locator('.listing-availability a').getAttribute('href');assert.match(showing,/^sms:/);
+  if(slug==='8008-troutwood-ct'){
+   assert.equal(await page.locator('.listing-availability a').textContent(),'Contact for Updates');
+   assert.equal(await page.locator('.detail-actions .text-link').count(),0);
+  } else {
+   assert.ok(decodeURIComponent(showing).includes('showing'));
+   assert.equal(await page.locator('.detail-actions .text-link').getAttribute('href'),'https://oaktownrentalsapplication.fillout.com/95');
+  }
   await page.locator('[data-open-gallery]').click();await page.keyboard.press('ArrowRight');assert.equal(await page.locator('.lightbox .gallery-count').innerText(),`02 / ${count}`);
   await page.keyboard.press('Escape');assert.equal(await page.locator('.lightbox').evaluate(e=>e.open),false);
   assert.equal(await page.locator('[data-open-gallery]').evaluate(e=>document.activeElement===e),true);

@@ -1,6 +1,6 @@
 # Complete approved property photography · Ravi
 
-Ravi claimed `ravi/complete-approved-photography` at 2026-11-29T01:56:13Z. Claim expires 2026-11-29T02:26:13Z. Base and rollback `a867c7db6a8f980fe177ca1a4c6833b956671c8b`. PR #40 was production-verified at that commit. The owner directed publication of all approved photos and confirmed the previously held photos came from their own property listings. NEXT STEP: release Smallboat 14–17 and Troutwood 01–35 from the exact same canonical Drive files in the approved order, then run browser checks for the 103-image catalogue.
+Ravi heartbeat 2026-11-29T01:59:45Z, claim expires 2026-11-29T02:29:45Z. PR #41 from `ravi/complete-approved-photography` to `main`. Base and rollback `a867c7db6a8f980fe177ca1a4c6833b956671c8b`. The owner directed publication of all approved photos and confirmed the remaining files came from Oaktown’s own property listings. The 103-photo catalogue includes Smallboat 14–17 and Troutwood 01–35 in approved order. The existing 64 full-size images, thumbnails and Afterglow derivatives match their previous checksums. [Provenance](docs/oaktown-photography/README.md). NEXT STEP: verify the candidate with `tests/verify-integration.cjs` and the current Cloudflare preview before merging and checking production.
 
 # Final photography release evidence · Ravi
 

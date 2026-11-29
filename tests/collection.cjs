@@ -72,7 +72,7 @@ const base=process.env.OAKTOWN_BASE_URL||'http://127.0.0.1:8930';
   for(const x of [300,250,200,150,90]){await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x,y}]});await mobile.waitForTimeout(20);}
   await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await mobile.waitForTimeout(350);
   assert.ok(await v.evaluate(el=>el.scrollLeft)>100);assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
-  await mobile.locator('[data-property-slug="4005-smallboat-ct"] .property-name a').click();await mobile.locator('.detail-cover').waitFor();assert.equal(await mobile.locator('[data-gallery-index]').count(),13);await mobile.close();
+  await mobile.locator('[data-property-slug="4005-smallboat-ct"] .property-name a').click();await mobile.locator('.detail-cover').waitFor();assert.equal(await mobile.locator('[data-gallery-index]').count(),17);await mobile.close();
  });
  assert.deepEqual(errors,[]);await browser.close();console.log(JSON.stringify({passed},null,2));
 })().catch(e=>{console.error(e);process.exit(1)});

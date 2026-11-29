@@ -10,11 +10,11 @@ const hosted = new URL(base).protocol === 'https:';
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const expected = {
   '115-colonial-drive': 19,
-  '4005-smallboat-ct': 13,
+  '4005-smallboat-ct': 17,
   '1106-cherokee-rd-unit-8': 9,
   '1824-w-madison': 15,
   '208-sloemer-ave': 8,
-  '8008-troutwood-ct': 0
+  '8008-troutwood-ct': 35
 };
 const manifest = JSON.parse(readFileSync(resolve(__dirname,'../docs/oaktown-photography/manifest.json'),'utf8'));
 const galleries = manifest.records.filter(record=>record.disposition==='gallery');
@@ -139,7 +139,9 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
           const updates = view.locator('.listing-availability a');
           assert.equal((await updates.textContent()).trim(), language === 'en' ? 'Contact for Updates' : 'Consultar novedades');
           assert.equal(await updates.evaluate(el => getComputedStyle(el).borderRadius), '12px');
-          assert.equal(await view.locator('#gallery,.detail-actions a[target=_blank]').count(), 0);
+          assert.equal(await view.locator('.detail-actions a[target=_blank]').count(), 0);
+          assert.equal(await view.locator('#gallery [data-gallery-index]').count(), expected['8008-troutwood-ct']);
+          assert.equal(await view.locator('#listing-photo-history').textContent(), language === 'en' ? 'Gallery photos are from the 2015 listing.' : 'Las fotos de la galería son del anuncio de 2015.');
         }
         if (axePath) {
           if (!await view.evaluate(() => !!window.axe)) await view.addScriptTag({ path: axePath });
@@ -157,7 +159,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
     }
     assert.deepEqual(result.errors, []);
     assert.ok(result.accessibility.every(scan => !scan.violations.length), 'See recorded axe violations');
-    console.log('PASS: six records, 64 local full-size photos and 64 thumbnails, 64 ordered image selections, eight responsive language/width pairs.');
+    console.log(`PASS: six records, ${galleries.length} local full-size photos and ${galleries.length} thumbnails, ${galleries.length} ordered image selections, eight responsive language/width pairs.`);
   } finally {
     if (process.env.OAKTOWN_REPORT) writeFileSync(process.env.OAKTOWN_REPORT, JSON.stringify(result, null, 2) + '\n');
     await browser.close();
