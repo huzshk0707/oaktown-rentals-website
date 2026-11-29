@@ -1,3 +1,7 @@
+# CMS integration and admin acceptance · Ravi
+
+Ravi claimed `ravi/cms-integration` at 2026-11-29T00:24:48+00:00. Claim expires 2026-11-29T00:54:48+00:00. Base `2d1efaf`. NEXT STEP: compare the live file catalogue and CMS schemas, then reconcile and verify six listings in an isolated database.
+
 # Approved production release · Ravi
 
 Ravi claimed PR #29 at 2026-11-29T00:00:25+00:00. Claim expires 2026-11-29T00:30:25+00:00. Verified base `bed3170`. Next: record owner approval of the enhanced Afterglow hero, merge the verified candidate, and check production before moving new work to main.
