@@ -1,3 +1,13 @@
+# Homepage navigation · Felix
+
+Draft [PR #56](https://github.com/huzshk0707/oaktown-rentals-website/pull/56) uses `felix/homepage-navigation` from production `c3ab002`. Felix claimed the branch at 18:00 UTC on November 30, 2026. Ownership checkpoint `8bb7c42`. Runtime checkpoint `8a665fa` was pushed and verified. Felix released the claim at 18:09 UTC.
+
+Implemented an inset forest-green header, ivory logo and editorial navigation on the three homepage photographs in `sky-header.css`. The warm ivory menu and post-hero header use dark text. Captured production alongside the local candidate and checked desktop, tablet, mobile and the desktop breakpoint in English and Spanish. [Visual comparison and browser captures](docs/oaktown-signature/homepage-navigation). The navigation regression now checks the November 30 owner-confirmed Madison rent and deposit. Sloemer remains inquiry-only. Syntax and all 12 unit tests passed. The universal navigation suite passed on 14 routes at desktop and mobile with axe enabled.
+
+All 27 header scenarios passed, including reduced motion and Windows forced-colors emulation. Seven open-menu axe scans passed. The review media show the live before and locally rendered candidate. The hosted branch preview could not be verified from this workspace.
+
+NEXT STEP: owner reviews the desktop comparison and mobile menu in PR #56 for visual approval.
+
 # Darker homepage navigation · hp
 
 Owner approved the existing 40% veil and requested darker logo and lettering. Draft PR #55 from `6088aa1`. Added homepage sky-surface foreground-only CSS: deep forest ink #102018, logo brightness .55 and full opacity, 600-weight navigation and utility labels with subtle light edge contrast. Original artwork and background gradient unchanged, as are all other routes. Source scope and gradient preservation verified; rendered contrast and browser checks pending. Claim released. NEXT STEP: visual/release approval and production verification.

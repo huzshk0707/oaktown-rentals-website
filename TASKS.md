@@ -1,3 +1,8 @@
+# Homepage navigation refinement
+
+- [x] Add an inset forest-green navigation bar over the homepage photography and check both languages, keyboard operation, responsive sizing and reduced motion.
+- [ ] Owner reviews the before-and-after comparison and mobile menu in [PR #56](https://github.com/huzshk0707/oaktown-rentals-website/pull/56). [Browser captures](docs/oaktown-signature/homepage-navigation)
+
 # Static grid and property gallery refinement
 
 - [x] Remove homepage layout choice, visible result count and card slideshow; preserve filters and static lead images.

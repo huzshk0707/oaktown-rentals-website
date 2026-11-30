@@ -392,20 +392,61 @@ body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="
 }
 
 
-/* Keep the approved 40% photographic veil; strengthen only its foreground. */
+/* An inset masthead over the three homepage photographs. The existing sky
+   veil stays behind it, and the shared ivory header takes over below the hero. */
 body.rental-site:has(.signature-home .cinematic-hero) .site-header.sky-header[data-surface="sky"] {
-  --sky-ink: #102018;
-  --sky-accent: #1d3824;
-}
-body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"] .wordmark .brand-logo {
-  filter: brightness(.55) saturate(1.12);
-  opacity: 1;
-}
-body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"] :is(.sky-disclosure > summary, .sky-nav-link) {
-  font-weight: 600;
-  text-shadow: 0 0 3px #faf7ef66;
-}
-body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"] :is(.motion-toggle, .language-switch) {
-  font-weight: 600;
-  text-shadow: 0 0 3px #faf7ef66;
+  --masthead-inset: clamp(8px, 2vw, 38px);
+  --sky-ink: #faf6e9;
+  --sky-accent: #dfd4ae;
+  isolation: isolate;
+
+  &::after {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    z-index: -1;
+    inset: 6px var(--masthead-inset);
+    border: 1px solid #cfc5a76b;
+    border-radius: 8px;
+    background: linear-gradient(100deg, #10392df8, #092a20ed);
+  }
+  & .wordmark .brand-logo {
+    /* Retain the transparent artwork and the shared logo hit area. */
+    aspect-ratio: 480 / 243;
+    padding: 7px 8px;
+    filter: brightness(0) invert(96%) sepia(13%) saturate(348%);
+  }
+  & .header-actions { border-color: #ddd5bb55; }
+  & :is(a, button, summary):focus-visible { outline-color: #f0dda9; }
+  & .sky-navigation :is(summary, .sky-nav-link) {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(17px, 1.24vw, 22px);
+    letter-spacing: 0;
+  }
+  & .sky-dropdown, & .sky-navigation[data-mobile-open] {
+    --sky-ink: #20392d;
+    --sky-accent: #405736;
+
+    & :is(a, summary):focus-visible { outline-color: #3d552d; }
+  }
+  & .sky-dropdown {
+    border-top-color: #ac9b6e;
+    border-radius: 5px;
+  }
+  @media (min-width: 961px) {
+    & .sky-navigation { gap: clamp(18px, 2.4vw, 48px); }
+    & .sky-navigation summary .icon { margin-inline-start: 3px; }
+  }
+  @media (max-width: 960px) {
+    & .sky-navigation[data-mobile-open] {
+      inset-inline: var(--masthead-inset);
+      border: 1px solid var(--sky-line);
+      border-radius: 6px;
+    }
+  }
+  @media (forced-colors: active) {
+    &::after { background: Canvas; border-color: CanvasText; }
+    & .wordmark .brand-logo { filter: none; background: #f7f4ed; forced-color-adjust: none; }
+  }
 }
