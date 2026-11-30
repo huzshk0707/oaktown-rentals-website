@@ -10,6 +10,9 @@ window.OAKTOWN_DATA = {
   squarespaceUrl: 'https://tuba-parsnip-36cr.squarespace.com/',
   phoneDisplay: '(502) 500-1070',
   phoneHref: 'tel:+15025001070',
+  preferredSmsHref: 'sms:+15026010080',
+  preferredSmsDisplay: '(502) 601-0080',
+  preferredEmail: 'oaktown.rentals10@gmail.com',
   email: 'joejrandles@yahoo.com',
   mailingAddress: 'PO Box 7, Hillview, KY 40129',
   photoThumbnails: {
