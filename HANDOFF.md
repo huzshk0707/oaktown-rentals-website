@@ -1,3 +1,7 @@
+# Homepage FAQ production verification · Felix
+
+Felix claimed this verification at 2026-11-30T04:04:39Z through 2026-11-30T04:34:39Z. The owner confirmed visual approval of `8b802459`. GitHub already showed PR #44 merged at `94ed42d` when verification began. This handoff is on `felix/homepage-faq`. NEXT STEP: verify the existing production deployment and record read-only regression results in issue #36.
+
 # Homepage FAQ ready for visual review · Felix released
 
 Felix released the claim at 2026-11-30T02:45:28Z. Draft PR #44 tracks issue #36 from `a21fc24`. Verified runtime `469badc` on Cloudflare. Chromium passed eight EN/ES layouts, native keyboard and touch, measured expansion and collapse, reduced motion, 16 FAQ axe scans, 103 ordered gallery photos and all 14 navigation routes at two viewports. [Preview, media and test results](docs/oaktown-signature/homepage-faq/README.md). NEXT STEP: owner opens the Cloudflare preview below Lobster Nirvana and approves the FAQ visuals in issue #36.
