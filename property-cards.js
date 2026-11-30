@@ -45,16 +45,11 @@
       const priceLabel=language==='es'?['Consultar','precio']:['Ask for','pricing'];
       const action=p.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t('availability');
       const icons=[isNumber(p.bedrooms)?bed:'',isNumber(p.bathrooms)?bath:'',isNumber(p.squareFootage)?area:''].filter(Boolean);
-      return `<article class="property-card reveal" data-neighborhood="${p.neighborhood||''}" data-property-slug="${p.slug}" data-selected-photo="0">
+      return `<article class="property-card reveal" data-neighborhood="${p.neighborhood||''}" data-property-slug="${p.slug}">
         <div class="card-media"><a class="property-image-wrap" href="#home/${p.slug}" aria-label="${t('details')}: ${p.name}" data-image-error="${t('photoUnavailable')}">
           <span class="card-index" aria-hidden="true">${String(index+1).padStart(2,'0')} / ${String(total).padStart(2,'0')}</span>
           ${images.length?imageEl(images[0],p.name+' — '+t('photoLabel'),'property-image'):'<span class="image-unavailable" aria-hidden="true"></span><span class="sr-only">'+t('photoUnavailable')+'</span>'}
-        </a>${availabilityBadge(p)}${images.length?'<span class="card-photo-count">'+images.length+' '+t('photosLabel')+'</span>':''}
-        ${images.length>1?`<div class="card-photo-controls" role="group" aria-label="${t('photosLabel')}: ${p.name}">
-          <button type="button" class="card-photo-previous" data-card-photo-step="-1" aria-label="${t('previousPhoto')}">${arrow}</button>
-          <div class="card-photo-dots">${images.slice(0,5).map((_,i)=>`<button type="button" data-card-photo-index="${i}" aria-label="${t('photoLabel')} ${i+1}" aria-pressed="${i===0}"><span></span></button>`).join('')}</div>
-          <button type="button" class="card-photo-next" data-card-photo-step="1" aria-label="${t('nextPhoto')}">${arrow}</button></div>`:''}
-        <span class="sr-only" data-card-photo-status role="status" aria-live="polite"></span></div>
+        </a>${availabilityBadge(p)}${images.length?'<span class="card-photo-count">'+images.length+' '+t('photosLabel')+'</span>':''}</div>
         <div class="boutique-card-body">
           <div class="property-data"><div><h3 class="property-name"><a href="#home/${p.slug}">${p.name}</a></h3><span class="property-neighborhood">${p.neighborhood||''}</span>${p.city?`<span class="property-location">${pin}${p.city}</span>`:''}<p class="property-summary">${localized(p,'summary')||''}</p></div>
             <div class="property-price">${p.hideRent?'':isNumber(p.rent)?money(p.rent):`<span class="property-price-label"><span>${priceLabel[0]}</span> <span>${priceLabel[1]}</span></span>`}${!p.hideRent&&isNumber(p.rent)?`<small>${t('perMonth')}</small>`:''}${!p.hideRent&&isNumber(p.deposit)?`<span class="property-deposit">${t('deposit')}: ${money(p.deposit)}</span>`:''}</div></div>
