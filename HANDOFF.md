@@ -1,6 +1,6 @@
 # November 30 rental pricing · hp
 
-Owner supplied equal monthly rent/deposit: Colonial $1699, Smallboat $1400, Cherokee #8 $899, Madison $1100. Base `7d6d459790d52bc1138fd831153ef9d591994834`. Claim 2026-11-30T05:41:01.078Z, expires 2026-11-30T06:11:01.078Z. Preserve all other property facts, availability, photos, Sloemer and Troutwood pricing. NEXT STEP: apply exact prices and update regression expectations, then release.
+Owner confirmed Colonial $1,699, Smallboat $1,400, Cherokee #8 $899, Madison $1,100, equal rent/deposit. Sloemer and Troutwood remain unpriced. Updated file catalogue, Madison terms and regression expectations. 63 actual source checks passed (price, card output, other structured facts and photo preservation); data and integration test syntax compiled. Hosted browser checks unavailable here. NEXT STEP: merge and confirm prices on live website. Claim released.
 
 # Troutwood specifications · hp
 
