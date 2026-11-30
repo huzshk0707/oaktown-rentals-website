@@ -620,3 +620,20 @@ body.rental-site .contact-route-help h2 {font:400 clamp(34px,4.4vw,60px)/1.09 va
 }
 @media(max-width:760px) {.contact-route-grid {grid-template-columns:minmax(0,1fr);gap:28px;}.resource-intro.contact-route-opening {padding-top:calc(var(--listing-header-height,78px) + 30px);}}
 @media(max-width:480px) {.contact-route-methods {grid-template-columns:minmax(0,1fr);}.contact-route-tile {align-items:center;}}
+
+
+/* Property filmstrip: a translucent full-thumbnail wipe replaces the timer bar.
+   Playback timing and selection remain controlled by effects.js; vacation is unchanged. */
+body.rental-site .signature-property .photo-playback .gallery-thumbs button {border-radius:10px;}
+body.rental-site .signature-property .photo-playback .gallery-thumbs button:not(.active)::after {
+  content:"";position:absolute;inset:0;background:rgba(255,255,255,.60);pointer-events:none;
+}
+body.rental-site .signature-property .photo-playback .gallery-thumbs button:not(.active):is(:hover,:focus-visible)::after {background:rgba(255,255,255,.15);}
+body.rental-site .signature-property .photo-track {
+  inset:0;height:auto;border-radius:inherit;background:transparent;pointer-events:none;
+}
+body.rental-site .signature-property .photo-fill {
+  width:100%;height:100%;background:rgba(255,255,255,.60);transform-origin:right;transform:scaleX(1);
+}
+html.motion-off body.rental-site .signature-property .photo-track {display:none;}
+@media(prefers-reduced-motion:reduce){body.rental-site .signature-property .photo-track {display:none;}}

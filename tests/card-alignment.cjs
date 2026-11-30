@@ -13,8 +13,8 @@ const base=(process.env.OAKTOWN_BASE_URL||'http://127.0.0.1:8930').replace(/\/$/
         await page.setViewportSize({width,height:900});
         await page.goto(base+'/#homes');
         if(await page.locator('html').getAttribute('lang')!==language)await page.locator('#language-switch').click();
-        for(const layout of ['gallery','grid']){
-          await page.locator('[data-layout-button="'+layout+'"]').click();
+        for(const layout of ['grid']){
+          assert.equal(await page.locator('#homes').getAttribute('data-layout'),'grid');
           const cards=page.locator('.property-card:not([hidden])');
           assert.equal(await cards.count(),6);
           const bounds=await cards.evaluateAll(elements=>elements.map(el=>{
@@ -27,7 +27,7 @@ const base=(process.env.OAKTOWN_BASE_URL||'http://127.0.0.1:8930').replace(/\/$/
           assert.deepEqual(await label.locator(':scope > span').allTextContents(),language==='en'?['Ask for','pricing']:['Consultar','precio']);
           assert.equal(await label.evaluate(el=>[...el.children].every(child=>child.scrollWidth<=child.clientWidth+1)),true,'Unpriced word overflow');
           assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
-          assert.equal(await cards.locator('[data-card-photo-step="1"]').count(),6);
+          assert.equal(await cards.locator('[data-card-photo-step="1"]').count(),0);
         }
       }
     }

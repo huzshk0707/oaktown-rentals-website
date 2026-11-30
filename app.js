@@ -19,8 +19,7 @@
   let selectedFilter = 'All';
   let selectedBedrooms = '';
   let selectedBathrooms = '';
-  let collectionLayout = 'gallery';
-  try {if(localStorage.getItem('oaktown-layout')==='grid')collectionLayout='grid';} catch {}
+  const collectionLayout = 'grid';
   let currentView = null;
   let currentGalleryIndex = 0;
   let observer;
@@ -38,8 +37,6 @@
   let positionGeneration = 0;
   let viewSaveTimer = 0;
   try { history.scrollRestoration='manual'; } catch {}
-  const pointerPreview = matchMedia('(min-width: 851px) and (hover: hover) and (pointer: fine)');
-  let cardSlideshow = null;
   const words = {
     en: {
       homeFaqEyebrow:'HERE TO HELP',homeFaqHeading:'A few things to know.',homeFaqLead:'Helpful answers for your next chapter.',homeFaqLink:'View All FAQs',
@@ -114,7 +111,7 @@
     const sizes=thumbnail?'(max-width: 600px) 95px, 140px':className==='story-photo'
       ?'100vw'
       :className==='detail-cover-photo'?'(max-width: 850px) calc(100vw - 44px), (max-width: 1328px) calc((100vw - 96px) * .45), 554px'
-      :className==='property-image'?'auto, (max-width: 600px) calc(100vw - 44px), (max-width: 850px) 70vw, 38vw':'auto, (max-width: 1328px) calc(100vw - 48px), 1280px';
+      :className==='property-image'?'auto, (max-width: 700px) calc(100vw - 44px), (max-width: 1279px) 45vw, 30vw':'auto, (max-width: 1328px) calc(100vw - 48px), 1280px';
     const responsive=window.OaktownCards.isSquarespacePhoto(src)?`srcset="${widths.map(w=>imageUrl(src,w)+' '+w+'w').join(', ')}" sizes="${sizes}"`:'';
     return `<img class="${className}" src="${photoSource}" ${responsive} alt="${alt}" loading="${extra==='eager'?'eager':'lazy'}" decoding="async" ${extra==='eager'?'fetchpriority="high"':''}>`;
 
@@ -210,13 +207,13 @@
   }
   function homePage() {
     return `${storySection()}${searchPanel()}
-    <section class="section collection signature-collection" id="homes" data-layout="${collectionLayout}" aria-labelledby="homes-title">
+    <section class="section collection signature-collection" id="homes" data-layout="grid" aria-labelledby="homes-title">
       <div class="collection-intro reveal"><span class="eyebrow">Oaktown Rentals</span><h2 id="homes-title">${t('ourHomesTitle')}</h2><p>${t('ourHomesCopy')}</p><p class="collection-availability">${t('availabilityNote')}</p></div>
-      <div class="collection-results"><div class="listing-tools"><span class="listing-count" role="status" aria-live="polite">${P.length} ${t('homeCount')}</span><div class="collection-view-switch" role="group" aria-label="${t('layoutLabel')}">${['gallery','grid'].map(layout=>`<button type="button" data-layout-button="${layout}" aria-pressed="${collectionLayout===layout}">${t(layout==='grid'?'gridView':'galleryView')}</button>`).join('')}</div></div>
+      <div class="collection-results"><span class="listing-count sr-only" role="status" aria-live="polite">${P.length} ${t('homeCount')}</span>
       ${!P.length?`<p class="collection-empty">${language==='es'?(DATA.contentUnavailable?'No podemos cargar las viviendas en este momento. Contáctanos para consultar disponibilidad.':'No hay viviendas publicadas en este momento. Contáctanos para consultar disponibilidad.'):(DATA.contentUnavailable?'We cannot load the homes right now. Contact us for current availability.':'There are no published homes right now. Contact us for current availability.')}</p>`:''}
       <p class="search-empty" role="status" hidden>${t('noMatches')}</p>
-      <div class="collection-viewport" id="collection-viewport" ${collectionLayout==='gallery'?'tabindex="0"':''} role="region" aria-label="${t('listings')}"><div class="property-grid" id="property-grid">${P.map(card).join('')}</div></div>
-      <div class="collection-bottom"><span>${t('browseHint')}</span><div class="collection-meter" aria-hidden="true"><span></span></div><div class="collection-controls"><button data-collection-step="-1" aria-label="${t('previousHome')}">${arrow}</button><button data-collection-step="1" aria-label="${t('nextHome')}">${arrow}</button></div></div></div>
+      <div class="collection-viewport" id="collection-viewport" role="region" aria-label="${t('listings')}"><div class="property-grid" id="property-grid">${P.map(card).join('')}</div></div>
+      </div>
     </section>
     <section class="signature-story" id="about" aria-labelledby="about-title"><img class="signature-panorama" src="/assets/louisville/louisville-bridge-skyline.webp" width="2400" height="1348" alt="${t('cityPhotoAlt')}" loading="lazy" decoding="async"><div class="panorama-shade" aria-hidden="true"></div><div class="panorama-copy reveal"><span class="eyebrow">${t('navStory')}</span><h2 id="about-title">${t('aboutHeading')}</h2><p>${t('storyCopy')}</p><details class="story-more"><summary>${t('storyMore')} <span aria-hidden="true">+</span></summary><p>${t('aboutText')}</p><a class="text-link" href="#contact">${t('aboutLink')} ${arrow}</a></details></div></section>
     <section class="signature-journey" aria-labelledby="journey-title"><div class="reveal"><span class="eyebrow">${t('journeyLabel')}</span><h2 id="journey-title">${t('journeyTitle')}</h2></div><ol>${[1,2,3].map(i=>`<li class="reveal"><span class="journey-number" aria-hidden="true">0${i}</span><div><h3>${t('journey'+i)}</h3><p>${t('journey'+i+'Copy')}</p></div></li>`).join('')}</ol></section>
@@ -234,7 +231,7 @@
     </aside>${homepageFaqSection()}`;
   }
   function detailPage(p, startPhoto=0) {
-    const image = photo(p,startPhoto);
+    const image = photo(p,0);
     const showPhotoHistory = image && p.imageKey === 'smallboat';
     const known = n=>typeof n==='number'&&Number.isFinite(n);
     const action=p.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t('requestShowing');
@@ -244,7 +241,7 @@
     const applyLink=(className,icon='')=>p.contactOnly?'':`<a class="${className} property-action property-apply" href="${DATA.applicationUrl}" target="_blank" rel="noopener noreferrer">${t('navApply')}${icon}</a>`;
     const stat=(value,label,icon='')=>`<div class="detail-stat"><strong>${value}</strong><span>${icon}${label}</span></div>`;
     return `<section class="page-intro has-image"><div class="listing-intro-copy">
-      <a class="back-link" href="#homes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4m6-6-6 6 6 6"/></svg> ${t('detailBack')}</a><span class="eyebrow section-label">${p.neighborhood} / ${p.city}</span><h1>${p.name.replace(' · ', '<br>')}</h1><p class="intro-sub">${localized(p,'summary')}${showPhotoHistory?`<br><small id="listing-photo-history">${t('smallboatPhotoHistory')}</small>`:''}</p><p class="listing-availability">${availabilityBadge(p)}<a class="property-action" href="${inquiryUrl(p)}" aria-label="${cardAction}: ${p.name}">${cardAction}</a></p></div>${image?`<button type="button" class="detail-cover" data-cover-gallery ${showPhotoHistory?'aria-describedby="listing-photo-history"':''} data-photo-error="${t('photoUnavailable')}" aria-label="${t('openPhoto')}: ${p.name}">${imageEl(image,p.name+' — '+t('photoLabel')+' '+(startPhoto+1),'detail-cover-photo','eager')}<span>${DATA.images[p.imageKey].length} ${t('photosLabel')} <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span></button>`:`<div class="detail-cover listing-photo-pending" role="img" aria-label="${t('photoUnavailable')}"><span>${t('photoUnavailable')}</span></div>`}</section>
+      <a class="back-link" href="#homes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4m6-6-6 6 6 6"/></svg> ${t('detailBack')}</a><span class="eyebrow section-label">${p.neighborhood} / ${p.city}</span><h1>${p.name.replace(' · ', '<br>')}</h1><p class="intro-sub">${localized(p,'summary')}${showPhotoHistory?`<br><small id="listing-photo-history">${t('smallboatPhotoHistory')}</small>`:''}</p><p class="listing-availability">${availabilityBadge(p)}<a class="property-action" href="${inquiryUrl(p)}" aria-label="${cardAction}: ${p.name}">${cardAction}</a></p></div>${image?`<button type="button" class="detail-cover" data-cover-gallery ${showPhotoHistory?'aria-describedby="listing-photo-history"':''} data-photo-error="${t('photoUnavailable')}" aria-label="${t('openPhoto')}: ${p.name}">${imageEl(image,p.name+' — '+t('photoLabel')+' 1','detail-cover-photo','eager')}<span>${DATA.images[p.imageKey].length} ${t('photosLabel')} <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span></button>`:`<div class="detail-cover listing-photo-pending" role="img" aria-label="${t('photoUnavailable')}"><span>${t('photoUnavailable')}</span></div>`}</section>
     <div class="listing-dock" hidden role="region" aria-label="${t('rentalDetails')}: ${p.name}"><div class="dock-property"><span class="dock-address" title="${p.name}">${p.name}</span><span><strong>${price||availabilityLabel(p)}</strong> ${period} <span class="dock-specs">${window.OaktownCards.specifications(p,language,t).map(s=>' / '+s).join('')}</span></span></div><div class="dock-actions"><a class="button-solid property-action" href="${showingUrl(p)}">${action}</a>${applyLink('text-link')}</div></div>
     <div class="details-bar"><div class="detail-stats">${p.hideRent?stat(availabilityLabel(p),language==='es'?'Disponibilidad':'Availability'):stat(price,t('rent'))+stat(money(p.deposit),t('deposit'))}${known(p.bedrooms)?stat(p.bedrooms,t('bedrooms'),cards.bedIcon):''}${known(p.bathrooms)?stat(p.bathrooms,t('bathrooms'),cards.bathIcon):''}${known(p.squareFootage)?stat(new Intl.NumberFormat('en-US').format(p.squareFootage),language==='es'?'Pies cuadrados':'Square feet',cards.areaIcon):''}</div>${p.contactOnly?'':`<p class="application-guidance">${t('beforeApplying')}</p>`}${p.contactOnly?'':`<div class="detail-actions">${applyLink('text-link',' '+arrow)}</div>`}</div>
     ${image?`<section class="gallery" id="gallery"><div class="gallery-heading"><span class="eyebrow section-label">${t('insideLabel')} / ${p.name.toUpperCase()}</span><span class="gallery-count" aria-live="polite">${DATA.images[p.imageKey].length?1:0} / ${DATA.images[p.imageKey].length}</span></div>
@@ -257,110 +254,10 @@
     <section class="amenities"><div class="reveal"><div class="eyebrow section-label">${t('highlightsLabel')}</div><h2 class="display-title">${t('homeHighlights')}</h2><ul class="amenity-list">${localized(p,'features').map(f=>`<li>${f}</li>`).join('')}</ul></div><div class="reveal"><div class="eyebrow section-label">${t('termsHeading')}</div><h2 class="display-title">${price||availabilityLabel(p)}${period?'<br>'+period:''}</h2><ul class="amenity-list">${[...(p.hideRent?[]:[`${t('deposit')}: ${money(p.deposit)}`]),...localized(p,'terms')].map(f=>`<li>${f}</li>`).join('')}</ul><div class="terms-note">${p.contactOnly?'':t('termsDisclaimer')+'<br><br>'}<a href="${p.sourceUrl}" target="_blank" rel="noopener noreferrer">${p.contactOnly?(language==='es'?'Ficha histórica de la propiedad':'Historical property profile'):t('sourceLabel')} <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>${p.contactOnly?'':`<div style="margin-top:23px">${applyLink('button-solid',' '+arrow)}</div>`}</div></section>
     ${contactSection()}`;
   }
-  function syncCardPhotoControls(card,index) {
-    const p=P.find(p=>p.slug===card.dataset.propertySlug),count=window.OaktownCards.gallery(DATA,p||{}).length;
-    const dots=[...card.querySelectorAll('[data-card-photo-index]')];
-    const focused=dots.includes(document.activeElement);
-    const start=Math.max(0,Math.min(index-2,count-dots.length));
-    dots.forEach((button,i)=>{button.dataset.cardPhotoIndex=String(start+i);button.setAttribute('aria-label',t('photoLabel')+' '+(start+i+1));button.setAttribute('aria-pressed',String(start+i===index));});
-    if(focused)dots.find(button=>Number(button.dataset.cardPhotoIndex)===index)?.focus({preventScroll:true});
-  }
   function confirmAction(element) {
     if(!element||reducedMotion.matches||document.documentElement.classList.contains('motion-off'))return;
     element.classList.remove('ux-confirm');void element.offsetWidth;element.classList.add('ux-confirm');
     element.addEventListener('animationend',()=>element.classList.remove('ux-confirm'),{once:true});
-  }
-  async function selectCardPhoto(card,index) {
-    const p=P.find(p=>p.slug===card.dataset.propertySlug),images=window.OaktownCards.gallery(DATA,p||{});
-    if(!images.length)return;
-    index=(index+images.length)%images.length;
-    stopCardSlideshow(false);card.dataset.manualPhoto='true';
-    const generation=(Number(card.dataset.photoRequest)||0)+1;card.dataset.photoRequest=String(generation);card.dataset.pendingPhotoIndex=String(index);
-    const media=card.querySelector('.card-media'),status=card.querySelector('[data-card-photo-status]');
-    media.setAttribute('aria-busy','true');
-    const img=new Image();img.className='property-image property-preview';img.alt='';img.setAttribute('aria-hidden','true');img.decoding='async';img.src=imageUrl(images[index],1200);
-    let deadline;
-    const loaded=await Promise.race([img.decode().then(()=>true,()=>false),new Promise(resolve=>{deadline=setTimeout(()=>resolve(false),5000);})]);
-    clearTimeout(deadline);
-    if(!card.isConnected||Number(card.dataset.photoRequest)!==generation){img.removeAttribute('src');return;}
-    media.removeAttribute('aria-busy');delete card.dataset.pendingPhotoIndex;
-    if(!loaded){img.removeAttribute('src');status.textContent=t('galleryError');return;}
-    const previousPhotos=[...card.querySelectorAll('.property-preview')];
-    // Keep the last visible photo underneath until the new one has faded in.
-    // Only the selected image carries is-current, including during rapid clicks.
-    previousPhotos.forEach(previous=>{previous.style.opacity='1';previous.classList.remove('is-current');});
-    card.querySelector('.property-image-wrap').append(img);
-    const animate=!reducedMotion.matches&&!document.documentElement.classList.contains('motion-off');
-    if(animate)void img.offsetWidth;
-    img.classList.add('is-current');
-    card.dataset.selectedPhoto=String(index);card.classList.toggle('is-previewing',index!==0);
-    const retire=()=>previousPhotos.forEach(previous=>previous.remove());
-    if(animate)setTimeout(retire,320);else retire();
-    syncCardPhotoControls(card,index);status.textContent=t('photoLabel')+' '+(index+1)+' / '+images.length;
-    confirmAction(card.querySelector(`[data-card-photo-index="${index}"]`));
-  }
-  function cardSlideshowEnabled() {
-    return pointerPreview.matches&&!reducedMotion.matches&&!document.documentElement.classList.contains('motion-off')&&!document.hidden;
-  }
-  function stopCardSlideshow(reset=true) {
-    const state=cardSlideshow;if(!state)return;
-    cardSlideshow=null;
-    clearTimeout(state.timer);clearTimeout(state.deadline);
-    state.cleanup.forEach(clearTimeout);
-    state.pending?.removeAttribute('src');
-    if(reset){
-      state.card.classList.remove('is-previewing');state.card.dataset.selectedPhoto='0';
-      state.card.querySelectorAll('.property-preview').forEach(img=>img.remove());syncCardPhotoControls(state.card,0);
-    }
-  }
-  function startCardSlideshow(card) {
-    if(!cardSlideshowEnabled()||cardSlideshow?.card===card||card?.dataset.manualPhoto)return;
-    stopCardSlideshow();
-    const property=P.find(p=>p.slug===card?.dataset.propertySlug);
-    const images=property?DATA.images[property.imageKey]:[];
-    if(!card||card.hidden||images.length<2)return;
-    const state={card,cursor:0,timer:0,deadline:0,pending:null,cleanup:new Set(),failed:new Set()};
-    cardSlideshow=state;
-    const current=()=>cardSlideshow===state&&card.isConnected&&!card.hidden&&cardSlideshowEnabled();
-    const schedule=delay=>{state.timer=setTimeout(advance,delay);};
-    const retireOld=()=>{
-      const old=[...card.querySelectorAll('.property-preview:not(.is-current)')];
-      if(!old.length)return;
-      const timer=setTimeout(()=>{old.forEach(img=>img.remove());state.cleanup.delete(timer);},350);
-      state.cleanup.add(timer);
-    };
-    async function advance() {
-      if(!current()){if(cardSlideshow===state)stopCardSlideshow();return;}
-      let index=(state.cursor+1)%images.length;
-      while(state.failed.has(index))index=(index+1)%images.length;
-      state.cursor=index;
-      if(index===0){
-        card.querySelectorAll('.property-preview').forEach(img=>img.classList.remove('is-current'));
-        card.classList.remove('is-previewing');card.dataset.selectedPhoto='0';
-        syncCardPhotoControls(card,0);retireOld();schedule(1500);return;
-      }
-      const img=new Image();state.pending=img;
-      img.className='property-image property-preview';img.alt='';img.setAttribute('aria-hidden','true');img.decoding='async';
-      img.src=imageUrl(images[index],1200);
-      const loaded=await Promise.race([
-        img.decode().then(()=>true,()=>false),
-        new Promise(resolve=>{state.deadline=setTimeout(()=>resolve(false),5000);})
-      ]);
-      clearTimeout(state.deadline);
-      if(!current()){img.remove();return;}
-      state.pending=null;
-      if(!loaded){
-        img.removeAttribute('src');state.failed.add(index);
-        if(state.failed.size===images.length-1){stopCardSlideshow();return;}
-        schedule(1500);return;
-      }
-      card.querySelectorAll('.property-preview').forEach(previous=>previous.classList.remove('is-current'));
-      img.classList.add('is-current');card.querySelector('.property-image-wrap').append(img);
-      card.classList.add('is-previewing');card.dataset.selectedPhoto=String(index);syncCardPhotoControls(card,index);
-      img.animate?.([{opacity:0},{opacity:1}],{duration:300,easing:'ease-out'});
-      retireOld();schedule(1500);
-    }
-    schedule(650);
   }
   function savedView() {
     const value=history.state?.oaktownView;
@@ -414,7 +311,7 @@
     transitionSource=null;
   }
   function routedDraw() {
-    stopCardSlideshow();
+
     positionGeneration++;restoringPosition=false;
     const generation=++routeGeneration;
     const route=location.hash;
@@ -434,7 +331,6 @@
       const target=app.querySelector('.detail-cover-photo');
       if(target&&currentView==='detail:'+selection.slug){
         target.style.viewTransitionName='rental-photo';
-        target.removeAttribute('srcset');target.src=source.currentSrc||source.src;
         await Promise.race([target.decode().catch(()=>{}),new Promise(resolve=>setTimeout(resolve,200))]);
       }
     });
@@ -446,7 +342,7 @@
   }
   const closeMenu=()=>{mobileNav.hidden=true;menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',t('openMenu'));};
   function activateFilter(filter) {
-    stopCardSlideshow();
+
     selectedFilter=filter;
     const cards=app.querySelectorAll('.property-card');
     cards.forEach(card => {
@@ -462,26 +358,11 @@
     const form=app.querySelector('#home-search');if(form){form.elements.neighborhood.value=selectedFilter;form.elements.bedrooms.value=selectedBedrooms;form.elements.bathrooms.value=selectedBathrooms;}
     rememberView();
   }
-  function selectCollectionLayout(layout) {
-    if(!['gallery','grid'].includes(layout))return;
-    stopCardSlideshow(false);
-    collectionLayout=layout;
-    try{localStorage.setItem('oaktown-layout',layout);}catch{}
-    const collection=app.querySelector('.signature-collection');
-    if(!collection)return;
-    collection.dataset.layout=layout;
-    collection.querySelectorAll('[data-layout-button]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.layoutButton===layout)));
-    const viewport=collection.querySelector('.collection-viewport');
-    if(layout==='gallery')viewport.setAttribute('tabindex','0');else viewport.removeAttribute('tabindex');
-    viewport.scrollTo({left:0,behavior:'instant'});
-    collection.dispatchEvent(new Event('oaktown:collection-layout'));
-    rememberView();
-  }
   function galleryStep(step) {
     const p=P.find(x=>'detail:'+x.slug===currentView);if(!p)return;
     const imgs=DATA.images[p.imageKey];if(!imgs.length)return;currentGalleryIndex=(currentGalleryIndex+step+imgs.length)%imgs.length;
     const src=imageUrl(imgs[currentGalleryIndex],1500), alt=DATA.photoAlts?.[imgs[currentGalleryIndex]]||p.name+' — '+t('photoLabel')+' '+(currentGalleryIndex+1);
-    app.querySelectorAll('.gallery-active, .detail-cover-photo, .lightbox[open] .lightbox-image img').forEach(img=>{img.classList.remove('image-unavailable');img.removeAttribute('srcset');img.src=src;img.alt=alt;});
+    app.querySelectorAll('.gallery-active, .lightbox[open] .lightbox-image img').forEach(img=>{img.classList.remove('image-unavailable');img.removeAttribute('srcset');img.src=src;img.alt=alt;});
     app.querySelectorAll('.gallery-error').forEach(el=>el.hidden=true);
     app.querySelectorAll('.gallery-count').forEach(el=>el.textContent=String(currentGalleryIndex+1).padStart(el.closest('dialog')?2:1,'0')+' / '+imgs.length);
     galleryPlayback?.select(currentGalleryIndex);
@@ -497,7 +378,7 @@
     app.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
   }
   function draw(preservePosition=false) {
-    stopCardSlideshow();
+
     positionGeneration++;restoringPosition=false;
     const saved=savedView();
     let hash;try{hash=decodeURIComponent(location.hash.slice(1));}catch{hash='';}
@@ -514,7 +395,6 @@
     if(restore&&view==='home'){
       selectedFilter=restore.filter==='All'||typeof restore.filter==='string'&&P.some(home=>restore.filter.split('|').includes(home.neighborhood))?restore.filter:'All';
       selectedBedrooms=String(restore.bedrooms||'');selectedBathrooms=String(restore.bathrooms||'');
-      collectionLayout=restore.layout==='grid'?'grid':'gallery';
     } else if(neighborhoodRoute&&!preservePosition){
       selectedFilter=P.some(home=>home.neighborhood===neighborhood)?neighborhood:'All';
       selectedBedrooms='';selectedBathrooms='';
@@ -528,7 +408,7 @@
       galleryPlayback?.destroy();
       galleryPlayback = null;
       cleanupEffects();closeGallery();
-      currentView=view;if(!preservePosition)currentGalleryIndex=restore&&p?Math.min(Math.max(0,Number(restore.galleryIndex)||0),Math.max(0,DATA.images[p.imageKey].length-1)):p&&pendingPhoto?.slug===p.slug?pendingPhoto.index:0;
+      currentView=view;if(!preservePosition)currentGalleryIndex=restore&&p?Math.min(Math.max(0,Number(restore.galleryIndex)||0),Math.max(0,DATA.images[p.imageKey].length-1)):0;
       pendingPhoto=null;
       app.classList.toggle('signature-home',!p&&!resource);
       app.classList.toggle('signature-property',!!p && !privatePreview);
@@ -542,15 +422,14 @@
         galleryPlayback = window.OaktownEffects.mountSlideshow({
           strip: app.querySelector('.gallery-thumbs'), surface: app.querySelector('.gallery-main'), dialog, language,
           currentImage: () => app.querySelector('.gallery-active'),
-          advance: () => galleryStep(1)
+          advance: () => galleryStep(1), progressStyle: 'thumbnail-wipe'
         });
         galleryPlayback.select(currentGalleryIndex);
       }
       if(p&&(preservePosition||currentGalleryIndex))galleryStep(0);
       const stopEffects=window.OaktownEffects.mount(app,{t});
       const stopSignature=window.OaktownSignature?.mount(app)||(()=>{});
-      const stopCollection=window.OaktownCollection?.mount(app)||(()=>{});
-      cleanupEffects=()=>{stopCollection();stopEffects();stopSignature();};
+      cleanupEffects=()=>{stopEffects();stopSignature();};
       if(p&&!preservePosition){const heading=app.querySelector('h1');heading.tabIndex=-1;heading.focus({preventScroll:true});}
     }
     renderedHash=location.hash;
@@ -614,18 +493,15 @@
     document.addEventListener('click',e=>{if(!details.contains(e.target)||e.target.closest('a'))details.open=false;});
   });
   app.addEventListener('click',e=>{
-    const layout=e.target.closest('[data-layout-button]');if(layout){selectCollectionLayout(layout.dataset.layoutButton);return;}
-    const photoControl=e.target.closest('[data-card-photo-index],[data-card-photo-step]');
-    if(photoControl){const card=photoControl.closest('.property-card');const index=photoControl.hasAttribute('data-card-photo-index')?Number(photoControl.dataset.cardPhotoIndex):Number(card.dataset.pendingPhotoIndex??card.dataset.selectedPhoto??0)+Number(photoControl.dataset.cardPhotoStep);selectCardPhoto(card,index);return;}
 
     if(e.target.closest('.back-link')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey)pendingHomeRestore=lastHomeSnapshot;
     const listing=e.target.closest('.property-card a[href^="#home/"]');
     if(listing&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){
       const card=listing.closest('.property-card');
-      pendingPhoto={slug:card.dataset.propertySlug,index:Number(card.dataset.selectedPhoto)||0};
-      stopCardSlideshow(false);
+      pendingPhoto={slug:card.dataset.propertySlug};
+
       activeTransition?.skipTransition();clearTransitionNames();
-      const source=card.querySelector('.property-preview.is-current')||card.querySelector('.property-image:not(.property-preview)');
+      const source=card.querySelector('.property-image');
       if(source?.naturalWidth&&!reducedMotion.matches&&!document.documentElement.classList.contains('motion-off')&&document.startViewTransition){
         source.getAnimations().forEach(animation=>animation.cancel());
         source.style.transition='none';source.style.opacity='1';
@@ -636,15 +512,10 @@
     const filter=e.target.closest('[data-filter]');if(filter){activateFilter(filter.dataset.filter);return;}
     const thumb=e.target.closest('[data-gallery-index]');if(thumb){const p=P.find(x=>'detail:'+x.slug===currentView);if(p)galleryStep(Number(thumb.dataset.galleryIndex)-currentGalleryIndex);return;}
     const step=e.target.closest('[data-gallery-step]');if(step)galleryStep(Number(step.dataset.galleryStep));
-    if(e.target.closest('[data-open-gallery],[data-cover-gallery]')&&app.querySelector('.lightbox')){app.querySelector('.lightbox').showModal();document.body.classList.add('gallery-is-open');galleryStep(0);}
+    if(e.target.closest('[data-open-gallery],[data-cover-gallery]')&&app.querySelector('.lightbox')){app.querySelector('.lightbox').showModal();document.body.classList.add('gallery-is-open');galleryStep(e.target.closest('[data-cover-gallery]')?-currentGalleryIndex:0);}
     if(e.target.closest('[data-close-gallery]'))closeGallery();
   });
   document.addEventListener('keydown',e=>{
-    const layout=e.target.closest?.('[data-layout-button]');
-    if(layout&&['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){
-      e.preventDefault();const next=e.key==='Home'?'gallery':e.key==='End'?'grid':layout.dataset.layoutButton==='gallery'?'grid':'gallery';
-      selectCollectionLayout(next);app.querySelector('[data-layout-button="'+next+'"]').focus();
-    }
     if(!skyHeader&&e.key==='Escape'&&!mobileNav.hidden){closeMenu();menu.focus();}
     const viewer=app.querySelector('.lightbox[open]');
     if(viewer && e.key==='Tab'){
@@ -665,21 +536,10 @@
   app.addEventListener('load',e=>{if(e.target.matches('img'))e.target.classList.remove('image-unavailable');},true);
   app.addEventListener('touchstart',e=>{if(e.target.closest('.gallery-main,.lightbox-image'))touchStart={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
   app.addEventListener('touchend',e=>{if(!touchStart)return;const dx=e.changedTouches[0].clientX-touchStart.x,dy=e.changedTouches[0].clientY-touchStart.y;touchStart=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5)galleryStep(dx>0?-1:1);},{passive:true});
-  app.addEventListener('pointerover',e=>{
-    const card=e.target.closest('.property-card');
-    if(card&&!card.contains(e.relatedTarget)&&e.pointerType!=='touch')startCardSlideshow(card);
-  });
-  app.addEventListener('pointerout',e=>{
-    const card=e.target.closest('.property-card');
-    if(card===cardSlideshow?.card&&!card.contains(e.relatedTarget))stopCardSlideshow();
-  });
   document.getElementById('motion-toggle').addEventListener('click',()=>queueMicrotask(()=>{
-    if(document.documentElement.classList.contains('motion-off')){stopCardSlideshow();activeTransition?.skipTransition();}
+    if(document.documentElement.classList.contains('motion-off')){activeTransition?.skipTransition();}
   }));
-  reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches){stopCardSlideshow();activeTransition?.skipTransition();}});
-  pointerPreview.addEventListener('change',()=>{if(!pointerPreview.matches)stopCardSlideshow();});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCardSlideshow();});
-  window.addEventListener('blur',()=>stopCardSlideshow());
+  reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches){activeTransition?.skipTransition();}});
   document.addEventListener('click',e=>{
     const link=e.target.closest('a[href^="#"]');
     if(!link||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
@@ -688,7 +548,7 @@
   });
   app.addEventListener('scroll',e=>{if(e.target.matches('.collection-viewport'))scheduleViewSave();},true);
   ['wheel','touchstart','pointerdown','keydown'].forEach(name=>window.addEventListener(name,()=>{positionGeneration++;restoringPosition=false;},{passive:true}));
-  window.addEventListener('pagehide',()=>{stopCardSlideshow();clearTimeout(viewSaveTimer);rememberView();});
+  window.addEventListener('pagehide',()=>{clearTimeout(viewSaveTimer);rememberView();});
   window.addEventListener('popstate',()=>{if(location.hash===renderedHash)routedDraw();});
   window.addEventListener('hashchange',routedDraw);
   if (skyHeader) window.addEventListener('pageshow', event => {

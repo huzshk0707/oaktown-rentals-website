@@ -5,7 +5,7 @@
   window.OaktownCollection = {
     mount(root) {
       const collection=root.querySelector('.signature-collection');
-      if(!collection)return ()=>{};
+      if(!collection||collection.dataset.layout!=='gallery')return ()=>{};
       const viewport=collection.querySelector('.collection-viewport');
       const controls=collection.querySelector('.collection-bottom');
       const reduce=matchMedia('(prefers-reduced-motion: reduce)');

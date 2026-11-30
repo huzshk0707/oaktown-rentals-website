@@ -1,3 +1,10 @@
+# Static grid and property gallery refinement
+
+- [x] Remove homepage layout choice, visible result count and card slideshow; preserve filters and static lead images.
+- [x] Keep property hero fixed and replace lower gallery thumbnail progress bar with white overlay; preserve playback and manual controls.
+- [x] Update regression scripts and pass source checks.
+- [ ] Confirm hosted browser and visual acceptance before release (PR #52).
+
 # Contact page redesign
 
 - [x] Owner approved dedicated bilingual Contact design and release.

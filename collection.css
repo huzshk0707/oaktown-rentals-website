@@ -212,3 +212,9 @@ body.rental-site .signature-collection .property-details-line>a {
   body.rental-site .signature-collection .card-specs {font-size:13px;min-block-size:calc(4.5em + 16px);gap:8px;}
   body.rental-site .signature-collection .property-price {font-size:23px;}
 }
+
+
+/* Static grid: retain the Boutique card design and responsive equal dimensions. */
+body.rental-site .signature-collection[data-layout=grid] .property-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+@media(min-width:1280px){body.rental-site .signature-collection[data-layout=grid] .property-grid {grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:700px){body.rental-site .signature-collection[data-layout=grid] .property-grid {grid-template-columns:minmax(0,1fr);}}

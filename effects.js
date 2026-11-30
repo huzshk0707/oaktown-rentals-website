@@ -22,7 +22,7 @@
   setRoot();
   window.OaktownEffects = {
     // Use one animation as both the visible progress bar and the advance clock.
-    mountSlideshow({strip, surface, dialog, currentImage, advance, language}) {
+    mountSlideshow({strip, surface, dialog, currentImage, advance, language, progressStyle='bar'}) {
       const holder = strip.parentElement;
       const playsInDialog = holder.parentElement === dialog;
       const toggle = holder.querySelector('[data-playback]');
@@ -60,7 +60,7 @@
           - (strip.clientWidth - active.offsetWidth) / 2;
         if (strip.children.length > 1) {
           animation = active.querySelector('.photo-fill').animate(
-            [{transform:'scaleX(0)'}, {transform:'scaleX(1)'}], {duration:6000, fill:'both'}
+            progressStyle==='thumbnail-wipe' ? [{transform:'scaleX(1)'}, {transform:'scaleX(0)'}] : [{transform:'scaleX(0)'}, {transform:'scaleX(1)'}], {duration:6000, fill:'both'}
           );
           animation.pause();
           animation.onfinish = advance;
