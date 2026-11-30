@@ -82,7 +82,6 @@ body { background:var(--ink);color:var(--cream); }
 .amenities { background:var(--ink2); }
 .amenity-list li { color:var(--cream2);border-color:var(--line); }
 .terms-note { background:var(--brand-deep);color:var(--cream2);border-color:var(--line); }
-.mini-card { background:#365b43; }
 .lightbox { background:var(--brand-deep);color:var(--cream); }
 .lightbox::backdrop { background:#0a2219f2; }
 @media(max-width:850px) {
@@ -276,7 +275,6 @@ body.rental-site {
   & .amenities .display-title { font-size:38px; }
   & .amenity-list li { border-color:var(--line);color:var(--cream2);font-size:16px; }
   & .terms-note { color:var(--muted);background:none;border-color:var(--line);padding:20px 0; }
-  & .mini-card span { background:var(--brand-deep);color:var(--cream); }
   & .lightbox { width:100%;background:var(--brand-deep);color:var(--cream); }
   & .lightbox button { color:var(--cream); }
 
@@ -577,7 +575,7 @@ body.rental-site {
   & .editorial-section,& .community-section,& .vacation-feature,& .footer,
   & .amenities { background:var(--surface); }
   & .editorial-photo-secondary { border-color:var(--surface); }
-  & .editorial-photo,& .vacation-photo,& .gallery-main,& .mini-card { background:var(--photo-ground); }
+  & .editorial-photo,& .vacation-photo,& .gallery-main { background:var(--photo-ground); }
   & .editorial-photo-caption { background:var(--paper);color:var(--ink); }
   & .collection .property-image-wrap { background:var(--photo-ground); }
   & .filter-chip { color:var(--ink); }
@@ -603,7 +601,6 @@ body.rental-site {
   & .gallery-open>span,& .gallery-controls button {
     background:var(--brand-deep);color:var(--paper);
   }
-  & .mini-card span { background:var(--paper);color:var(--ink); }
   & .lightbox::backdrop { background:#fffefbf2; }
   & .lightbox button { color:var(--ink);border-color:var(--line); }
   & .detail-cover { background:var(--photo-ground);color:var(--ink); }
