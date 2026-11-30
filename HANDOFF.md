@@ -1,6 +1,6 @@
 # Contact page redesign · hp
 
-Owner confirmed Community #45 live and approved the Contact redesign and production release. Base `686d9cc225b66688e565c56e07ab74431be9ed53`. Claim 2026-11-30T04:51:51.082Z, expires 2026-11-30T05:21:51.082Z. Scope: dedicated contact route only, existing contact details, showing picker using existing SMS routing, bilingual and responsive. NEXT STEP: implement route, CSS and verification; preserve property detail contact sections, CMS #39 and booking #38.
+Owner confirmed Community #45 live and approved Contact production release. Base `686d9cc`, rollback same. Dedicated Contact layout and bilingual links implemented; property detail contact panel unchanged. Actual renderer and delegated change handler tested in memory against all six source listings in EN/ES (46 assertions passed); full app.js syntax compiled. Test file: `node --test tests/contact-route.test.cjs`. Hosted browser/visual/a11y checks blocked by network DNS in this environment; no production smoke test claimed. NEXT STEP: confirm exact preview deployment and release approved scope; verify live route afterward. CMS #39 and booking #38 untouched.
 
 # Community page redesign · Felix
 
