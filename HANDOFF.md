@@ -1,3 +1,7 @@
+# Darker homepage navigation · hp
+
+Owner approved the existing 40% veil and requested darker logo and lettering. Draft PR #55 from `6088aa1`. Added homepage sky-surface foreground-only CSS: deep forest ink #102018, logo brightness .55 and full opacity, 600-weight navigation and utility labels with subtle light edge contrast. Original artwork and background gradient unchanged, as are all other routes. Source scope and gradient preservation verified; rendered contrast and browser checks pending. Claim released. NEXT STEP: visual/release approval and production verification.
+
 # Homepage header veil — 40 percent · hp
 
 Owner requested a lighter homepage following release #53. Draft PR #54 from `b3f3536`. Homepage sky only: desktop gradient 40%→33%→8%→0, height 130px (was 166); compact 40%→35%→10%→0, height 115px (was 140). Verified both gradient definitions and unchanged shared CSS. Live visual/contrast check pending. Claim released. NEXT STEP: merge revision and verify deployed header.
