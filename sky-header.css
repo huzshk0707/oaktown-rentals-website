@@ -376,3 +376,17 @@ body:is(.rental-site, .mint-page, .missing-page) .sky-header .menu-button { disp
 .missing-page main { padding: calc(var(--listing-header-height) + 64px) 24px 64px; text-align: center; }
 .missing-page h1 { font: 400 70px/1.1 var(--serif); margin: 0; }
 .missing-page main a { text-decoration: underline; }
+
+
+/* Lighter photographic veil on the rental homepage only. Preserve ivory
+   navigation on interior pages and the vacation page's separate treatment. */
+body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"]::before {
+  height: 166px;
+  background: linear-gradient(180deg, #f7f4edbd 0, #f7f4eda3 63px, #f7f4ed29 112px, transparent 166px);
+}
+@media (max-width: 850px), (max-height: 559px) {
+  body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"]::before {
+    height: 140px;
+    background: linear-gradient(180deg, #f7f4edcc 0, #f7f4eda8 58px, #f7f4ed33 98px, transparent 140px);
+  }
+}
