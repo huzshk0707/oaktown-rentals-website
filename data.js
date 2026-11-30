@@ -265,11 +265,11 @@ window.OAKTOWN_DATA = {
       features: ['Original oak flooring', '3 bedrooms / 1 bathroom', 'Two-car garage', 'Laundry area', 'Unfinished basement', 'Convenient St. Matthews location'],
       terms: ['Tenants pay utilities', 'One-year lease listed', 'Pet terms and screening requirements: confirm before applying'],
       sourceUrl: 'https://tuba-parsnip-36cr.squarespace.com/115-colonial-drive',
-      editorialNote: 'Rent and deposit from the current Colonial Drive listing.'
+      editorialNote: 'Rent and deposit confirmed by owner on 2026-11-30.'
     },
     {
       slug: '4005-smallboat-ct', name: '4005 Smallboat Ct', neighborhood: 'Okolona', city: 'Louisville, Kentucky',
-      rent: 1525, deposit: 1525, bedrooms: 3, bathrooms: 1, imageKey: 'smallboat',
+      rent: 1400, deposit: 1400, bedrooms: 3, bathrooms: 1, imageKey: 'smallboat',
       eyebrow: 'Everyday ease', label: 'Comfort all around',
       labelEs: 'Comodidad en cada rincón',
       descriptionEs: [
@@ -293,7 +293,7 @@ window.OAKTOWN_DATA = {
     },
     {
       slug: '1106-cherokee-rd-unit-8', name: '1106 Cherokee Rd · #8', neighborhood: 'Cherokee Triangle', city: 'Louisville, Kentucky',
-      rent: 950, deposit: 950, bedrooms: 1, bathrooms: 1, imageKey: 'cherokee8',
+      rent: 899, deposit: 899, bedrooms: 1, bathrooms: 1, imageKey: 'cherokee8',
       eyebrow: 'Old Louisville character', label: 'A little more charm',
       labelEs: 'Un toque más de encanto',
       descriptionEs: [
@@ -313,11 +313,11 @@ window.OAKTOWN_DATA = {
       features: ['Hardwood flooring', 'Granite kitchen counters', 'Gas stove', 'Tiled bathroom', 'Window A/C', 'Covered courtyard walkway'],
       terms: ['Tenants pay LG&E', 'One-year lease listed', 'Pet terms: confirm before applying'],
       sourceUrl: 'https://tuba-parsnip-36cr.squarespace.com/1106-cherokee-rd-8',
-      editorialNote: 'Rent/deposit from current Squarespace details. Confirm current availability before publishing this listing as available.'
+      editorialNote: 'Rent and deposit confirmed by owner on 2026-11-30. Confirm current availability before publishing this listing as available.'
     },
     {
       slug: '1824-w-madison', name: '1824 W Madison', neighborhood: 'Russell', city: 'Louisville, Kentucky',
-      rent: null, deposit: null, bedrooms: 3, bathrooms: 1, imageKey: 'madison',
+      rent: 1100, deposit: 1100, bedrooms: 3, bathrooms: 1, imageKey: 'madison',
       label: 'A house with room downstairs', labelEs: 'Una casa con espacio en el sótano',
       summary: 'Three bedrooms, a second living area downstairs, and a deck overlooking a fenced yard.',
       summaryEs: 'Tres dormitorios, una segunda sala en el sótano y una terraza con vistas al patio cercado.',
@@ -325,8 +325,8 @@ window.OAKTOWN_DATA = {
       descriptionEs: ['La planta principal tiene dos dormitorios, un baño completo, cocina, comedor y sala. En el sótano hay un tercer dormitorio, otra sala, lavandería y espacio de almacenamiento.'],
       features: ['Hard-surface floors', 'Fenced backyard', 'Deck', 'Dishwasher'],
       featuresEs: ['Pisos de superficie dura', 'Patio cercado', 'Terraza', 'Lavavajillas'],
-      terms: ['Contact Oaktown for current rent, deposit, fees, lease terms and availability.'],
-      termsEs: ['Consulta con Oaktown el alquiler, el depósito, los cargos, las condiciones del contrato y la disponibilidad actuales.'],
+      terms: ['Contact Oaktown for fees, lease terms and availability.'],
+      termsEs: ['Consulta con Oaktown los cargos, las condiciones del contrato y la disponibilidad actuales.'],
       sourceUrl: 'https://tuba-parsnip-36cr.squarespace.com/1824-w-madison'
     },
     {
