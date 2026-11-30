@@ -1,6 +1,6 @@
 # Final masthead polish · hp
 
-Owner verified and approved the live #56 header and explicitly requested production release of three refinements: larger navigation font, slightly wider spacing, softer corners. Base `2b87d74a0882d711e367be1a7356d1b597cffd65`. Claim 2026-11-30T19:09:34.334Z, expires 2026-11-30T19:39:34.334Z. Preserve logo, hero, colors and mobile menu. NEXT STEP: implement scoped polish and release.
+Owner approved the live #56 forest-green masthead and explicitly authorized production release of the refinements. PR #57 from `2b87d74`: desktop type clamp 17/1.24vw/22 → 18/1.36vw/24; desktop gap 18/2.4vw/48 → 20/2.6vw/52; masthead radius 8→12px. All other CSS unchanged, including logo artwork, hero, mobile menu, veil and interior header. Exact reverse-diff source check passed; hosted visual and responsive fit checks remain pending. Claim released. NEXT STEP: merge approved scoped changes and verify live header in both languages, especially near desktop breakpoint.
 
 # Homepage navigation · Felix
 
