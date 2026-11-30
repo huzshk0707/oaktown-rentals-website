@@ -1,6 +1,6 @@
 # Universal forest-green masthead · hp
 
-Owner requests the approved inset forest-green navigation on every public route and after scrolling below the homepage hero, including Lobster Nirvana. Base `67902ba36e19299fda54ede2bdd251cc94f644df`. Claim 2026-11-30T19:11:40.153Z, expires 2026-11-30T19:41:40.153Z. Preserve shared navigation functionality, logo, header dimensions, ivory dropdowns and Lobster section navigation. NEXT STEP: generalize shared masthead style and update regressions. Private admin remains out of scope.
+Owner requested the approved inset forest-green header everywhere, including below homepage hero, rental detail pages, Community, Contact, FAQ and Lobster Nirvana. Draft PR #58 from `67902ba`. Generalized exactly the existing masthead rule to both public header surfaces and the three public body classes. The approved gradient, ivory logo, 12px corner radius, serif sizes, spacing, ivory dropdowns and reduced-motion/forced-colors behavior remain unchanged. The surrounding ivory header canvas remains on non-hero routes, preventing page content showing through the margins. Header behavior and vacation local nav unchanged; private admin unaffected. Exact reverse-diff CSS check passed; updated 14-route browser assertions and scroll checks compile but were not executed here. Claim released. NEXT STEP: review/release approval and verify all public routes in browser.
 
 # Final masthead polish · hp
 
