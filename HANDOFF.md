@@ -1,3 +1,7 @@
+# Community page redesign · Felix
+
+Felix claimed `felix/community-redesign` at 2026-11-30T04:16:22Z. Claim expires 2026-11-30T04:46:22Z. Base `94ed42db28c988bbfba500c4412ab4c93e76ee6f` includes verified live FAQ PR #44. NEXT STEP: verify neighborhood photographs and descriptions, then build and test the bilingual Community page in a draft PR.
+
 # Homepage FAQ ready for visual review · Felix released
 
 Felix released the claim at 2026-11-30T02:45:28Z. Draft PR #44 tracks issue #36 from `a21fc24`. Verified runtime `469badc` on Cloudflare. Chromium passed eight EN/ES layouts, native keyboard and touch, measured expansion and collapse, reduced motion, 16 FAQ axe scans, 103 ordered gallery photos and all 14 navigation routes at two viewports. [Preview, media and test results](docs/oaktown-signature/homepage-faq/README.md). NEXT STEP: owner opens the Cloudflare preview below Lobster Nirvana and approves the FAQ visuals in issue #36.
