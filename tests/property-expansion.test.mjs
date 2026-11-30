@@ -33,3 +33,12 @@ for(const language of ['en','es']){
   if(!C.gallery(DATA,tr).length)assert.doesNotMatch(td,/id="gallery"|data-open-gallery/);
  });
 }
+
+
+test('owner-confirmed November 30 rent and deposit',()=>{
+ const expected={'115-colonial-drive':1699,'4005-smallboat-ct':1400,'1106-cherokee-rd-unit-8':899,'1824-w-madison':1100};
+ for(const [slug,amount] of Object.entries(expected)){
+  const p=P.find(p=>p.slug===slug);assert.equal(p.rent,amount);assert.equal(p.deposit,amount);
+ }
+ assert.equal(s.rent,null);assert.equal(s.deposit,null);assert.equal(tr.rent,null);assert.equal(tr.deposit,null);
+});
