@@ -390,3 +390,22 @@ body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="
     background: linear-gradient(180deg, #f7f4ed66 0, #f7f4ed59 58px, #f7f4ed1a 90px, transparent 115px);
   }
 }
+
+
+/* Keep the approved 40% photographic veil; strengthen only its foreground. */
+body.rental-site:has(.signature-home .cinematic-hero) .site-header.sky-header[data-surface="sky"] {
+  --sky-ink: #102018;
+  --sky-accent: #1d3824;
+}
+body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"] .wordmark .brand-logo {
+  filter: brightness(.55) saturate(1.12);
+  opacity: 1;
+}
+body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"] :is(.sky-disclosure > summary, .sky-nav-link) {
+  font-weight: 600;
+  text-shadow: 0 0 3px #faf7ef66;
+}
+body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"] :is(.motion-toggle, .language-switch) {
+  font-weight: 600;
+  text-shadow: 0 0 3px #faf7ef66;
+}
