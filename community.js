@@ -87,14 +87,14 @@
         'Along Bardstown Road in southeast Louisville, Fern Creek has a public park with walking trails and sports courts.',
         'Junto a Bardstown Road, en el sureste de Louisville, Fern Creek cuenta con un parque público con senderos y canchas deportivas.'
       ],
-      author: 'Historic American Buildings Survey',
+      author: 'Historic American Buildings Survey / Library of Congress',
       source: 'https://loc.getarchive.net/media/jacob-johnson-house-7300-bardstown-road-louisville-jefferson-county-ky-6',
       license: 'HABS'
     }
   ];
   const skyline = {
     subject: ['Louisville, Kentucky', 'Louisville, Kentucky'],
-    alt: ['The Louisville skyline beneath a blue sky', 'Edificios del centro de Louisville bajo un cielo azul'],
+    alt: ['The Louisville skyline across the Ohio River', 'Vista del centro de Louisville desde el otro lado del río Ohio'],
     author: 'Matt Ashworth', source: 'https://www.pexels.com/photo/skyscrapers-of-louisville-in-usa-19148164/',
     license: 'Pexels License'
   };

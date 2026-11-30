@@ -6,7 +6,7 @@
 | --- | --- |
 | Felix Junior with the owner | Complete property photography, source-rights records and current-condition review. |
 | Felix | Finish lower property detail sections. Redesign the dedicated Lobster Nirvana experience. |
-| Felix | Add the premium bilingual homepage FAQ in [issue #36](https://github.com/huzshk0707/oaktown-rentals-website/issues/36). Review existing FAQ, Community and Contact pages. |
+| Felix | Homepage FAQ [#44](https://github.com/huzshk0707/oaktown-rentals-website/pull/44) is live. Community redesign [#45](https://github.com/huzshk0707/oaktown-rentals-website/pull/45) is in draft. Dedicated FAQ and Contact review remain. |
 | Felix | Complete website-wide micro-interaction polish after the page work. |
 | Ravi | Rehearse CMS migration on isolated staging. Production currently serves the file catalogue. |
 | Booking team and owner | Complete isolated booking staging acceptance under [issue #37](https://github.com/huzshk0707/oaktown-rentals-website/issues/37). |
@@ -49,7 +49,7 @@ Phase 4B step 1 refines the property opening and fullscreen gallery on the Phase
 | 7 | Branded email and trust improvements | Planned. Requires approved sender/provider, verified company details and relevant legal copy. No invented guarantees or claims. |
 | 8 | Interactive property map | Planned. Requires verified public property locations, accessible list fallback and an approved map/provider approach. |
 | 9 | Lobster Nirvana premium direct-booking experience | Separate [PR #25](https://github.com/huzshk0707/oaktown-rentals-website/pull/25). Preserve booking approval gates; do not merge it into this design task, activate payments or alter inventory. |
-| 10 | Community and neighborhood guides | Verified community links already exist. New guides require authentic local information and creative approval. |
+| 10 | Community and neighborhood guides | Six bilingual neighborhood cards, verified local resources and direct catalogue filters are in draft PR #45. [Photography and local sources](community/PHOTOGRAPHY.md). Owner visual approval is pending. |
 | 11 | Authentic tenant testimonials | Planned. Requires actual approved testimonials and consent. Do not invent quotes, names, ratings or reviews. |
 | 12 | SEO, accessibility, performance and launch preparation | Ongoing technical checks support Phase 1. Full launch requires owner visual/content approval, confirmed photo rights and separate merge/production authorization. Preserve preview noindex until approved. |
 

@@ -1,6 +1,6 @@
 # Community page redesign · Felix
 
-Felix heartbeat 2026-11-30T04:30:19Z, claim expires 2026-11-30T05:00:19Z. Draft PR #45 from `felix/community-redesign` to `main` at base `94ed42d`. Production FAQ #44 verified by comparing deployed runtime and catalogue bytes with main. The bilingual Community renderer, layout, local resource links, seven authentic images and filtered collection entry points are implemented. Syntax passed. NEXT STEP: run and record the Community browser matrix, confirm the hosted photographic crops and preserve the screenshots and recording in `docs/oaktown-signature/community/`.
+Felix heartbeat 2026-11-30T04:34:28Z, claim expires 2026-11-30T05:04:28Z. Draft PR #45 from `felix/community-redesign` to `main` at base `94ed42d`. Live FAQ #44 passed eight bilingual layouts and 16 axe scans. Local Community Chromium passed eight layouts, eight axe scans, twelve card-link journeys, nine asset hashes and both motion preferences. The 14-route navigation check passed on desktop and mobile. The review adjusted the hero caption and photo crops and added [photo and fact provenance](docs/oaktown-signature/community/PHOTOGRAPHY.md). NEXT STEP: check the new runtime on the hosted draft and save final review media and gallery verification in `docs/oaktown-signature/community/`.
 
 # Homepage FAQ ready for visual review · Felix released
 

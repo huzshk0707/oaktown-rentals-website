@@ -11,7 +11,7 @@
   width: min(100% - 2 * var(--community-padding), 1320px);
   margin-inline: auto;
 }
-.community-opening { padding-block: calc(var(--listing-header-height, 88px) + 48px) clamp(48px, 6vw, 96px) }
+.community-opening { padding-block: calc(var(--listing-header-height, 88px) + 48px) clamp(48px, 6vw, 96px); }
 .community-opening-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
@@ -81,11 +81,12 @@ body.rental-site .community-opening h1 {
   height: 100%;
   object-fit: cover;
 }
-.community-skyline {
+.community-skyline img {
+  height: auto;
   aspect-ratio: 1.44;
   background: #d7dad1;
+  object-position: 50% 57%;
 }
-.community-skyline img { object-position: 50% 57%; }
 .community-skyline figcaption, .community-card-photo figcaption {
   font-size: 12px;
   line-height: 1.4;
@@ -139,7 +140,7 @@ body.rental-site .community-heading {
   color: var(--signature-ivory);
   background: #082e22f5;
 }
-.community-card img[src$="cherokee-triangle.webp"] { object-position: 50% 35%; }
+.community-card img[src$="cherokee-triangle.webp"] { object-position: 50% 27%; }
 .community-card img[src$="fern-creek.webp"] { object-position: 50% 40%; }
 body.rental-site .community-card h3 {
   margin: 18px 0 6px;
@@ -158,6 +159,7 @@ body.rental-site .community-card h3 {
   margin-top: auto;
   padding-top: 6px;
 }
+.community-card:focus-within { opacity: 1; transform: none; }
 .community-card > a:is(:hover, :focus-visible) .community-card-action { text-decoration: underline; text-underline-offset: 4px; }
 .community-local-resources {
   padding-block: clamp(52px, 7vw, 98px) clamp(34px, 5vw, 70px);
