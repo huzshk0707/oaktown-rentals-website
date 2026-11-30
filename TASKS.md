@@ -1,7 +1,10 @@
 # Homepage navigation refinement
 
+- [x] Owner-approved typography, spacing and corner refinements in PR #57; source scope checked.
+- [ ] Verify live desktop and mobile header after final release.
+
 - [x] Add an inset forest-green navigation bar over the homepage photography and check both languages, keyboard operation, responsive sizing and reduced motion.
-- [ ] Owner reviews the before-and-after comparison and mobile menu in [PR #56](https://github.com/huzshk0707/oaktown-rentals-website/pull/56). [Browser captures](docs/oaktown-signature/homepage-navigation)
+- [x] Owner verified the live header in [PR #56](https://github.com/huzshk0707/oaktown-rentals-website/pull/56). [Browser captures](docs/oaktown-signature/homepage-navigation)
 
 # Static grid and property gallery refinement
 
