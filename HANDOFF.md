@@ -1,3 +1,7 @@
+# Lighter homepage header veil · hp
+
+Owner requested less whitening over the homepage hero photograph. Base `7628257f91c372220ddbae5e8cf30a85d6574ce9`. Claim 2026-11-30T16:06:41.514Z, expires 2026-11-30T16:36:41.514Z. Scope: homepage photographic header gradient only; preserve logo, navigation, solid ivory header and other pages. NEXT STEP: reduce veil, check scoped change and prepare preview.
+
 # Static property grid and thumbnail refinement · hp
 
 Owner requested grid only, remove visible six-homes count and toggle, static property lead on cards and opening hero, retain lower gallery and replace bar with full thumbnail white reveal. Draft PR #52 from `da07663`. Responsive 3/2/1 columns; live result count remains screen-reader-only. Hero click opens first image; lower gallery retains its own selection and autoplay. White overlay clears left to right on active thumbnail, inactive ones lightly white-tinted; original 6s clock, Pause/Play and reduced motion preserved. Vacation gallery retains its previous bar. 107 source assertions passed using actual six records in EN/ES and all gallery selections; JS syntax compiled. Browser regression scripts updated but not executed in this environment. NEXT STEP: verify hosted preview and actual desktop/mobile geometry and playback, then owner release approval. Claim released.
