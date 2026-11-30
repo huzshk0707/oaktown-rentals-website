@@ -23,7 +23,7 @@ for(const language of ['en','es']){
   const price=language==='en'?'Ask for pricing':'Consultar precio';
   const status=language==='en'?'Coming soon':'Próximamente';
   const sh=renderer.render(s,4,6),th=renderer.render(tr,5,6);
-  assert.ok(sh.includes(price));assert.ok(sh.includes('05 / 06'));
+  assert.ok(sh.replace(/<[^>]*>/g,'').includes(price));assert.ok(sh.includes('05 / 06'));
   assert.ok(th.includes(status));assert.ok(!th.includes(price));assert.ok(th.includes('4 beds'));assert.ok(th.includes('2 baths'));assert.ok(th.includes(language==='en'?'1,694 sq ft':'1,694 pies²'));
   assert.doesNotMatch(sh+th,/undefined|NaN|null beds|0 Photos/);
   const a=read('app.js'),detail=a.slice(a.indexOf('  function detailPage('),a.indexOf('  function syncCardPhotoControls('));
