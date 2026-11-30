@@ -1,3 +1,7 @@
+# Property detail cleanup release · Ravi
+
+Ravi heartbeat 2026-11-30T02:25:57Z, claim expires 2026-11-30T02:55:57Z. PR #43 releases standalone frontend checkpoint `e2f0288` from base and rollback `0a959ea60b17e41e61aad91453b4406c1570fbd6`. Local Chromium verified all six detail-page endings and back links in English and Spanish, 103 photo selections and 56 axe scans. Syntax, unit, navigation, browser, Signature, gallery and public Lobster Nirvana regressions passed. CMS production preparation continues in draft PR #39. NEXT STEP: merge PR #43 and verify `OAKTOWN_BASE_URL=https://oaktownrentals.com node tests/verify-integration.cjs`. The PR records production verification and claim release.
+
 # Marketing gallery order follow-up · Felix
 
 Candidate implements the owner’s Troutwood copy change and five gallery sequences. NEXT STEP: complete browser and hosted asset checks. Heartbeat 2026-11-29T02:11:36Z, expires 2026-11-29T02:41:36Z.

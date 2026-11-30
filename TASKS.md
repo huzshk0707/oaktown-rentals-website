@@ -1,3 +1,8 @@
+# Property detail cleanup
+
+- [x] Verify removal of the rental recommendations across all six property pages in both languages. [Standalone release PR #43](https://github.com/huzshk0707/oaktown-rentals-website/pull/43)
+- [ ] Review the private read-only D1 export and Access hostname coverage before CMS cutover. [Draft PR #39](https://github.com/huzshk0707/oaktown-rentals-website/pull/39)
+
 # Gallery marketing order
 
 - [x] Review and arrange the five published galleries and remove the bilingual Troutwood note. [Order and rename map](docs/oaktown-photography/README.md#marketing-gallery-order)
