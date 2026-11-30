@@ -1,8 +1,15 @@
+# Community page redesign
+
+- [x] Confirm the homepage FAQ in production and branch from `94ed42d`.
+- [x] Redesign the bilingual Community page with six photographic neighborhood cards, direct filter links and six verified resources. [Draft PR #45](https://github.com/huzshk0707/oaktown-rentals-website/pull/45) · [Photo and fact sources](docs/oaktown-signature/community/PHOTOGRAPHY.md)
+- [ ] Record hosted browser regressions and desktop/mobile review media.
+- [ ] Owner reviews the isolated preview and gives visual approval in PR #45.
+
 # Homepage FAQ
 
 - [x] Build the bilingual homepage FAQ after Lobster Nirvana with five verified answers. [Draft PR #44](https://github.com/huzshk0707/oaktown-rentals-website/pull/44)
 - [x] Verify the preview and save desktop, tablet, mobile and accordion recording evidence. [Browser checks](docs/oaktown-signature/homepage-faq/README.md)
-- [ ] Owner reviews the preview and records visual approval in [issue #36](https://github.com/huzshk0707/oaktown-rentals-website/issues/36).
+- [x] Owner approved the visuals. PR #44 merged and the live FAQ passed the EN/ES browser and accessibility checks.
 
 # Property detail cleanup
 

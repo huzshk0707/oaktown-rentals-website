@@ -1,3 +1,7 @@
+# Community page redesign · Felix
+
+Felix heartbeat 2026-11-30T04:34:28Z, claim expires 2026-11-30T05:04:28Z. Draft PR #45 from `felix/community-redesign` to `main` at base `94ed42d`. Live FAQ #44 passed eight bilingual layouts and 16 axe scans. Local Community Chromium passed eight layouts, eight axe scans, twelve card-link journeys, nine asset hashes and both motion preferences. The 14-route navigation check passed on desktop and mobile. The review adjusted the hero caption and photo crops and added [photo and fact provenance](docs/oaktown-signature/community/PHOTOGRAPHY.md). NEXT STEP: check the new runtime on the hosted draft and save final review media and gallery verification in `docs/oaktown-signature/community/`.
+
 # Homepage FAQ ready for visual review · Felix released
 
 Felix released the claim at 2026-11-30T02:45:28Z. Draft PR #44 tracks issue #36 from `a21fc24`. Verified runtime `469badc` on Cloudflare. Chromium passed eight EN/ES layouts, native keyboard and touch, measured expansion and collapse, reduced motion, 16 FAQ axe scans, 103 ordered gallery photos and all 14 navigation routes at two viewports. [Preview, media and test results](docs/oaktown-signature/homepage-faq/README.md). NEXT STEP: owner opens the Cloudflare preview below Lobster Nirvana and approves the FAQ visuals in issue #36.

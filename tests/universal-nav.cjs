@@ -11,7 +11,7 @@ const routes = {
   homes: ['/#homes', '.property-card'],
   story: ['/#about', '#about'],
   faq: ['/#faq', '.resource-intro'],
-  community: ['/#community', '.resource-intro'],
+  community: ['/#community', '.community-opening'],
   contact: ['/#contact', '.resource-intro'],
   'lobster-nirvana': ['/mint-mojo/', '.mint-hero'],
   '404': ['/404.html', '[data-sky-error]'],
