@@ -1,6 +1,6 @@
 # Lobster Nirvana coastal redesign · hp
 
-Owner approved the premium coastal design direction; latest rental release confirmed live by owner. Base `f2abf1adae3036c04a7e2e2a8e61602432ebb6fa`. Claim 2026-11-30T05:57:30.213Z, expires 2026-11-30T06:27:30.213Z. Dedicated /mint-mojo/ only; reuse verified photos and facts, existing inquiry and Airbnb workflow, no booking/payment activation. NEXT STEP: implement editorial redesign and review candidate, keep draft for visual approval.
+Owner approved the design direction. Draft PR #50, base `f2abf1a`. Dedicated page now has coastal teal/ivory/sand palette, editorial serif hero, two actions, refined photo mosaic, amenities panel and full-width night-pool section using genuine existing assets, and a clear inquiry-only card. All 19 gallery entries and original Airbnb/contact destinations preserved; behavior from setScene onward byte-identical. Actual EN/ES renderer passed 46 source assertions and JS syntax compilation; test saved at `tests/lobster-coastal.test.cjs`. Hosted browser and visual checks not run in this environment. No booking/payment/backend changes. Claim released. NEXT STEP: confirm preview deployment, run `node tests/mint-mojo.cjs` against it and review visual layout; obtain separate production approval.
 
 # November 30 rental pricing · hp
 
