@@ -45,12 +45,17 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
     assert.equal(await page.locator('.footer-brand img').getAttribute('src'), './assets/oaktown-rentals-logo.jpg');
     assert.equal(await header.evaluate(el => getComputedStyle(el).backgroundColor), 'rgba(0, 0, 0, 0)');
     assert.equal(await header.evaluate(el => getComputedStyle(el).borderBottomWidth), '0px');
+    assert.equal(await homeTrigger(page).evaluate(el => getComputedStyle(el).color), 'rgb(250, 246, 233)');
+    assert.equal(await header.evaluate(el => getComputedStyle(el, '::after').pointerEvents), 'none');
+    await page.emulateMedia({ forcedColors: 'active' });
+    assert.equal(await mark.evaluate(el => getComputedStyle(el).filter), 'none');
+    await page.emulateMedia({ forcedColors: 'none' });
     assert.equal(photo.y, 0);
     assert.equal(photo.height, 900);
     assert.equal(await page.locator('#menu-button').isVisible(), false);
     assert.equal(await menu.locator('.sky-mobile-apply').isVisible(), false);
     assert.equal(await menu.locator('summary,.sky-nav-link').allInnerTexts().then(a => a.join('|')), 'Our Homes|Lobster Nirvana|Resources|Our Story');
-    ok('Full bleed, transparent opening, authentic mark, four desktop destinations and quiet utilities');
+    ok('Full-bleed photograph, inset masthead, forced-colors logo and four desktop destinations');
 
     const action = page.locator('.hero-opening-actions a');
     assert.deepEqual(await action.allTextContents(), ['Browse Our Homes', 'Apply Now']);

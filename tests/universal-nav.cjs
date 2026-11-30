@@ -86,8 +86,14 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
             }
           }
           if (name === '208-sloemer-ave' || name === '1824-w-madison') {
-            assert.match(await page.locator('.details-bar').innerText(), /Ask for pricing/);
             assert.equal(await page.locator('.listing-availability .availability-badge').count(), 0);
+          }
+          if (name === '208-sloemer-ave') {
+            assert.match(await page.locator('.details-bar').innerText(), /Ask for pricing/);
+          }
+          if (name === '1824-w-madison') {
+            const terms = await page.locator('.details-bar .detail-stat strong').allTextContents();
+            assert.deepEqual(terms.slice(0, 2), ['$1,100', '$1,100']);
           }
         }
         if (axePath) {
