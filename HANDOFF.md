@@ -1,3 +1,7 @@
+# Contact preference correction · hp
+
+Claim 2026-11-30T05:06:34.327Z, expires 2026-11-30T05:36:34.327Z. Owner requests preferred SMS (502) 601-0080 and preferred email oaktown.rentals10@gmail.com on the Contact page. Preserve existing call number and alternate email; scope limited to Contact route, including its property picker. NEXT STEP: implement, verify and release the correction.
+
 # Contact page redesign · hp
 
 Owner confirmed Community #45 live and approved Contact production release. Base `686d9cc`, rollback same. Dedicated Contact layout and bilingual links implemented; property detail contact panel unchanged. Actual renderer and delegated change handler tested in memory against all six source listings in EN/ES (46 assertions passed); full app.js syntax compiled. Test file: `node --test tests/contact-route.test.cjs`. Hosted browser/visual/a11y checks blocked by network DNS in this environment; no production smoke test claimed. NEXT STEP: confirm exact preview deployment and release approved scope; verify live route afterward. CMS #39 and booking #38 untouched.
