@@ -1,3 +1,7 @@
+# Homepage navigation · Felix
+
+Felix claimed `felix/homepage-navigation` at 2026-11-30 18:00 UTC, expiring at 18:30 UTC. Base `c3ab002` matches the live homepage header stylesheet. NEXT STEP: prepare the forest-green homepage header treatment and compare it against production on desktop and mobile.
+
 # Darker homepage navigation · hp
 
 Owner approved the existing 40% veil and requested darker logo and lettering. Draft PR #55 from `6088aa1`. Added homepage sky-surface foreground-only CSS: deep forest ink #102018, logo brightness .55 and full opacity, 600-weight navigation and utility labels with subtle light edge contrast. Original artwork and background gradient unchanged, as are all other routes. Source scope and gradient preservation verified; rendered contrast and browser checks pending. Claim released. NEXT STEP: visual/release approval and production verification.
