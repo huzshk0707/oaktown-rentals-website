@@ -1,3 +1,7 @@
+# November 30 rental pricing · hp
+
+Owner supplied equal monthly rent/deposit: Colonial $1699, Smallboat $1400, Cherokee #8 $899, Madison $1100. Base `7d6d459790d52bc1138fd831153ef9d591994834`. Claim 2026-11-30T05:41:01.078Z, expires 2026-11-30T06:11:01.078Z. Preserve all other property facts, availability, photos, Sloemer and Troutwood pricing. NEXT STEP: apply exact prices and update regression expectations, then release.
+
 # Troutwood specifications · hp
 
 Owner supplied 4 bedrooms, 2 bathrooms, 1,694 sq ft from Zillow screenshot. Updated bilingual listing, card and detail stats. Shared renderer now displays known square footage (also existing Sloemer 1,400); no invented fields. Rent/deposit remain null, coming soon/contact-only preserved; all 35 Troutwood photos unchanged. Syntax and 22 actual-source rendering/data assertions passed; updated property expansion tests. Hosted verification unavailable here. NEXT STEP: merge owner-requested correction and verify live Troutwood. Claim released.
