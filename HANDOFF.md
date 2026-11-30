@@ -1,3 +1,7 @@
+# Troutwood specifications · hp
+
+Owner provided a Zillow screenshot and requested 4 bedrooms, 2 bathrooms and 1,694 sq ft for 8008 Troutwood Ct. Rent remains undecided, deposit unconfirmed; preserve coming soon, contact-only and all 35 images. Base `69a71dca00c6277bc36857c83ea6475343751f4a`. Claim 2026-11-30T05:37:21.221Z, expires 2026-11-30T06:07:21.221Z. NEXT STEP: update structured specs, bilingual text and regressions, then release.
+
 # Contact preference correction · hp
 
 Owner approved preferred Contact SMS (502) 601-0080 and preferred email oaktown.rentals10@gmail.com. Both highlighted on Contact route; showing picker now uses preferred SMS, existing call number and alternate email remain unchanged. Other routes retain their existing contact destinations. Syntax and 26 source-level checks passed across EN/ES and all six properties. Hosted verification unavailable here. NEXT STEP: merge approved correction and check production Contact page. Claim released.
