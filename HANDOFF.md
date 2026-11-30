@@ -1,3 +1,7 @@
+# Lighter homepage header veil · hp
+
+Owner explicitly approved production release at 60% maximum opacity. Draft PR #53 from `7628257`; homepage photographic header only. Desktop 60% at top, approximately 50% at 63px, 12.5% at 112px, transparent at 166px. Compact 60% at top, 52% at 58px, 16% at 98px, transparent at 140px. Shared original CSS, other pages and menu behavior preserved. Verified gradient stop values and source scope; live visual contrast checks pending. Claim released. NEXT STEP: merge approved revision and verify live header across hero scenes.
+
 # Static property grid and thumbnail refinement · hp
 
 Owner requested grid only, remove visible six-homes count and toggle, static property lead on cards and opening hero, retain lower gallery and replace bar with full thumbnail white reveal. Draft PR #52 from `da07663`. Responsive 3/2/1 columns; live result count remains screen-reader-only. Hero click opens first image; lower gallery retains its own selection and autoplay. White overlay clears left to right on active thumbnail, inactive ones lightly white-tinted; original 6s clock, Pause/Play and reduced motion preserved. Vacation gallery retains its previous bar. 107 source assertions passed using actual six records in EN/ES and all gallery selections; JS syntax compiled. Browser regression scripts updated but not executed in this environment. NEXT STEP: verify hosted preview and actual desktop/mobile geometry and playback, then owner release approval. Claim released.
