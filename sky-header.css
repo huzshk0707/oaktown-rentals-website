@@ -392,9 +392,10 @@ body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="
 }
 
 
-/* An inset masthead over the three homepage photographs. The existing sky
-   veil stays behind it, and the shared ivory header takes over below the hero. */
-body.rental-site:has(.signature-home .cinematic-hero) .site-header.sky-header[data-surface="sky"] {
+/* One inset masthead across every public route and scroll surface. The sky
+   veil remains exclusive to the photographic homepage; ivory surrounds the
+   inset bar elsewhere so content does not bleed through the header margins. */
+body:is(.rental-site, .mint-page, .missing-page) .site-header.sky-header:is([data-surface="sky"], [data-surface="ivory"]) {
   --masthead-inset: clamp(8px, 2vw, 38px);
   --sky-ink: #faf6e9;
   --sky-accent: #dfd4ae;

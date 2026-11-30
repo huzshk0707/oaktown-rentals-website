@@ -1,3 +1,7 @@
+# Universal forest-green masthead · hp
+
+Owner requested the approved inset forest-green header everywhere, including below homepage hero, rental detail pages, Community, Contact, FAQ and Lobster Nirvana. Draft PR #58 from `67902ba`. Generalized exactly the existing masthead rule to both public header surfaces and the three public body classes. The approved gradient, ivory logo, 12px corner radius, serif sizes, spacing, ivory dropdowns and reduced-motion/forced-colors behavior remain unchanged. The surrounding ivory header canvas remains on non-hero routes, preventing page content showing through the margins. Header behavior and vacation local nav unchanged; private admin unaffected. Exact reverse-diff CSS check passed; updated 14-route browser assertions and scroll checks compile but were not executed here. Claim released. NEXT STEP: review/release approval and verify all public routes in browser.
+
 # Final masthead polish · hp
 
 Owner approved the live #56 forest-green masthead and explicitly authorized production release of the refinements. PR #57 from `2b87d74`: desktop type clamp 17/1.24vw/22 → 18/1.36vw/24; desktop gap 18/2.4vw/48 → 20/2.6vw/52; masthead radius 8→12px. All other CSS unchanged, including logo artwork, hero, mobile menu, veil and interior header. Exact reverse-diff source check passed; hosted visual and responsive fit checks remain pending. Claim released. NEXT STEP: merge approved scoped changes and verify live header in both languages, especially near desktop breakpoint.

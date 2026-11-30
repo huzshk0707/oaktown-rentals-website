@@ -163,6 +163,9 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
     await page.waitForURL('**/#home/8008-troutwood-ct');
     await page.waitForFunction(() => document.querySelector('h1')?.textContent === '8008 Troutwood Ct');
     assert.equal(await header.getAttribute('data-surface'),'ivory');
+    assert.equal(await header.evaluate(el => getComputedStyle(el, '::after').borderRadius), '12px');
+    assert.equal(await header.evaluate(el => getComputedStyle(el).color), 'rgb(250, 246, 233)');
+    assert.match(await header.evaluate(el => getComputedStyle(el, '::after').backgroundImage), /linear-gradient/);
     assert.equal(await page.locator('.listing-availability a[href^="sms:"]').count(), 1);
     assert.equal(await page.locator('.detail-actions a[href^="https:"]').count(), 0);
     assert.equal(await links(page).last().getAttribute('aria-current'), 'page');
@@ -170,13 +173,16 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
     await hero.waitFor();
     await page.waitForFunction(() => document.querySelector('#site-header').dataset.surface === 'sky' && scrollY === 0);
     await page.evaluate(() => document.fonts.ready);
-    ok('Exact contact-only route, ivory detail header, current property and Back');
+    ok('Exact contact-only route, consistent green detail masthead, current property and Back');
 
     const end = await hero.evaluate(el => el.offsetHeight);
     await page.mouse.move(600,420);
     await page.evaluate(() => document.activeElement?.blur());
     await scrollTo(page,end+125);
     await page.waitForFunction(() => document.querySelector('#site-header').dataset.surface==='ivory');
+    assert.equal(await header.evaluate(el => getComputedStyle(el, '::after').borderRadius), '12px');
+    assert.equal(await header.evaluate(el => getComputedStyle(el).color), 'rgb(250, 246, 233)');
+    assert.match(await header.evaluate(el => getComputedStyle(el, '::after').backgroundImage), /linear-gradient/);
     await scrollTo(page,end+350);
     await page.locator('.sky-header-away').waitFor({state:'attached'});
     await page.waitForFunction(y => scrollY === y,end+350);
@@ -191,7 +197,7 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
     await scrollTo(page,end+450);
     await page.waitForTimeout(260);
     assert.equal(await header.evaluate(el => el.classList.contains('sky-header-away')), false);
-    ok('Ivory post-hero state, down/up threshold and protection for open/focused navigation');
+    ok('Green post-hero masthead, down/up threshold and protection for open/focused navigation');
     await page.close();
 
     for (const [width,height] of [[1920,1080],[1440,900],[1366,520],[768,900],[390,844],[320,640]]) {
@@ -236,7 +242,7 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
     await reduced.waitForTimeout(140);
     assert.equal(await reduced.locator('.sky-header-away').count(),0);
     await reduced.close();
-    ok('Reduced-motion opening and persistent ivory header');
+    ok('Reduced-motion opening and persistent green masthead');
 
     const subset = [published[0], {...published[2],name:'Cherokee & Louisville'}];
     for (const [label, response, slugs] of [

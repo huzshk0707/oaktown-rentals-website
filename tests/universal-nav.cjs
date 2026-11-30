@@ -50,6 +50,15 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
         logo ??= actual;
         assert.equal(await header.locator('summary,.sky-nav-link').allTextContents().then(values => values.map(v => v.trim()).join('|')), 'Our Homes|Lobster Nirvana|Resources|Our Story');
         assert.equal(await header.getAttribute('data-surface'), name === 'home' ? 'sky' : 'ivory', name);
+        const masthead = await header.evaluate(el => {
+          const style = getComputedStyle(el, '::after');
+          return { background: style.backgroundImage, radius: style.borderRadius, color: getComputedStyle(el).color, logo: getComputedStyle(el.querySelector('.brand-logo')).filter };
+        });
+        assert.equal(masthead.radius, '12px', name);
+        assert.match(masthead.background, /linear-gradient/, name);
+        assert.equal(masthead.color, 'rgb(250, 246, 233)', name);
+        assert.match(masthead.logo, /brightness\(0\)/, name);
+
         assert.equal(await header.locator('#motion-toggle').isDisabled(), true);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, name);
         if (count !== undefined) {

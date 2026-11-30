@@ -1,3 +1,9 @@
+# Universal public masthead
+
+- [x] Extend approved forest-green masthead to all public routes and scroll surfaces; keep existing shared behavior.
+- [x] Add browser assertions for consistent header colors, logo and corners; syntax checked.
+- [ ] Verify rendered desktop/mobile headers and obtain release approval (PR #58).
+
 # Homepage navigation refinement
 
 - [x] Owner-approved typography, spacing and corner refinements in PR #57; source scope checked.
