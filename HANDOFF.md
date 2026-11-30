@@ -1,3 +1,7 @@
+# Troutwood specifications · hp
+
+Owner supplied 4 bedrooms, 2 bathrooms, 1,694 sq ft from Zillow screenshot. Updated bilingual listing, card and detail stats. Shared renderer now displays known square footage (also existing Sloemer 1,400); no invented fields. Rent/deposit remain null, coming soon/contact-only preserved; all 35 Troutwood photos unchanged. Syntax and 22 actual-source rendering/data assertions passed; updated property expansion tests. Hosted verification unavailable here. NEXT STEP: merge owner-requested correction and verify live Troutwood. Claim released.
+
 # Contact preference correction · hp
 
 Owner approved preferred Contact SMS (502) 601-0080 and preferred email oaktown.rentals10@gmail.com. Both highlighted on Contact route; showing picker now uses preferred SMS, existing call number and alternate email remain unchanged. Other routes retain their existing contact destinations. Syntax and 26 source-level checks passed across EN/ES and all six properties. Hosted verification unavailable here. NEXT STEP: merge approved correction and check production Contact page. Claim released.
