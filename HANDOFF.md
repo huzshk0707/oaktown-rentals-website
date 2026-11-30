@@ -1,6 +1,6 @@
 # Lighter homepage header veil · hp
 
-Owner requested more visible hero photography. Draft PR #53, base `7628257`. Scoped homepage sky-surface CSS: desktop top opacity 87%→74%, at 63px 72%→64%, lower fade shortened 194→166px; compact header also lightened. Original shared CSS retained; interior ivory headers, logo, navigation, headline shade and vacation page untouched. Six opacity comparisons passed; source scope verified. Hosted contrast and visual verification pending, not claimed. Claim released. NEXT STEP: review on desktop and mobile, including menu contrast on all hero scenes, then obtain release approval.
+Owner explicitly approved production release at 60% maximum opacity. Draft PR #53 from `7628257`; homepage photographic header only. Desktop 60% at top, approximately 50% at 63px, 12.5% at 112px, transparent at 166px. Compact 60% at top, 52% at 58px, 16% at 98px, transparent at 140px. Shared original CSS, other pages and menu behavior preserved. Verified gradient stop values and source scope; live visual contrast checks pending. Claim released. NEXT STEP: merge approved revision and verify live header across hero scenes.
 
 # Static property grid and thumbnail refinement · hp
 
