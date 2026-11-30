@@ -1,3 +1,7 @@
+# Lobster Nirvana coastal redesign · hp
+
+Owner approved the design direction. Draft PR #50, base `f2abf1a`. Dedicated page now has coastal teal/ivory/sand palette, editorial serif hero, two actions, refined photo mosaic, amenities panel and full-width night-pool section using genuine existing assets, and a clear inquiry-only card. All 19 gallery entries and original Airbnb/contact destinations preserved; behavior from setScene onward byte-identical. Actual EN/ES renderer passed 46 source assertions and JS syntax compilation; test saved at `tests/lobster-coastal.test.cjs`. Hosted browser and visual checks not run in this environment. No booking/payment/backend changes. Claim released. NEXT STEP: confirm preview deployment, run `node tests/mint-mojo.cjs` against it and review visual layout; obtain separate production approval.
+
 # November 30 rental pricing · hp
 
 Owner confirmed Colonial $1,699, Smallboat $1,400, Cherokee #8 $899, Madison $1,100, equal rent/deposit. Sloemer and Troutwood remain unpriced. Updated file catalogue, Madison terms and regression expectations. 63 actual source checks passed (price, card output, other structured facts and photo preservation); data and integration test syntax compiled. Hosted browser checks unavailable here. NEXT STEP: merge and confirm prices on live website. Claim released.
