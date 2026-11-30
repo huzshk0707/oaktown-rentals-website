@@ -1,3 +1,7 @@
+# Homepage header veil — 40 percent · hp
+
+Owner requested a lighter homepage following release #53. Draft PR #54 from `b3f3536`. Homepage sky only: desktop gradient 40%→33%→8%→0, height 130px (was 166); compact 40%→35%→10%→0, height 115px (was 140). Verified both gradient definitions and unchanged shared CSS. Live visual/contrast check pending. Claim released. NEXT STEP: merge revision and verify deployed header.
+
 # Lighter homepage header veil · hp
 
 Owner explicitly approved production release at 60% maximum opacity. Draft PR #53 from `7628257`; homepage photographic header only. Desktop 60% at top, approximately 50% at 63px, 12.5% at 112px, transparent at 166px. Compact 60% at top, 52% at 58px, 16% at 98px, transparent at 140px. Shared original CSS, other pages and menu behavior preserved. Verified gradient stop values and source scope; live visual contrast checks pending. Claim released. NEXT STEP: merge approved revision and verify live header across hero scenes.

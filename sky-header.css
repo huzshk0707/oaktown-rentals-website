@@ -381,12 +381,12 @@ body:is(.rental-site, .mint-page, .missing-page) .sky-header .menu-button { disp
 /* Lighter photographic veil on the rental homepage only. Preserve ivory
    navigation on interior pages and the vacation page's separate treatment. */
 body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"]::before {
-  height: 166px;
-  background: linear-gradient(180deg, #f7f4ed99 0, #f7f4ed80 63px, #f7f4ed20 112px, transparent 166px);
+  height: 130px;
+  background: linear-gradient(180deg, #f7f4ed66 0, #f7f4ed54 63px, #f7f4ed14 95px, transparent 130px);
 }
 @media (max-width: 850px), (max-height: 559px) {
   body.rental-site:has(.signature-home .cinematic-hero) .sky-header[data-surface="sky"]::before {
-    height: 140px;
-    background: linear-gradient(180deg, #f7f4ed99 0, #f7f4ed85 58px, #f7f4ed29 98px, transparent 140px);
+    height: 115px;
+    background: linear-gradient(180deg, #f7f4ed66 0, #f7f4ed59 58px, #f7f4ed1a 90px, transparent 115px);
   }
 }
