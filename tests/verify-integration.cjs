@@ -136,10 +136,18 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
           assert.equal(await view.locator('#footer').isVisible(), true);
           assert.equal(await view.locator('.listing-intro-copy .back-link').getAttribute('href'), '#homes');
         }
-        if (route.endsWith('madison') || route.endsWith('sloemer-ave')) {
+        if (route.endsWith('sloemer-ave')) {
           assert.match(await view.locator('.details-bar').innerText(), language === 'en' ? /Ask for pricing/ : /Consultar precio/i);
           assert.equal(await view.locator('.listing-availability .availability-badge').count(), 0);
         }
+        const ownerPrices = {'115-colonial-drive':1699,'4005-smallboat-ct':1400,'1106-cherokee-rd-unit-8':899,'1824-w-madison':1100};
+        const ownerPrice = ownerPrices[route.split('/').pop()];
+        if (ownerPrice) {
+          const amount = new Intl.NumberFormat(language === 'es' ? 'es-US' : 'en-US', {style:'currency',currency:'USD',maximumFractionDigits:0}).format(ownerPrice);
+          const values = await view.locator('.details-bar .detail-stat strong').allTextContents();
+          assert.deepEqual(values.slice(0,2), [amount,amount]);
+        }
+        if (route.endsWith('madison')) assert.equal(await view.locator('.listing-availability .availability-badge').count(), 0);
         if (route.endsWith('troutwood-ct')) {
           assert.equal(await view.locator('.listing-availability .availability-badge').textContent(), language === 'en' ? 'Coming soon' : 'Próximamente');
           assert.doesNotMatch(await view.locator('.listing-intro-copy').innerText(), /2027/);
