@@ -1,3 +1,7 @@
+# Lobster Nirvana coastal redesign · hp
+
+Owner approved the premium coastal design direction; latest rental release confirmed live by owner. Base `f2abf1adae3036c04a7e2e2a8e61602432ebb6fa`. Claim 2026-11-30T05:57:30.213Z, expires 2026-11-30T06:27:30.213Z. Dedicated /mint-mojo/ only; reuse verified photos and facts, existing inquiry and Airbnb workflow, no booking/payment activation. NEXT STEP: implement editorial redesign and review candidate, keep draft for visual approval.
+
 # November 30 rental pricing · hp
 
 Owner confirmed Colonial $1,699, Smallboat $1,400, Cherokee #8 $899, Madison $1,100, equal rent/deposit. Sloemer and Troutwood remain unpriced. Updated file catalogue, Madison terms and regression expectations. 63 actual source checks passed (price, card output, other structured facts and photo preservation); data and integration test syntax compiled. Hosted browser checks unavailable here. NEXT STEP: merge and confirm prices on live website. Claim released.
