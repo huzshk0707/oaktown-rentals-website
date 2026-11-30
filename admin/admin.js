@@ -3,10 +3,13 @@ import './vendor/sortable-1.15.7.min.js';
 const $ = selector => document.querySelector(selector);
 const form = $('#property-form');
 const photoList = $('#photo-list');
-const textFields = ['name','slug','neighborhood','city','availability','label','labelEs','summary','summaryEs','sourceUrl'];
+const textFields = ['name','slug','neighborhood','city','availability','label','labelEs','summary','summaryEs','sourceUrl','availabilityText','availabilityTextEs'];
+const numberFields = ['rent','deposit','bedrooms','bathrooms','squareFootage'];
+const listingOptions = ['contactOnly','hideRent','photoPending'];
 const arrays = ['description','descriptionEs','features','featuresEs','terms','termsEs'];
-let records = [], current = null, photos = [], dirty = false, busy = false, photosEnabled = false;
-const money = n => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n);
+let records = [], current = null, photos = [], dirty = false, busy = false, photosEnabled = false, fileMode = false;
+let maxGalleryPhotos = 20;
+const money = n => n == null ? 'Confirm with us' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n);
 const escape = text => String(text ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const photoSource = url => url.startsWith('/media/') ? '/api/admin'+url : url;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -84,65 +87,74 @@ async function task(fn) {
   finally{lock(false);updateEditorState();}
 }
 function propertyChanges(property,live) {
-  if(!live)return [{label:'Publication',value:'This home is not on the website. Publishing will make this draft visible.'}];
+  if(!live)return [{label:'Publication',value:fileMode?'There is no published CMS snapshot. Publishing will record this draft in the CMS.':'This home is not on the website. Publishing will make this draft visible.'}];
   const changes=[];
   for(const [key,label,format] of [['rent','Monthly rent',money],['deposit','Security deposit',money],['availability','Availability',availability],['bedrooms','Bedrooms',String],['bathrooms','Bathrooms',String]])if(property[key]!==live[key])changes.push({label,value:`${format(live[key])} → ${format(property[key])}`});
-  const groups=[['Property details',['name','neighborhood','city']],['Description',['label','summary','description','features','labelEs','summaryEs','descriptionEs','featuresEs']],['Rental terms',['terms','termsEs']],['Listing link',['sourceUrl']]];
+  const groups=[['Property details',['name','neighborhood','city','squareFootage','contactOnly','hideRent','availabilityText','availabilityTextEs','photoPending']],['Description',['label','summary','description','features','labelEs','summaryEs','descriptionEs','featuresEs']],['Rental terms',['terms','termsEs']],['Listing link',['sourceUrl']]];
   for(const [label,keys] of groups)if(keys.some(key=>JSON.stringify(property[key])!==JSON.stringify(live[key])))changes.push({label,value:'Updated in this draft'});
   if(JSON.stringify(property.photos)!==JSON.stringify(live.photos))changes.push({label:'Photos',value:`${live.photos.length} live → ${property.photos.length} in draft${property.photos[0]?.url!==live.photos[0]?.url?' · Main photo changed':' · Order or descriptions changed'}`});
   return changes;
 }
 function changeMarkup(changes){return changes.length?`<ul class="change-list">${changes.map(c=>`<li><strong class="change-label">${escape(c.label)}</strong><span class="change-value">${escape(c.value)}</span></li>`).join('')}</ul>`:'<p>No changes from the version on the website.</p>';}
 function renderList() {
+  const publishedLabel=fileMode?'Published in CMS':'On website';
   const counts={all:records.length,published:records.filter(r=>r.state==='published').length,changes:records.filter(r=>r.state==='draft'||r.unpublishedChanges).length,archived:records.filter(r=>r.state==='archived').length};
-  $('#stats').innerHTML=[['all','Total homes'],['published','On website'],['changes','Needs publishing'],['archived','Archived']].map(([key,label])=>`<div class="stat"><strong>${counts[key]}</strong><span>${label}</span></div>`).join('');
+  $('#stats').innerHTML=[['all','Total homes'],['published',publishedLabel],['changes','Needs publishing'],['archived','Archived']].map(([key,label])=>`<div class="stat"><strong>${counts[key]}</strong><span>${label}</span></div>`).join('');
   const query=$('#search').value.toLowerCase(),state=$('#state-filter').value;
   const shown=records.filter(r=>(state==='all'||(state==='changes'?(r.state==='draft'||r.unpublishedChanges):r.state===state))&&`${r.property.name} ${r.property.neighborhood} ${r.publishedProperty?.name||''} ${r.publishedProperty?.neighborhood||''}`.toLowerCase().includes(query));
   $('#empty-list').hidden=shown.length>0;
   $('#property-list').innerHTML=shown.map(r=>{
     const live=r.state==='published'?r.publishedProperty:null,p=live||r.property;
-    const label=r.state==='published'?'On website':r.state==='archived'?'Archived':'Draft only';
+    const label=r.state==='published'?publishedLabel:r.state==='archived'?'Archived':'Draft only';
     const changes=r.unpublishedChanges?propertyChanges(r.property,live):[];
-    return `<article class="listing"><div class="listing-photo">${p.photos[0]?`<img src="${escape(photoSource(p.photos[0].url))}" alt="${escape(p.photos[0].alt)}" loading="lazy">`:''}<span class="badge">${label}</span></div><div class="listing-body"><div class="listing-statuses"><span class="badge">${escape(availability(p.availability))}</span>${r.unpublishedChanges?'<span class="badge draft-badge">Draft changes</span>':''}</div><p>${escape(p.neighborhood||'Neighborhood to be added')}</p><h3>${escape(p.name)}</h3><p>${p.bedrooms} ${p.bedrooms===1?'bed':'beds'} · ${p.bathrooms} ${p.bathrooms===1?'bath':'baths'}</p>${r.unpublishedChanges?`<div class="draft-delta"><strong>Saved draft · not on the website</strong>${changeMarkup(changes)}</div>`:''}<div class="listing-bottom"><strong data-live-rent>${money(p.rent)} <small>/ month${live?' · Live':' · Draft'}</small></strong><button class="secondary" data-edit="${escape(r.id)}">Edit listing</button></div><div class="listing-shortcuts"><button class="text-button" data-quick="${escape(r.id)}">Quick edit</button><button class="text-button" data-photos="${escape(r.id)}">Photos</button><button class="text-button" data-preview-record="${escape(r.id)}">Preview draft</button></div></div></article>`;
+    return `<article class="listing"><div class="listing-photo">${p.photos[0]?`<img src="${escape(photoSource(p.photos[0].url))}" alt="${escape(p.photos[0].alt)}" loading="lazy">`:''}<span class="badge">${label}</span></div><div class="listing-body"><div class="listing-statuses"><span class="badge">${escape(availability(p.availability))}</span>${r.unpublishedChanges?'<span class="badge draft-badge">Draft changes</span>':''}</div><p>${escape(p.neighborhood||'Neighborhood to be added')}</p><h3>${escape(p.name)}</h3><p>${[p.bedrooms == null?'':p.bedrooms+' '+(p.bedrooms===1?'bed':'beds'),p.bathrooms == null?'':p.bathrooms+' '+(p.bathrooms===1?'bath':'baths')].filter(Boolean).join(' · ') || 'Property details pending'}</p>${r.unpublishedChanges?`<div class="draft-delta"><strong>Saved draft · not on the website</strong>${changeMarkup(changes)}</div>`:''}<div class="listing-bottom"><strong data-live-rent>${money(p.rent)} <small>${p.rent==null?'':'/ month'}${live?(fileMode?' · CMS':' · Live'):' · Draft'}</small></strong><button class="secondary" data-edit="${escape(r.id)}">Edit listing</button></div><div class="listing-shortcuts"><button class="text-button" data-quick="${escape(r.id)}">Quick edit</button><button class="text-button" data-photos="${escape(r.id)}">Photos</button><button class="text-button" data-preview-record="${escape(r.id)}">Preview draft</button></div></div></article>`;
   }).join('');
 }
 async function refresh(){const data=await api('/properties');records=data.properties;renderList();}
 function snapshot(){
   const result={photos:photos.map(p=>({...p}))};
+  for(const key of ['eyebrow','catalogueOrder']) {
+    if(current?.property[key] !== undefined) result[key]=current.property[key];
+  }
   for(const key of textFields)result[key]=form.elements.namedItem(key).value.trim();
-  for(const key of ['rent','deposit','bedrooms','bathrooms'])result[key]=Number(form.elements.namedItem(key).value);
+  for(const key of numberFields) {
+    const value=form.elements.namedItem(key).value;
+    result[key]=value===''?null:Number(value);
+  }
+  for(const key of listingOptions)result[key]=form.elements.namedItem(key).value==='yes';
   for(const key of arrays)result[key]=form.elements.namedItem(key).value.split(key.startsWith('description')?/\n\s*\n/:/\n/).map(s=>s.trim()).filter(Boolean);
   return result;
 }
 function fillFields(property){
   for(const key of textFields)form.elements.namedItem(key).value=property[key]||'';
-  for(const key of ['rent','deposit','bedrooms','bathrooms'])form.elements.namedItem(key).value=property[key];
+  for(const key of numberFields)form.elements.namedItem(key).value=property[key] ?? '';
+  for(const key of listingOptions)form.elements.namedItem(key).value=property[key]?'yes':'';
   for(const key of arrays)form.elements.namedItem(key).value=(property[key]||[]).join(key.startsWith('description')?'\n\n':'\n');
 }
 function readiness(property){
   const issues=[];const add=(condition,text,panel,field)=>issues.push({ready:condition,text,panel,field});
   add(!!property.name,'Add the property address','details','name');
   add(!!property.neighborhood&&!!property.city,'Add the neighborhood and city','details',property.neighborhood?'city':'neighborhood');
-  add(Number.isFinite(property.rent)&&property.rent>0,'Enter the monthly rent','details','rent');
+  add(property.rent===null||(Number.isFinite(property.rent)&&property.rent>0),'Enter a positive monthly rent or leave it blank','details','rent');
   add(!!property.summary,'Add a short listing summary','description','summary');
   add(property.description.length>0,'Add a full description','description','description');
-  add(property.photos.length>0,'Add at least one photograph','photos','');
-  add(property.photos.length>0&&property.photos.every(p=>!!p.alt.trim()),'Describe every photograph','photos','');
+  add(property.photos.length>0||property.photoPending,'Add a photo or choose Photos pending','photos','');
+  add(property.photos.every(p=>!p.url.startsWith('/media/')||!!p.alt.trim()),'Describe each uploaded photograph','photos','');
   if(uploadQueue.some(item=>item.status!=='complete'))issues.push({ready:false,text:'Retry or dismiss unfinished photo uploads',panel:'photos',field:''});
   return issues;
 }
 function renderReview(){
   if($('#editor').hidden)return;
   const property=snapshot(),live=current?.state==='published'?current.publishedProperty:null;
-  $('#publication-summary').textContent=live?`On the website now: ${money(live.rent)} / month · ${availability(live.availability)}. Your form is a private draft until published.`:current?.state==='archived'?'This property is archived. Publishing will put this draft back on the website.':'This property is not on the website. Save privately, preview, then publish when ready.';
+  $('#publication-summary').textContent=live?`${fileMode?'Published in CMS':'On the website now'}: ${money(live.rent)}${live.rent==null?'':' / month'} · ${availability(live.availability)}. Your form is a private draft until published.`:current?.state==='archived'?'This property is archived. Publishing will put this draft back on the website.':'This property is not on the website. Save privately, preview, then publish when ready.';
   $('#readiness-list').innerHTML=readiness(property).map(issue=>`<li class="readiness-item" data-level="${issue.ready?'ready':'missing'}">${issue.ready?`<span>Ready: ${escape(issue.text.replace(/^Add |^Enter |^Describe /,''))}</span>`:`<button type="button" class="text-button" data-readiness-target="${issue.panel}" data-readiness-field="${issue.field}">${escape(issue.text)}</button>`}</li>`).join('')+(property.availability==='unknown'?'<li class="readiness-item" data-level="warning">Availability is set to Confirm with us. Visitors will see Check availability, without an available-now claim.</li>':'');
   $('#change-summary').innerHTML=changeMarkup(propertyChanges(property,live));
-  $('#view-live').hidden=!live;$('#view-live').href=live?'/#home/'+encodeURIComponent(live.slug):'#';
+  $('#view-live').hidden=!live||fileMode;$('#view-live').href=live?'/#home/'+encodeURIComponent(live.slug):'#';
 }
 function updateEditorState(){
   if($('#editor').hidden)return;
-  $('#record-state').textContent=current?.state==='published'?'On website':current?.state==='archived'?'Archived':current?'Draft only':'New draft';
-  $('#editor-status').textContent=dirty?'Unsaved changes':current?.unpublishedChanges?'Draft saved · Website unchanged':current?.state==='published'?'Saved · On website':current?'Draft saved · Not on website':'New draft · Not saved';
+  $('#record-state').textContent=current?.state==='published'?(fileMode?'Published in CMS':'On website'):current?.state==='archived'?'Archived':current?'Draft only':'New draft';
+  $('#editor-status').textContent=dirty?'Unsaved changes':current?.unpublishedChanges?'Draft saved · Website unchanged':current?.state==='published'?(fileMode?'Saved · Published in CMS':'Saved · On website'):current?'Draft saved · Not on website':'New draft · Not saved';
   if(activePanel==='review')renderReview();
 }
 function openEditor(record,panel='details'){
@@ -150,7 +162,7 @@ function openEditor(record,panel='details'){
   if(record)fillFields(record.property);
   form.elements.slug.readOnly=!!record;
   $('#editor-title').textContent=record?record.property.name:'Add a property';
-  $('#editor-hint').textContent=record?.state==='published'?'You are editing a private draft. The website changes only when you publish.':'Start with the details, then add photos and a description. Save your draft at any time.';
+  $('#editor-hint').textContent=record?.state==='published'?(fileMode?'You are editing a private draft. Publishing updates the CMS snapshot.':'You are editing a private draft. The website changes only when you publish.'):'Start with the details, then add photos and a description. Save your draft at any time.';
   $('#archive').hidden=!record||record.state==='archived';$('#unpublish').hidden=!record||record.state!=='published';
   $('#collection').hidden=true;$('#editor').hidden=false;$('#new-property').hidden=true;document.body.classList.add('is-editing');
   dirty=false;renderPhotos();renderQueue();photoStatus();notice();selectPanel(panel);updateEditorState();window.scrollTo({top:0,behavior:'instant'});
@@ -183,7 +195,7 @@ async function uploadItems(items){
     let completed=0;
     for(const item of items){
       if(!item.file||item.status==='complete')continue;
-      if(photos.length>=20){item.status='failed';item.error='A property can have at most 20 photos.';continue;}
+      if(photos.length>=maxGalleryPhotos){item.status='failed';item.error=`A property can have at most ${maxGalleryPhotos} photos.`;continue;}
       if(item.file.size>8*1024*1024){item.status='failed';item.error='Choose a photo smaller than 8 MB.';continue;}
       if(!['image/jpeg','image/png','image/webp'].includes(item.file.type)){item.status='failed';item.error='Choose a JPG, PNG or WebP photo. Convert iPhone HEIC photos before uploading.';continue;}
       item.status='uploading';item.error='';renderQueue();notice(`Uploading ${item.name}…`);
@@ -229,10 +241,10 @@ $('#publish').addEventListener('click',()=>{
 $('#cancel-publish').addEventListener('click',()=>{pendingPublish=null;$('#publish-dialog').close();});
 $('#publish-dialog').addEventListener('cancel',()=>{pendingPublish=null;});
 $('#confirm-publish').addEventListener('click',()=>{if(!pendingPublish||busy)return;const property=pendingPublish;task(async()=>{
-  await save(property);current=await send('/properties/'+current.id+'/publish','POST',{version:current.version});pendingPublish=null;$('#publish-dialog').close();openEditor(current,'review');await refresh();notice('Listing published. The website now uses this version.');
+  await save(property);current=await send('/properties/'+current.id+'/publish','POST',{version:current.version});pendingPublish=null;$('#publish-dialog').close();openEditor(current,'review');await refresh();notice(fileMode?'Listing published in the CMS. The public site reads the file catalogue.':'Listing published. The website now uses this version.');
 });});
 for(const action of ['archive','unpublish'])$('#'+action).addEventListener('click',()=>task(async()=>{
-  if(!current||!window.confirm(`${action==='archive'?'Archive':'Unpublish'} ${current.property.name}? This removes it from the public website.${dirty?' Unsaved form edits will be discarded.':''}`))return;
+  if(!current||!window.confirm(`${action==='archive'?'Archive':'Unpublish'} ${current.property.name}? ${fileMode?'This changes the CMS publication state.':'This removes it from the public website.'}${dirty?' Unsaved form edits will be discarded.':''}`))return;
   current=await send('/properties/'+current.id+'/'+action,'POST',{version:current.version});dirty=false;await refresh();showCollection();notice(action==='archive'?'Property archived. You can edit and republish it later.':'Listing unpublished and kept as a draft.');
 }));
 photoList.addEventListener('keydown',event=>{const handle=event.target.closest('[data-drag]');if(!handle||busy)return;const from=Number(handle.dataset.drag);const target={ArrowLeft:from-1,ArrowUp:from-1,ArrowRight:from+1,ArrowDown:from+1,Home:0,End:photos.length-1}[event.key];if(target===undefined)return;event.preventDefault();movePhoto(from,Math.max(0,Math.min(photos.length-1,target)),'handle');});
@@ -244,7 +256,7 @@ photoList.addEventListener('click',event=>{
 });
 $('#photo-upload').addEventListener('change',()=>{
   const files=[...$('#photo-upload').files];$('#photo-upload').value='';if(!files.length||busy)return;
-  if(files.length+photos.length+uploadQueue.filter(item=>item.status!=='complete').length>20){notice('A property can have at most 20 photos, including queued uploads.',true);return;}
+  if(files.length+photos.length+uploadQueue.filter(item=>item.status!=='complete').length>maxGalleryPhotos){notice(`A property can have at most ${maxGalleryPhotos} photos, including queued uploads.`,true);return;}
   const items=files.map(file=>({id:String(++uploadSequence),file,name:file.name,status:'pending',error:''}));uploadQueue.push(...items);renderQueue();updateEditorState();uploadItems(items);
 });
 $('#upload-queue').addEventListener('click',event=>{
@@ -274,4 +286,4 @@ $('#close-preview').addEventListener('click',()=>$('#preview-dialog').close());
 $('#preview-dialog').addEventListener('close',()=>{previewGeneration++;clearTimeout(previewTimeout);previewProperty=null;previewReady=false;previewRequest=null;$('#preview-frame').srcdoc='';$('#preview-content').textContent='';});
 document.addEventListener('error',event=>{if(event.target instanceof HTMLImageElement)event.target.setAttribute('data-failed','');},true);
 window.addEventListener('beforeunload',event=>{if(dirty||uploadQueue.some(item=>item.status!=='complete')){event.preventDefault();event.returnValue='';}});
-try{const session=await api('/session');photosEnabled=session.photosEnabled;$('#account-email').textContent=session.email;await refresh();$('#collection').hidden=false;$('#new-property').disabled=false;notice(photosEnabled?'':'Photo uploads will be available once photo storage is connected.');}catch(error){$('#account-email').textContent='Sign-in required';notice(error.message,true);}
+try{const session=await api('/session');photosEnabled=session.photosEnabled;maxGalleryPhotos=session.maxGalleryPhotos??maxGalleryPhotos;$('#photo-limit').textContent=` · ${maxGalleryPhotos} photos per property.`;fileMode=session.catalogueMode==='file';$('#catalogue-mode').hidden=!fileMode;if(fileMode)$('#publish-instructions').textContent='This version will be saved as the published CMS snapshot. The public site currently reads the file catalogue.';$('#account-email').textContent=session.email;await refresh();$('#collection').hidden=false;$('#new-property').disabled=false;notice(photosEnabled?'':'Photo uploads will be available once photo storage is connected.');}catch(error){$('#account-email').textContent='Sign-in required';notice(error.message,true);}

@@ -1,0 +1,259 @@
+[syntax]
+> check
+> node --check cms/worker.mjs && node --check admin/admin.js && node --check admin/preview.js && node --check cms-client.js && node --check app.js && node --check property-cards.js && node --check collection.js && node --check signature.js && node --check sky-header.js && node --check mint-mojo/mint-mojo.js
+
+[cms-unit]
+> test
+> node --test tests/cms.test.mjs tests/cms-reconciliation.test.mjs tests/property-cards.test.mjs tests/property-expansion.test.mjs
+
+✔ reconcile six exact listings with private drafts and an atomic stale-export guard (128.941755ms)
+✔ validate inquiry-only terms and map repository photos to their owning listing (18.966055ms)
+✔ Access requires a signed, unexpired app token for the right issuer, audience and approved account (58.107462ms)
+✔ draft/save/publish/archive lifecycle, stale writes, duplicate URLs, CSRF, audit trail and private photos (18.618804ms)
+✔ empty database is authoritative and file fallback is explicit only when unconfigured (2.785186ms)
+✔ money never invents a zero or emits NaN for missing/invalid data (17.372527ms)
+✔ only explicit supported availability yields a badge label (0.354854ms)
+✔ image resizing never rewrites private media or lookalike hosts (0.306232ms)
+✔ reusable renderer retains unit identity, CMS escaping, explicit total and language switches (0.824135ms)
+✔ only present structured specifications are displayed; empty gallery is safe (0.850434ms)
+✔ six unique catalogue records and verified new facts (1.402127ms)
+✔ en card and detail output handles unconfirmed terms and photo absence (1.852421ms)
+✔ es card and detail output handles unconfirmed terms and photo absence (0.883934ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 553.468571
+
+[admin-browser]
+Admin browser workflow passed: draft isolation, reviewed publishing, public updates, photo upload/real preview, Spanish fallback, archiving, empty collection and responsive layouts.
+
+[admin-improvements]
+{
+  "passed": [
+    "dashboard separates live values from saved draft changes and filters needs-publishing records",
+    "quick edit retains the full draft; real-page preview safely shows unsaved English/Spanish content without saving or exposing it",
+    "publishing review shows old/new rent, cancellation preserves both versions, confirmation publishes the exact form and offers its live link",
+    "per-file retries preserve successful uploads and Set as Main Photo persists only to the private draft",
+    "readiness links to missing content, blocks incomplete publishing and permits an explicitly reviewed unknown availability",
+    "Save, Preview and Publish remain visible at 320px and 390px with readable inputs and no horizontal overflow"
+  ],
+  "failures": []
+}
+
+[admin-photo-order]
+Created local listing with four uploaded photos.
+Mouse dragging, captions and preview passed.
+Saved and published photo order passed.
+Keyboard, no-op drops, upload locking and removal passed.
+Photo ordering passed: mouse and touch drag, cross-row moves, captions, main photo/preview, keyboard focus, saved order, draft isolation, busy uploads, no-op drops, mobile scrolling and responsive layouts.
+
+[browser]
+{
+  "passed": [
+    "desktop cinematic stage fills one screen",
+    "scene navigation 0",
+    "scene navigation 1",
+    "scene navigation 2",
+    "native scroll subtly moves the hero photography",
+    "homes start within three desktop screens",
+    "default property view is a single horizontal row",
+    "carousel next advances",
+    "Highlands filter contents",
+    "filter exposes selected state",
+    "single filtered home resets the strip and retains keyboard access",
+    "Colonial full gallery",
+    "listing address meets large-text contrast",
+    "listing summary meets body-text contrast",
+    "inquiry carries address",
+    "showing request has property and purpose",
+    "gallery precedes description",
+    "keyboard gallery advances both counters",
+    "Escape restores page and focus",
+    "malformed route has content",
+    "no horizontal document overflow at 320",
+    "no horizontal document overflow at 390",
+    "no horizontal document overflow at 768",
+    "no horizontal document overflow at 1024",
+    "no horizontal document overflow at 1440",
+    "no horizontal document overflow at 1920",
+    "mobile hero has a named homes link",
+    "mobile homes CTA retains its text",
+    "mobile has a static accessible scene",
+    "mobile scene controls are omitted",
+    "mobile menu closes with Escape",
+    "hero action translates",
+    "Spanish preference survives reload",
+    "Spanish static hero copy clears CTA at 320px",
+    "Spanish detail and terms: 115-colonial-drive",
+    "Spanish detail fits 320px: 115-colonial-drive",
+    "Spanish detail and terms: 1824-w-madison",
+    "Spanish detail fits 320px: 1824-w-madison",
+    "Spanish detail and terms: 4005-smallboat-ct",
+    "Spanish detail fits 320px: 4005-smallboat-ct",
+    "Spanish detail and terms: 1106-cherokee-rd-unit-8",
+    "Spanish detail fits 320px: 1106-cherokee-rd-unit-8",
+    "language change retains gallery photo and reading position",
+    "reduced motion keeps a static hero and disables transitions",
+    "motion remains disabled after reload"
+  ],
+  "failures": []
+}
+
+[signature]
+{
+  "passed": [
+    "approved local photos load and Afterglow is not added to rental inventory",
+    "combined minimum bedroom/bathroom filters, empty result and reset",
+    "search persists through language changes, listing details and back navigation",
+    "Resources keyboard navigation, verified links and no portal",
+    "single-row collection keeps previous/next and keyboard access",
+    "en 320px: no overflow, hero action and header controls fit",
+    "en 390px: no overflow, hero action and header controls fit",
+    "en 768px: no overflow, hero action and header controls fit",
+    "en 1024px: no overflow, hero action and header controls fit",
+    "en 1440px: no overflow, hero action and header controls fit",
+    "en 1920px: no overflow, hero action and header controls fit",
+    "es 320px: no overflow, hero action and header controls fit",
+    "es 390px: no overflow, hero action and header controls fit",
+    "es 768px: no overflow, hero action and header controls fit",
+    "es 1024px: no overflow, hero action and header controls fit",
+    "es 1440px: no overflow, hero action and header controls fit",
+    "es 1920px: no overflow, hero action and header controls fit",
+    "motion toggle and reduced-motion provide a static opening and working search",
+    "all real rental detail routes, galleries, showing/application links and Escape focus"
+  ],
+  "failures": []
+}
+
+[design]
+33 supplemental checks passed: bilingual CTA/navigation/keyboard at six widths, authoritative empty/outage, no-JS contact.
+
+[collection]
+{
+  "passed": [
+    "single row, full-width introduction, generous fixed widths and no redundant controls",
+    "edge movement requires pointer intent, stops on leave, and has no timer",
+    "arrows and keyboard navigation stop at collection bounds without looping",
+    "filter resets offset; single result retains width, stays left and hides navigation",
+    "two fitting results keep widths and left alignment; zero results remain usable",
+    "motion toggle and reduced motion stop active edge movement but preserve controls",
+    "manual scroll is preserved and resized fitting results reset safely",
+    "mobile touch swipe, Spanish labels, overflow containment and detail navigation"
+  ]
+}
+
+[gallery-playback]
+Rental and vacation galleries passed timer, pause, selection, wrap, expanded view, keyboard and reduced-motion checks.
+
+[browsing]
+{
+  "passed": [
+    "cards have no preview button and extra photographs are not requested eagerly",
+    "keyboard focus alone keeps the main photograph static",
+    "desktop hover over the property text cycles every photograph in order and loops to the main image",
+    "every slideshow image belongs to the hovered property and leaves the main source intact",
+    "pointer leave immediately restores the main photograph even while its link retains keyboard focus",
+    "modified links are not intercepted by the app",
+    "shared-photo transition carries the currently displayed slideshow photograph into the listing",
+    "cover stays synchronized with gallery selection, enlarges that photo and restores focus",
+    "browser Back restores the collection with main photographs and no stale listing UI",
+    "unsupported navigation fallback preserves full property details",
+    "off preference keeps hovered cards static",
+    "off navigation fallback preserves full property details",
+    "reduce preference keeps hovered cards static",
+    "reduce navigation fallback preserves full property details",
+    "canceled delayed transition cannot overwrite the newer property with another home’s photo",
+    "a failed slideshow photo is skipped while a usable main photograph remains available",
+    "an image that decodes after pointer leave cannot resurrect the slideshow",
+    "filtering out a hovered property cancels its slideshow and restores the main image",
+    "turning Motion off cancels an already running slideshow",
+    "rental dock is readable, clears the header and hides at the title: 1440px en",
+    "rental dock is readable, clears the header and hides at the title: 768px en",
+    "rental dock is readable, clears the header and hides at the title: 390px en",
+    "rental dock is readable, clears the header and hides at the title: 320px es",
+    "touch cards stay on the main photograph and tapping opens the complete gallery normally"
+  ],
+  "failures": []
+}
+
+[audit]
+{
+  "passed": [
+    "filtered-gallery: Back restores exact card, page position, layout, filter, strip position and keyboard focus",
+    "filtered-gallery: reload retains browsing state",
+    "filtered-gallery: All rental homes returns to the previous browsing position",
+    "gallery: Back restores exact card, page position, layout, filter, strip position and keyboard focus",
+    "gallery: reload retains browsing state",
+    "gallery: All rental homes returns to the previous browsing position",
+    "same-home anchor Back restores rendered filters and visible cards",
+    "Back across identical hash URLs restores the correct history entry",
+    "320px es: photo is present immediately, copy clears navigation and search follows the full-screen opening",
+    "320px es: deposits and property-specific amenities are accurate, unknown availability invites inquiry, and fees have guidance",
+    "390px en: photo is present immediately, copy clears navigation and search follows the full-screen opening",
+    "390px en: deposits and property-specific amenities are accurate, unknown availability invites inquiry, and fees have guidance",
+    "768px en: photo is present immediately, copy clears navigation and search follows the full-screen opening",
+    "768px en: deposits and property-specific amenities are accurate, unknown availability invites inquiry, and fees have guidance",
+    "Forward restores the listing’s selected photo and reading position"
+  ],
+  "failures": []
+}
+
+[refinement]
+{
+  "passed": [
+    "en fresh root, Browse Our Homes, deep-link refresh, logo and Back/Forward",
+    "en 38vw/title/rent preserved, readable secondary type, five dots and exact-unit showing fallback",
+    "en grid responsive columns, shared filter, detail/history, reload and keyboard segmented control",
+    "es fresh root, Browse Our Homes, deep-link refresh, logo and Back/Forward",
+    "es 38vw/title/rent preserved, readable secondary type, five dots and exact-unit showing fallback",
+    "es grid responsive columns, shared filter, detail/history, reload and keyboard segmented control",
+    "320px grid/gallery no document overflow",
+    "390px grid/gallery no document overflow",
+    "768px grid/gallery no document overflow",
+    "1024px grid/gallery no document overflow",
+    "1920px grid/gallery no document overflow",
+    "root refresh preserves an intentional reading position"
+  ],
+  "failures": []
+}
+
+[sky-header]
+{
+  "passed": [
+    "Full bleed, transparent opening, authentic mark, four desktop destinations and quiet utilities",
+    "Opening actions, discovery guidance and scroll destination",
+    "Paired 12px hero actions change fill and text on hover with no movement",
+    "Full six-property list independent of filters",
+    "Left-origin underline and gap-free hover transfer to menu",
+    "Stagger is 30ms per item, with immediate keyboard focus and inert closing links",
+    "Native disclosure labels, Tab, Shift+Tab, Space, Enter, Escape and outside dismissal",
+    "Verified vacation, story and resource destinations",
+    "Forward and reverse three-scene camera, transparent header and inert off-scene actions",
+    "Exact contact-only route, ivory detail header, current property and Back",
+    "Ivory post-hero state, down/up threshold and protection for open/focused navigation",
+    "1920×1080 en header, fit, actions and navigation",
+    "1920×1080 es header, fit, actions and navigation",
+    "1440×900 en header, fit, actions and navigation",
+    "1440×900 es header, fit, actions and navigation",
+    "1366×520 en header, fit, actions and navigation",
+    "1366×520 es header, fit, actions and navigation",
+    "768×900 en header, fit, actions and navigation",
+    "768×900 es header, fit, actions and navigation",
+    "390×844 en header, fit, actions and navigation",
+    "390×844 es header, fit, actions and navigation",
+    "320×640 en header, fit, actions and navigation",
+    "320×640 es header, fit, actions and navigation",
+    "Reduced-motion opening and persistent ivory header",
+    "published subset stays authoritative in the property disclosure",
+    "empty database stays authoritative in the property disclosure",
+    "database unavailable stays authoritative in the property disclosure"
+  ],
+  "failures": []
+}
+
+[mint-mojo]
+Mint Mojo: gallery photos, keyboard/focus, dates, inquiry links, EN/ES, phone navigation, motion and six layout widths passed.

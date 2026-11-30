@@ -1,0 +1,18 @@
+{
+  "source": "Wrangler local D1 with a generated disposable database ID and historical fixture",
+  "catalogueSha256": "936e8c6f4093f2d2c7b6c941561a28f509bbc055e0f0c755eed2dd0655cceb38",
+  "existingRows": 4,
+  "appliedRows": 6,
+  "retryRows": 0,
+  "guardedStatementBytes": 54067,
+  "privateDraftPreserved": true,
+  "photos": {
+    "115-colonial-drive": 19,
+    "4005-smallboat-ct": 17,
+    "1106-cherokee-rd-unit-8": 9,
+    "1824-w-madison": 15,
+    "208-sloemer-ave": 8,
+    "8008-troutwood-ct": 35
+  },
+  "thumbnails": 103
+}

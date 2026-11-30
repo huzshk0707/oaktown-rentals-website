@@ -22,6 +22,8 @@ test('draft/save/publish/archive lifecycle, stale writes, duplicate URLs, CSRF, 
   try{
     assert.equal((await call('/admin/', 'GET',undefined,false)).status,401);
     assert.equal((await call('/api/admin/properties','GET',undefined,false)).status,401);
+    const {maxGalleryPhotos}=await (await call('/api/admin/session')).json();
+    assert.equal(maxGalleryPhotos,40);
     assert.equal((await call('/%61dmin/index.html','GET',undefined,false)).status,404);
     assert.equal((await call('/ad%6din/admin.js','GET',undefined,false)).status,404);
     assert.equal((await call('/api/admin/properties','POST','x'.repeat(128*1024+1))).status,413);
@@ -47,7 +49,7 @@ test('draft/save/publish/archive lifecycle, stale writes, duplicate URLs, CSRF, 
     for(const privateField of ['publishedProperty','property','unpublishedChanges','version'])assert.equal(Object.hasOwn(publicWhileEdited[0],privateField),false,'admin-only wrapper fields never enter public property data');
     assert.equal((await call(`/api/admin/properties/${id}`,'PUT',{version:1,property:edited})).status,409);
     assert.equal((await call(`/api/admin/properties/${id}`,'PUT',{version:row.version,property:{...edited,rent:-1}})).status,400);
-    assert.equal((await call(`/api/admin/properties/${id}`,'PUT',{version:row.version,property:{...edited,photos:Array.from({length:21},(_,i)=>({url:`https://images.squarespace-cdn.com/content/photo-${i}.jpg`,alt:`Photo ${i+1}`}))}})).status,400);
+    assert.equal((await call(`/api/admin/properties/${id}`,'PUT',{version:row.version,property:{...edited,photos:Array.from({length:maxGalleryPhotos+1},(_,i)=>({url:`https://images.squarespace-cdn.com/content/photo-${i}.jpg`,alt:`Photo ${i+1}`}))}})).status,400);
     assert.equal((await call(`/api/admin/properties/${id}`,'PUT',{version:row.version,property:{...edited,photos:[{url:'javascript:alert(1)',alt:'bad'}]}})).status,400);
     const upload=bytes=>h.app.fetch(new Request(origin+`/api/admin/properties/${id}/photos`,{method:'POST',headers:{'X-Test-Admin':'editor@example.com','Origin':origin,'Content-Type':'image/jpeg'},body:bytes}),h.env);
     assert.equal((await upload(new TextEncoder().encode('<svg onload="alert(1)"/>'))).status,400);

@@ -16,6 +16,7 @@
   </aside>
   <main id="workspace">
     <header class="workspace-header"><div><h2>Your properties</h2><p>Make a change, check the preview, then publish when you’re ready.</p></div><button id="new-property" class="primary" disabled>+ Add property</button></header>
+    <p id="catalogue-mode" class="notice" hidden>The public site reads the file catalogue. Publishing here updates the CMS snapshot for a future switch.</p>
     <p id="notice" class="notice" role="status" aria-live="polite">Connecting to your properties…</p>
     <details class="usage-guide"><summary>A quick guide to editing</summary><ol><li>Open a property and choose the section you want to change.</li><li><strong>Save draft</strong> keeps your work private. It does not update the website.</li><li><strong>Preview listing</strong> lets you check the result before publishing.</li><li><strong>Publish listing</strong> reviews your changes before updating the website.</li></ol><p>Use <strong>Listing actions</strong> to unpublish or archive a property. Your property stays here for later.</p></details>
     <section id="collection" aria-label="Properties" hidden>
@@ -40,18 +41,24 @@
             <label>Neighborhood<input name="neighborhood" maxlength="160" list="neighborhoods"><datalist id="neighborhoods"><option>St. Matthews</option><option>The Highlands</option><option>Cherokee Triangle</option><option>Okolona</option></datalist></label>
             <label>City<input name="city" maxlength="160" value="Louisville, Kentucky"></label>
             <label>Availability<select name="availability"><option value="unknown">Contact for availability</option><option value="available">Available</option><option value="coming_soon">Coming soon</option><option value="rented">Rented</option></select><small>This is separate from whether the listing is on the website.</small></label>
-            <label>Monthly rent ($)<input name="rent" type="number" min="0" max="1000000" step="0.01" required value="0" inputmode="decimal"></label>
-            <label>Security deposit ($)<input name="deposit" type="number" min="0" max="1000000" step="0.01" required value="0" inputmode="decimal"></label>
-            <label>Bedrooms<input name="bedrooms" type="number" min="0" max="100" step="1" required value="0" inputmode="numeric"></label>
-            <label>Bathrooms<input name="bathrooms" type="number" min="0" max="100" step="0.5" required value="1" inputmode="decimal"></label>
+            <label>Monthly rent ($)<input name="rent" type="number" min="0" max="1000000" step="0.01" inputmode="decimal"><small>Leave blank for inquiry pricing.</small></label>
+            <label>Security deposit ($)<input name="deposit" type="number" min="0" max="1000000" step="0.01" inputmode="decimal"></label>
+            <label>Bedrooms<input name="bedrooms" type="number" min="0" max="100" step="1" inputmode="numeric"></label>
+            <label>Bathrooms<input name="bathrooms" type="number" min="0" max="100" step="0.5" inputmode="decimal"></label>
           </div></fieldset>
           <details id="advanced-settings" class="advanced-settings"><summary>Advanced settings</summary><p>These settings rarely need to change.</p><div class="fields">
             <label>Web address<input name="slug" maxlength="100" pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="115-colonial-drive" autocomplete="off"><small>Created from the address. Permanent after the first save.</small></label>
+            <label>Square footage (optional)<input name="squareFootage" type="number" min="1" max="1000000" step="1" inputmode="numeric"></label>
+            <label>Coming soon label (optional)<input name="availabilityText" maxlength="160"></label>
+            <label>Coming soon label in Spanish (optional)<input name="availabilityTextEs" maxlength="160"></label>
+            <label>Listing actions<select name="contactOnly"><option value="">Showing and application</option><option value="yes">Contact for updates only</option></select></label>
+            <label>Price display<select name="hideRent"><option value="">Show rental terms</option><option value="yes">Hide rent and deposit</option></select></label>
+            <label>Gallery status<select name="photoPending"><option value="">Photo required to publish</option><option value="yes">Photos pending</option></select></label>
             <label>Original listing link (optional)<input name="sourceUrl" type="url" maxlength="2048" placeholder="https://" inputmode="url"></label>
           </div></details>
         </section>
         <section id="panel-photos" class="editor-panel" data-editor-panel="photos" role="tabpanel" aria-labelledby="tab-photos" tabindex="0" hidden>
-          <fieldset><legend>Property photos</legend><p>Choose a main photo, then arrange the rest in the order you want renters to see them.</p><label class="upload">Add photos<input id="photo-upload" type="file" accept="image/jpeg,image/png,image/webp" multiple><small>JPG, PNG or WebP · up to 8 MB each · 20 photos per property.</small></label><div id="upload-queue" class="upload-queue" role="list" aria-label="Photo uploads"></div><p id="photo-reorder-help">Drag a photo’s handle to reorder it. Earlier / Later buttons and the handle’s arrow keys, Home and End also work.</p><div id="photo-list" class="photo-list" role="list" aria-label="Property photos" aria-describedby="photo-reorder-help"></div><p id="photo-status" class="photo-status" role="status" aria-live="polite" aria-atomic="true"></p></fieldset>
+          <fieldset><legend>Property photos</legend><p>Choose a main photo, then arrange the rest in the order you want renters to see them.</p><label class="upload">Add photos<input id="photo-upload" type="file" accept="image/jpeg,image/png,image/webp" multiple><small>JPG, PNG or WebP · up to 8 MB each<span id="photo-limit"></span></small></label><div id="upload-queue" class="upload-queue" role="list" aria-label="Photo uploads"></div><p id="photo-reorder-help">Drag a photo’s handle to reorder it. Earlier / Later buttons and the handle’s arrow keys, Home and End also work.</p><div id="photo-list" class="photo-list" role="list" aria-label="Property photos" aria-describedby="photo-reorder-help"></div><p id="photo-status" class="photo-status" role="status" aria-live="polite" aria-atomic="true"></p></fieldset>
         </section>
         <section id="panel-description" class="editor-panel" data-editor-panel="description" role="tabpanel" aria-labelledby="tab-description" tabindex="0" hidden>
           <fieldset><legend>Describe this home</legend><p>Keep the introduction short. Use the full description for the details that make the home stand out.</p><div class="fields">
@@ -83,6 +90,6 @@
     </section>
   </main>
   <dialog id="preview-dialog" aria-labelledby="preview-title"><div class="preview-top"><div><h2 id="preview-title">Listing preview</h2><p class="save-note">Only you can see this preview. Your changes are not live.</p></div><button id="close-preview" class="secondary" type="button">Close</button></div><div class="preview-controls"><label>Device<select id="preview-viewport"><option value="desktop">Desktop</option><option value="mobile">Mobile</option></select></label><label>Language<select id="preview-language"><option value="en">English</option><option value="es">Español</option></select></label></div><div id="preview-content" aria-live="polite"></div><div class="preview-browser"><iframe id="preview-frame" title="Private website preview" src="about:blank"></iframe></div></dialog>
-  <dialog id="publish-dialog" aria-labelledby="publish-title"><h2 id="publish-title">Publish these changes?</h2><p>The version below will replace what visitors see on the website.</p><p id="publish-error" class="notice error" role="alert"></p><div id="publish-summary" class="change-summary"></div><div class="dialog-actions"><button id="cancel-publish" class="secondary" type="button">Keep editing</button><button id="confirm-publish" class="primary" type="button">Publish changes</button></div></dialog>
+  <dialog id="publish-dialog" aria-labelledby="publish-title"><h2 id="publish-title">Publish these changes?</h2><p id="publish-instructions">The version below will replace what visitors see on the website.</p><p id="publish-error" class="notice error" role="alert"></p><div id="publish-summary" class="change-summary"></div><div class="dialog-actions"><button id="cancel-publish" class="secondary" type="button">Keep editing</button><button id="confirm-publish" class="primary" type="button">Publish changes</button></div></dialog>
 </body>
 </html>

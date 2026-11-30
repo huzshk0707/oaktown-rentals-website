@@ -1,3 +1,23 @@
+# CMS refresh verified · Ravi released
+
+Ravi released the claim at 2026-11-30T01:31:30Z. Draft PR #39 on `ravi/cms-integration` includes main `0a959ea`, standalone detail cleanup `64c36a4`, and tested CMS runtime `9e4cd5c`. Isolated file and database mode match across all six listings, 103 photos and thumbnails. The 40-photo limit was tested against the full Troutwood gallery and the shared draft workflow. Local Wrangler D1 wrote six rows, preserved the private draft, and wrote zero on retry. Production returned file mode. Anonymous custom-domain admin requests returned Worker HTTP 401. See [rehearsal and evidence](docs/cms-integration/README.md) and the [production runbook](docs/cms-integration/PRODUCTION.md). NEXT STEP: the Cloudflare owner runs the read-only D1 query in `docs/cms-integration/PRODUCTION.md`, step 2, and shares the private `rows.json` with Ravi for conflict review.
+
+# CMS rehearsal complete · Ravi released
+
+Ravi released the claim at 2026-11-29T00:46:54+00:00. Draft [PR #39](https://github.com/huzshk0707/oaktown-rentals-website/pull/39) on `ravi/cms-integration` is based on `2d1efaf`. The latest runtime and browser checkpoint is `1356a21`, followed by the documented evidence checkpoint. The production file catalogue matched the release bytes. Isolated tests verified six listings, 54 ordered selections, 39 local image hashes, private draft protection and the full staff workflow. Local Wrangler D1 applied six records and wrote zero on retry. The custom hostname returns Worker 401 without an Access redirect. Actual D1 rows, dashboard Access coverage and Leslie’s email-code sign-in remain unverified.
+
+**NEXT STEP** The Cloudflare owner provides an authorized read-only D1 export and checks existing Access route coverage. Ravi compares the fresh private export under the [production procedure](docs/cms-integration/PRODUCTION.md) and records decisions before any approved write or source switch. See [audit and desktop/mobile evidence](docs/cms-integration/README.md).
+
+# CMS staging acceptance · Ravi
+
+Heartbeat 2026-11-29T00:44:47+00:00. Claim expires 2026-11-29T01:14:47+00:00. Draft PR #39. Six-listing parity and desktop/mobile workflow passed against disposable CMS data. Local Wrangler D1 applied all six and wrote zero rows on retry. NEXT STEP: finalize the reproducible evidence and production handoff, then verify the draft head.
+
+# CMS integration and admin acceptance · Ravi
+
+Ravi heartbeat 2026-11-29T00:29:38+00:00. Claim expires 2026-11-29T00:59:38+00:00. Draft PR #39. CMS now preserves approved catalogue fields and photo references. The offline reconciliation planner accounts for draft conflicts. NEXT STEP: verify the guarded SQL and actual public and admin workflows in disposable SQLite and object storage.
+
+Ravi claimed `ravi/cms-integration` at 2026-11-29T00:24:48+00:00. Claim expires 2026-11-29T00:54:48+00:00. Base `2d1efaf`. NEXT STEP: compare the live file catalogue and CMS schemas, then reconcile and verify six listings in an isolated database.
+
 # Marketing gallery order follow-up · Felix
 
 Candidate implements the owner’s Troutwood copy change and five gallery sequences. NEXT STEP: complete browser and hosted asset checks. Heartbeat 2026-11-29T02:11:36Z, expires 2026-11-29T02:41:36Z.

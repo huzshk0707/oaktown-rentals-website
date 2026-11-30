@@ -1,5 +1,7 @@
 # Property admin — deployment and operating guide
 
+For the current six-listing Signature catalogue, use the [CMS integration report and production procedure](cms-integration/README.md). This guide also records the earlier four-listing setup. Use the conflict-aware planner for current rows.
+
 The public website and `/admin/` are in the same repository and Cloudflare Worker. D1 stores property content; a private R2 bucket stores uploaded photos. Cloudflare Access handles sign-in. The Worker additionally verifies the signed Access JWT (issuer, audience, signature, expiration, app-token type and approved email) on every admin page, asset and API request. There is no local/demo sign-in bypass in the production Worker.
 
 ## Current state
@@ -49,7 +51,7 @@ See the [phone and computer editing guide](admin-phone-guide.md) for the sign-in
 - Archive removes the listing from public results and public photo access, while retaining its editable content. Edit and publish it to restore it. Unpublish keeps a private draft. There is no irreversible property-delete action in this first version.
 - A stale browser tab receives a conflict message instead of overwriting another editor's work. Reload the property before trying again.
 
-Uploads accept JPG, PNG and WebP, checked by file signatures, at most 8 MB each and 20 photos per property. SVG/HTML are rejected. Draft uploads are private; only photos referenced by currently published listings have public media URLs. Public photos may remain in browser caches for up to 60 seconds after archiving. Removing a photo from a form removes it from the next published listing; unused uploaded objects are retained privately. A future cleanup action can reclaim orphaned storage after a retention period. The current activity table records who saved, uploaded, published or archived, but the initial UI does not yet provide a history browser.
+Uploads accept JPG, PNG and WebP, checked by file signatures, at most 8 MB each. The admin displays the Worker’s 40-photo gallery limit. Draft uploads stay private. Public media URLs require a reference from a currently published listing. Public photos may remain in browser caches for up to 60 seconds after archiving. Removing a photo from a form removes it from the next published listing; unused uploaded objects are retained privately. A future cleanup action can reclaim orphaned storage after a retention period. The current activity table records who saved, uploaded, published or archived, but the initial UI does not yet provide a history browser.
 
 Back up D1 and R2 before bulk imports or migrations. Cloudflare D1 Time Travel can help recover database changes; it does not back up R2 photos. Monitor the private retained-upload storage when evaluating R2 usage.
 

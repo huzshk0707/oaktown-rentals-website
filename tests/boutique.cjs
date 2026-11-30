@@ -42,9 +42,13 @@ const fixture='<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600">
  await test('failed manual photo keeps the genuine previous image and reports failure',async()=>{
   // Fresh context prevents a detail thumbnail from serving a cached local JPEG.
   const failurePage=await browser.newPage({viewport:{width:1440,height:1100}});
-  await failurePage.route('**/assets/properties/115-colonial-drive/03.jpg',route=>route.abort());
   await failurePage.goto(base+'/#homes');
   const c=failurePage.locator('.property-card').first();
+  const photoPath=await failurePage.evaluate(()=>{
+   const {properties,images}=window.OAKTOWN_DATA;
+   return new URL(images[properties[0].imageKey][2],location.href).pathname;
+  });
+  await failurePage.route(url=>url.pathname===photoPath,route=>route.abort());
   await c.locator('[data-card-photo-index="2"]').press('Enter');
   await failurePage.waitForFunction(()=>document.querySelector('[data-card-photo-status]')?.textContent.includes('could not load'));
   assert.equal(await c.getAttribute('data-selected-photo'),'0');
