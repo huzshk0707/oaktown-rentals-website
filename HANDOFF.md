@@ -1,3 +1,7 @@
+# Refresh CMS rehearsal and property detail cleanup · Ravi
+
+Ravi claimed draft PR #39 on `ravi/cms-integration` at 2026-11-30T01:05:56Z. Claim expires 2026-11-30T01:35:56Z. Verified previous checkpoint `007c70870704fe8e5dfa4ce119744d597ea8b37f` and latest production foundation `0a959ea60b17e41e61aad91453b4406c1570fbd6`. NEXT STEP: merge latest `origin/main` into this draft branch, then commit the property detail cleanup independently before rerunning the CMS rehearsal for all 103 gallery photos.
+
 # CMS rehearsal complete · Ravi released
 
 Ravi released the claim at 2026-11-29T00:46:54+00:00. Draft [PR #39](https://github.com/huzshk0707/oaktown-rentals-website/pull/39) on `ravi/cms-integration` is based on `2d1efaf`. The latest runtime and browser checkpoint is `1356a21`, followed by the documented evidence checkpoint. The production file catalogue matched the release bytes. Isolated tests verified six listings, 54 ordered selections, 39 local image hashes, private draft protection and the full staff workflow. Local Wrangler D1 applied six records and wrote zero on retry. The custom hostname returns Worker 401 without an Access redirect. Actual D1 rows, dashboard Access coverage and Leslie’s email-code sign-in remain unverified.
