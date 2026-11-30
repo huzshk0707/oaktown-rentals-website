@@ -1,0 +1,131 @@
+{
+  "base": "https://felix-homepage-faq-oaktown.rentals10.workers.dev",
+  "layouts": [
+    {
+      "width": 1440,
+      "language": "en",
+      "layout": "two columns",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "language": "es",
+      "layout": "two columns",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "language": "en",
+      "layout": "stacked",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "language": "es",
+      "layout": "stacked",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "layout": "stacked",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "language": "es",
+      "layout": "stacked",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "language": "en",
+      "layout": "stacked",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "language": "es",
+      "layout": "stacked",
+      "accessibility": [
+        {
+          "state": "open",
+          "violations": []
+        },
+        {
+          "state": "closed",
+          "violations": []
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "smoothExpansion": true,
+    "smoothCollapse": true,
+    "siteMotionToggle": true,
+    "systemReducedMotion": true
+  }
+}

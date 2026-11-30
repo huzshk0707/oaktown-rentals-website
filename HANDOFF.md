@@ -1,3 +1,7 @@
+# Homepage FAQ ready for visual review · Felix released
+
+Felix released the claim at 2026-11-30T02:45:28Z. Draft PR #44 tracks issue #36 from `a21fc24`. Verified runtime `469badc` on Cloudflare. Chromium passed eight EN/ES layouts, native keyboard and touch, measured expansion and collapse, reduced motion, 16 FAQ axe scans, 103 ordered gallery photos and all 14 navigation routes at two viewports. [Preview, media and test results](docs/oaktown-signature/homepage-faq/README.md). NEXT STEP: owner opens the Cloudflare preview below Lobster Nirvana and approves the FAQ visuals in issue #36.
+
 # Property detail cleanup release · Ravi
 
 Ravi heartbeat 2026-11-30T02:25:57Z, claim expires 2026-11-30T02:55:57Z. PR #43 releases standalone frontend checkpoint `e2f0288` from base and rollback `0a959ea60b17e41e61aad91453b4406c1570fbd6`. Local Chromium verified all six detail-page endings and back links in English and Spanish, 103 photo selections and 56 axe scans. Syntax, unit, navigation, browser, Signature, gallery and public Lobster Nirvana regressions passed. CMS production preparation continues in draft PR #39. NEXT STEP: merge PR #43 and verify `OAKTOWN_BASE_URL=https://oaktownrentals.com node tests/verify-integration.cjs`. The PR records production verification and claim release.

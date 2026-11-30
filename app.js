@@ -42,6 +42,7 @@
   let cardSlideshow = null;
   const words = {
     en: {
+      homeFaqEyebrow:'HERE TO HELP',homeFaqHeading:'A few things to know.',homeFaqLead:'Helpful answers for your next chapter.',homeFaqLink:'View All FAQs',
       smallboatPhotoHistory:'The gallery includes photos from an earlier listing.',
       resources:'Resources',neighborhood:'Neighborhood',anyNeighborhood:'All neighborhoods',any:'Any',searchHomes:'Search homes',resetFilters:'Reset filters',noMatches:'No homes match these filters. Try another combination or reset your search.',signatureTitle:'A place to<br>call <em>home.</em>',signatureCopy:'Rental homes in Louisville and the surrounding communities.',viewAllHomes:'View all homes',ourHomesTitle:'Our Homes',ourHomesCopy:'Explore our rental homes across Louisville. Find the space and neighborhood that fit your life.',brandPhoto:'Louisville, Kentucky',heroPhotos:'Featured home photography',afterglowPhoto:'8216 Afterglow Drive — brick home beneath mature trees',colonialPhoto:'115 Colonial Drive — white home and front lawn',storyCopy:'Local roots. A personal approach. Oaktown Rentals provides rental homes in Louisville and the surrounding counties.',vacationKicker:'A change of scenery',vacationCopy:'A waterfront escape in the Florida Keys. Discover the home, the pool and life by the water.',journeyLabel:'Renting, made simple',journeyTitle:'Your rental journey',journey1:'Find your home',journey1Copy:'Explore the collection. Ask our team about availability and arrange a showing.',journey2:'Apply online',journey2Copy:'Review the home’s requirements, then complete our online application.',journey3:'Make your move',journey3Copy:'Once approved, work with our team on your lease and next steps.',quickLinks:'Explore',connect:'Get in touch',storyMore:'More about Oaktown',backHome:'Back to home',minimum:'or more',
       cardFeatures:'Home features',beforeApplying:'Ask our team about availability and any application, pet or other charges before applying.',rentalDetails:'Rental details',homeCount:'homes',gridView:'Grid',galleryView:'Gallery',layoutLabel:'Property view',requestShowing:'Request a showing',availabilityNote:'Find a place you like? Text us with the address to ask about availability or a showing.',photoUnavailable:'Photos temporarily unavailable',skipContent:'Skip to content',primaryNav:'Primary navigation',mobileNav:'Mobile navigation',openMenu:'Open menu',closeMenu:'Close menu',switchLanguage:'Cambiar a español',homeLink:'Oaktown Rentals — home',applicationLabel:'Open rental application',footerNote:'Rental homes in Louisville, Kentucky',colonialInterior:'Interior at 115 Colonial Drive',cherokeeInterior:'Interior at 1106 Cherokee Road, unit 8',floridaAlt:'Lobster Nirvana in the Florida Keys',floridaShort:'A waterfront escape in the Florida Keys.',
@@ -64,6 +65,7 @@
       communityRes1:'Jefferson County Public Schools',communityRes2:'City of Louisville',communityRes3:'Louisville Visitor Guide',communityRes4:'Louisville Public Library'
     },
     es: {
+      homeFaqEyebrow:'ESTAMOS PARA AYUDARTE',homeFaqHeading:'Algunas cosas que conviene saber.',homeFaqLead:'Respuestas útiles para tu próxima etapa.',homeFaqLink:'Ver todas las preguntas frecuentes',
       smallboatPhotoHistory:'La galería incluye fotos de un anuncio anterior.',
       resources:'Recursos',neighborhood:'Vecindario',anyNeighborhood:'Todos los vecindarios',any:'Cualquiera',searchHomes:'Buscar viviendas',resetFilters:'Restablecer filtros',noMatches:'Ninguna vivienda coincide con estos filtros. Prueba otra combinación o restablece la búsqueda.',signatureTitle:'Un lugar al que<br>llamar <em>hogar.</em>',signatureCopy:'Viviendas de alquiler en Louisville y las comunidades cercanas.',viewAllHomes:'Ver todas las viviendas',ourHomesTitle:'Nuestras viviendas',ourHomesCopy:'Explora nuestras viviendas de alquiler en Louisville. Encuentra el espacio y el vecindario para ti.',brandPhoto:'Louisville, Kentucky',heroPhotos:'Fotografías de viviendas destacadas',afterglowPhoto:'8216 Afterglow Drive — casa de ladrillo entre árboles',colonialPhoto:'115 Colonial Drive — casa blanca con jardín delantero',storyCopy:'Raíces locales. Un trato personal. Oaktown Rentals ofrece viviendas de alquiler en Louisville y los condados cercanos.',vacationKicker:'Un cambio de paisaje',vacationCopy:'Una escapada junto al agua en los Cayos de Florida. Descubre la casa, la piscina y la vida junto al mar.',journeyLabel:'Alquilar, paso a paso',journeyTitle:'El camino a tu hogar',journey1:'Encuentra tu hogar',journey1Copy:'Explora las viviendas. Consulta la disponibilidad con nuestro equipo y programa una visita.',journey2:'Solicita en línea',journey2Copy:'Consulta los requisitos de la vivienda y completa nuestra solicitud en línea.',journey3:'Prepara tu mudanza',journey3Copy:'Una vez aprobada tu solicitud, coordina el contrato y los siguientes pasos con nuestro equipo.',quickLinks:'Explora',connect:'Contáctanos',storyMore:'Más sobre Oaktown',backHome:'Volver al inicio',minimum:'o más',
       cardFeatures:'Características de la vivienda',beforeApplying:'Antes de solicitar, consulta al equipo sobre disponibilidad y cargos de solicitud, mascotas u otros conceptos.',rentalDetails:'Detalles del alquiler',homeCount:'viviendas',gridView:'Cuadrícula',galleryView:'Galería',layoutLabel:'Vista de viviendas',requestShowing:'Solicitar una visita',availabilityNote:'¿Te interesa una vivienda? Escríbenos con la dirección para consultar disponibilidad o programar una visita.',photoUnavailable:'Fotos temporalmente no disponibles',skipContent:'Saltar al contenido',primaryNav:'Navegación principal',mobileNav:'Navegación móvil',openMenu:'Abrir menú',closeMenu:'Cerrar menú',switchLanguage:'Switch to English',homeLink:'Oaktown Rentals — inicio',applicationLabel:'Abrir solicitud de alquiler',footerNote:'Viviendas de alquiler en Louisville, Kentucky',colonialInterior:'Interior de 115 Colonial Drive',cherokeeInterior:'Interior de 1106 Cherokee Road, unidad 8',floridaAlt:'Lobster Nirvana en los Cayos de Florida',floridaShort:'Una escapada junto al agua en los Cayos de Florida.',
@@ -174,6 +176,24 @@
   function resourcePage(section) {
     return `<div class="resource-intro"><a class="back-link" href="#">${arrow} ${t('backHome')}</a><h1>${t(section==='faq'?'navFaq':section==='community'?'navCommunity':'contact')}</h1></div>${section==='faq'?faqSection():section==='community'?communitySection():contactSection()}`;
   }
+  function homepageFaqSection() {
+    return `<section class="home-faq" aria-labelledby="home-faq-title">
+      <div class="home-faq-layout">
+        <div class="home-faq-intro">
+          <p class="eyebrow">${t('homeFaqEyebrow')}</p>
+          <h2 id="home-faq-title">${t('homeFaqHeading')}</h2>
+          <p class="home-faq-lead">${t('homeFaqLead')}</p>
+          <a class="home-faq-link" href="#faq">${t('homeFaqLink')}${arrow}</a>
+        </div>
+        <div class="home-faq-questions">
+          ${[5,1,2,4,3].map(i=>`<details name="home-faq" class="home-faq-item">
+            <summary>${t('faq'+i+'q')}<span class="home-faq-icon" aria-hidden="true"></span></summary>
+            <p class="home-faq-answer">${t('faq'+i+'a')}</p>
+          </details>`).join('')}
+        </div>
+      </div>
+    </section>`;
+  }
   function homePage() {
     return `${storySection()}${searchPanel()}
     <section class="section collection signature-collection" id="homes" data-layout="${collectionLayout}" aria-labelledby="homes-title">
@@ -197,7 +217,7 @@
         </div>
         <div class="vacation-frame"><img src="/assets/mint-mojo/house-pool.jpg" width="1440" height="959" alt="${t('floridaAlt')}" loading="lazy" decoding="async"></div>
       </div>
-    </aside>`;
+    </aside>${homepageFaqSection()}`;
   }
   function detailPage(p, startPhoto=0) {
     const image = photo(p,startPhoto);
