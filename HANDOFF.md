@@ -1,3 +1,7 @@
+# Homepage card consistency · hp
+
+Owner requested equal-height/width property cards, aligned names, locations, specs, pricing rails and actions, and two-line unpriced label; preserve slideshow and existing visual appeal. Base `f2abf1adae3036c04a7e2e2a8e61602432ebb6fa`. Claim 2026-11-30T15:16:22.026Z, expires 2026-11-30T15:46:22.026Z. Separate from vacation #50, CMS #39 and booking #38. NEXT STEP: implement scoped collection CSS/label, add geometry regression and review candidate.
+
 # November 30 rental pricing · hp
 
 Owner confirmed Colonial $1,699, Smallboat $1,400, Cherokee #8 $899, Madison $1,100, equal rent/deposit. Sloemer and Troutwood remain unpriced. Updated file catalogue, Madison terms and regression expectations. 63 actual source checks passed (price, card output, other structured facts and photo preservation); data and integration test syntax compiled. Hosted browser checks unavailable here. NEXT STEP: merge and confirm prices on live website. Claim released.
