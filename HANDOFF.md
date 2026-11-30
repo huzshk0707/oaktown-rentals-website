@@ -1,6 +1,6 @@
 # Homepage header veil — 40 percent · hp
 
-Owner requested further lightening of the production homepage: 40% maximum opacity and lower middle opacity and fade height. Scope: homepage sky surface only. Base `b3f3536`. Claim 2026-11-30T16:11:55.179Z, expires 2026-11-30T16:41:55.179Z. NEXT STEP: apply lighter gradient and release.
+Owner requested a lighter homepage following release #53. Draft PR #54 from `b3f3536`. Homepage sky only: desktop gradient 40%→33%→8%→0, height 130px (was 166); compact 40%→35%→10%→0, height 115px (was 140). Verified both gradient definitions and unchanged shared CSS. Live visual/contrast check pending. Claim released. NEXT STEP: merge revision and verify deployed header.
 
 # Lighter homepage header veil · hp
 
