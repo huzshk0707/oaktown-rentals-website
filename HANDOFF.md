@@ -1,3 +1,7 @@
+# Property detail cleanup release · Ravi
+
+Ravi claimed `ravi/property-detail-cleanup` at 2026-11-30T02:23:29Z. Claim expires 2026-11-30T02:53:29Z. Base and rollback `0a959ea60b17e41e61aad91453b4406c1570fbd6`. Owner approved releasing the standalone property-page cleanup with CMS reconciliation and Access acceptance pending in draft PR #39. NEXT STEP: cherry-pick `64c36a4` and verify the standalone file-catalogue release.
+
 # Marketing gallery order follow-up · Felix
 
 Candidate implements the owner’s Troutwood copy change and five gallery sequences. NEXT STEP: complete browser and hosted asset checks. Heartbeat 2026-11-29T02:11:36Z, expires 2026-11-29T02:41:36Z.
