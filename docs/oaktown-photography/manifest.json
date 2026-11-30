@@ -1,0 +1,3710 @@
+{
+  "sourceFolders": {
+    "master": "16ZfNc-ln9QTVq85ILERxDO-a5xrRe9iM",
+    "colonial": "1gw823lsLxikaPsLcs6VwRYvhclW1LXSI",
+    "smallboat": "1y8ir-fCCRPiGg8waGgd7_kyfUP4vzJRj",
+    "cherokee8": "1zYHPqlRQUSF0YnuZFq6_lnjKIczKpa8I",
+    "madison": "1FRpKW5aVuj3EK_aIPptDA6twe7BmOFAJ",
+    "sloemer": "12o40VcG0ihM1Glr7Fb3K0umNF0LNcFW1",
+    "troutwood": "1xpmOW9k6H2IJoLpG43xj9ma1PMXGDHbH",
+    "afterglow": "1PxYA2dLySOEkyxyAG1KJVCIkQWUTXp_X"
+  },
+  "records": [
+    {
+      "property": "115-colonial-drive",
+      "number": 1,
+      "driveFileId": "1O_yJiOgCWutxwJwYj9xTnQ2kvIThix2B",
+      "sourceName": "01 - Front Exterior - Approved.jpg",
+      "sourceSha256": "cc11e8fab8be444f143aca3c26e2162a1bcaf21c6b6db68026315df053685cd4",
+      "sourceBytes": 491014,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        960,
+        677
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/01.jpg",
+        "sha256": "cc11e8fab8be444f143aca3c26e2162a1bcaf21c6b6db68026315df053685cd4",
+        "bytes": 491014,
+        "dimensions": [
+          960,
+          677
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/01-thumb.webp",
+        "sha256": "19a736bc115c46af90ee9415b5d818523672fcfcca89a8bec8bf2d08b82c22a0",
+        "bytes": 21260,
+        "dimensions": [
+          320,
+          226
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 2,
+      "driveFileId": "1l04gZ3cAC2FuW1YLGksy35sagk3q6Lmz",
+      "sourceName": "02 - Living Dining Main View - Approved.jpg",
+      "sourceSha256": "5cd4982f296ea8e90f26fa2684893692e833d7018b943e97a3bdbfb1732aa411",
+      "sourceBytes": 118887,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/02.jpg",
+        "sha256": "5cd4982f296ea8e90f26fa2684893692e833d7018b943e97a3bdbfb1732aa411",
+        "bytes": 118887,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/02-thumb.webp",
+        "sha256": "bfeb4e045cd79f39d7c8aa41f009845076a4e49830eb5ef1144ff89c0173cbdc",
+        "bytes": 18130,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 2,
+      "publishedGalleryPosition": 2
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 3,
+      "driveFileId": "13NLp-351X_bZVyTTRhzCdmhDJEy1ZPLx",
+      "sourceName": "03 - Living Dining Alternate View - Approved.jpg",
+      "sourceSha256": "8842b5e5e7a967461ca6e021d60975d1bbee4edddc085664830fdab129f188cc",
+      "sourceBytes": 117418,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/03.jpg",
+        "sha256": "8842b5e5e7a967461ca6e021d60975d1bbee4edddc085664830fdab129f188cc",
+        "bytes": 117418,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/03-thumb.webp",
+        "sha256": "5fbd75d51cf58804a1b218c2dcc61b20b3c48b64907b11590353d6d79b827d00",
+        "bytes": 16920,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 3,
+      "publishedGalleryPosition": 10
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 4,
+      "driveFileId": "1yb8QSoYVXTus5ez0Nwzq8jxTxW7vGp8N",
+      "sourceName": "04 - Kitchen Main View - Approved.jpg",
+      "sourceSha256": "33831e37d14130e525d8b2ee01fa3b164c4b142670add990c5de9b099229e9f7",
+      "sourceBytes": 146229,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/04.jpg",
+        "sha256": "33831e37d14130e525d8b2ee01fa3b164c4b142670add990c5de9b099229e9f7",
+        "bytes": 146229,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/04-thumb.webp",
+        "sha256": "90f20b1204f0ecfaeb094c460f61b9e705accd2b5cfb3e4a463bbb0d4d9fb941",
+        "bytes": 20112,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 4,
+      "publishedGalleryPosition": 3
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 5,
+      "driveFileId": "1H7QPlz66s-Wj-7lHZRUsY_g0EhMn2a5J",
+      "sourceName": "05 - Kitchen Alternate View - Approved.jpg",
+      "sourceSha256": "d31b20374454172f921c6c1fbd811f35610c3a7ba73dea3068f625e6fda267bc",
+      "sourceBytes": 124593,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/05.jpg",
+        "sha256": "d31b20374454172f921c6c1fbd811f35610c3a7ba73dea3068f625e6fda267bc",
+        "bytes": 124593,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/05-thumb.webp",
+        "sha256": "56ec281d340a2d69020e0020dde1e878a44321fb1153bff9f4863a9a3da15294",
+        "bytes": 18642,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 11
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 6,
+      "driveFileId": "1QSI9ZAzqI3ouFlkHUdRM6v9Q8udo08kT",
+      "sourceName": "06 - Bedroom One Main View - Approved.jpg",
+      "sourceSha256": "95601f3a41710a59abfc131b0f66915ac8c68b04f426bdc4098c2f63aab42214",
+      "sourceBytes": 135114,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/06.jpg",
+        "sha256": "95601f3a41710a59abfc131b0f66915ac8c68b04f426bdc4098c2f63aab42214",
+        "bytes": 135114,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/06-thumb.webp",
+        "sha256": "9dbf6e71d06f89a58d3485b8bf0e58dc998a1221a6e5642ccb4fba9e8c7a9a09",
+        "bytes": 22984,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 6,
+      "publishedGalleryPosition": 4
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 7,
+      "driveFileId": "1vyt8fr504GZ5HjMNPBJKk6bVClxXC7ni",
+      "sourceName": "07 - Bedroom One Alternate View - Approved.jpg",
+      "sourceSha256": "31c7de3b583e82abb3d694ecb893c025333f3237fa6c2f65af040a740be85fe0",
+      "sourceBytes": 128144,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/07.jpg",
+        "sha256": "31c7de3b583e82abb3d694ecb893c025333f3237fa6c2f65af040a740be85fe0",
+        "bytes": 128144,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/07-thumb.webp",
+        "sha256": "c908a15e80f3ef4d8097cce7a7a35ab03a09c1a086e2172980fa8806a26c63f2",
+        "bytes": 13790,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 12
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 8,
+      "driveFileId": "1-va7zj0jPHo9I7SYgrKml3pbEeSFQFQ_",
+      "sourceName": "08 - Bedroom Two - Approved.jpg",
+      "sourceSha256": "8c3731a6076da7c92a258537b4130c87a5287db166408fa0ef0842e3807e71c6",
+      "sourceBytes": 115831,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/08.jpg",
+        "sha256": "8c3731a6076da7c92a258537b4130c87a5287db166408fa0ef0842e3807e71c6",
+        "bytes": 115831,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/08-thumb.webp",
+        "sha256": "2febbdfa5827ed559966d10c79b19f4c4e412a6c9d09c2028fae8200569d16bd",
+        "bytes": 14086,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 8,
+      "publishedGalleryPosition": 5
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 9,
+      "driveFileId": "1lRf5WODrjjYPexVGcrook4J6dDMqwKwz",
+      "sourceName": "09 - Bedroom Three - Approved.jpg",
+      "sourceSha256": "2c7d1feb03469a222736fcf89a6e6ffc80a106ab062e5c1765819eed5658d5bc",
+      "sourceBytes": 105193,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/09.jpg",
+        "sha256": "2c7d1feb03469a222736fcf89a6e6ffc80a106ab062e5c1765819eed5658d5bc",
+        "bytes": 105193,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/09-thumb.webp",
+        "sha256": "371ce67d4469d6ec9d9289a48e0cb723f41ff130d96c009324acf00e7100f476",
+        "bytes": 11196,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 9,
+      "publishedGalleryPosition": 6
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 10,
+      "driveFileId": "1J47tnHstwrmCkb1QgnWqwMj5bbdN_9VG",
+      "sourceName": "10 - Bedroom Feature Wall - Approved.jpg",
+      "sourceSha256": "850682e42a74ea82e69f01c86238cf9d54d5eea83844535bdad65af76f157fc2",
+      "sourceBytes": 143365,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/10.jpg",
+        "sha256": "850682e42a74ea82e69f01c86238cf9d54d5eea83844535bdad65af76f157fc2",
+        "bytes": 143365,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/10-thumb.webp",
+        "sha256": "9b7e03703cf8d6476904e81b3e402b28dea3e94126aa6b64890bce0574ada998",
+        "bytes": 20098,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 10,
+      "publishedGalleryPosition": 13
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 11,
+      "driveFileId": "1TrrK5ua-mdrQGdRStQtkqVf2oUQMQe0r",
+      "sourceName": "11 - Full Bathroom - Approved.jpg",
+      "sourceSha256": "e26db6871d2ad1d1fbaf6b273bc91e621d4f0107957644b35bc865903c0b2776",
+      "sourceBytes": 103162,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/11.jpg",
+        "sha256": "e26db6871d2ad1d1fbaf6b273bc91e621d4f0107957644b35bc865903c0b2776",
+        "bytes": 103162,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/11-thumb.webp",
+        "sha256": "cd5bfbfff86d29ee0e3916b1a9cc88dfbd8da5910a748475cd559220e288fb8a",
+        "bytes": 11042,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 11,
+      "publishedGalleryPosition": 7
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 12,
+      "driveFileId": "1WdVC362J2mFevAcoRXkhtCpx7t5aAajE",
+      "sourceName": "12 - Upstairs Bonus Room Main View - Approved.jpg",
+      "sourceSha256": "8d863cdfb6ae5fb7376fccdbef8ba50196afca577d431a3afa5f07c3bfac9081",
+      "sourceBytes": 138027,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/12.jpg",
+        "sha256": "8d863cdfb6ae5fb7376fccdbef8ba50196afca577d431a3afa5f07c3bfac9081",
+        "bytes": 138027,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/12-thumb.webp",
+        "sha256": "451ce58bbe362d322f676333dc5c6d9a80d765aca82dc9a4cbcb7054872f6f61",
+        "bytes": 19462,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 12,
+      "publishedGalleryPosition": 8
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 13,
+      "driveFileId": "1qgNdMyn697vpjQ1Jm6GsJJlGaAKlsoiZ",
+      "sourceName": "13 - Upstairs Bonus Room Alternate View - Approved.jpg",
+      "sourceSha256": "050a1fac8dce7fb3c84f55a37182963f9200f79db31dde33df68932842d9cf1e",
+      "sourceBytes": 124942,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/13.jpg",
+        "sha256": "050a1fac8dce7fb3c84f55a37182963f9200f79db31dde33df68932842d9cf1e",
+        "bytes": 124942,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/13-thumb.webp",
+        "sha256": "7d1b4c05cb232ad84fa135b9e064b0252ace428beaec90ae6040f61f0b2feefd",
+        "bytes": 15878,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 13,
+      "publishedGalleryPosition": 9
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 14,
+      "driveFileId": "1zGtmlO4vc2Op6wcAnWk-b6j7alnvnZNE",
+      "sourceName": "14 - Basement Laundry Area - Approved.jpg",
+      "sourceSha256": "4cd07b5ac354bbc0cee5cff667e66b1af10ebde14df9bc3330c9dd33ab9eb4e1",
+      "sourceBytes": 136709,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/14.jpg",
+        "sha256": "4cd07b5ac354bbc0cee5cff667e66b1af10ebde14df9bc3330c9dd33ab9eb4e1",
+        "bytes": 136709,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/14-thumb.webp",
+        "sha256": "13208de139187d36a9e5022934388213452946f37cab69ddca80288533efec15",
+        "bytes": 22388,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 14,
+      "publishedGalleryPosition": 18
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 15,
+      "driveFileId": "1qx5fpVW96eWzL1AQQhdafv01dYB59cyO",
+      "sourceName": "15 - Basement Utility Area - Approved.jpg",
+      "sourceSha256": "b746b4b4bb69c54ac78558bb09e93cf4b6aaf15a345f4d15f99e69a5d18c9635",
+      "sourceBytes": 129377,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/15.jpg",
+        "sha256": "b746b4b4bb69c54ac78558bb09e93cf4b6aaf15a345f4d15f99e69a5d18c9635",
+        "bytes": 129377,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/15-thumb.webp",
+        "sha256": "633f8fa6500517793ca949fdd81bbc846f50fc59c71628915643d8e2c2a22877",
+        "bytes": 21724,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 15,
+      "publishedGalleryPosition": 19
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 16,
+      "driveFileId": "1iDbCNLCvqTTvz5SDsMeJK-NLv0FNI1sH",
+      "sourceName": "16 - Garage Exterior - Approved.jpg",
+      "sourceSha256": "646f7cb9e3917f85c61961d80aa26d035ec0ffa48d526bffaf4685fed87bf740",
+      "sourceBytes": 150014,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/16.jpg",
+        "sha256": "646f7cb9e3917f85c61961d80aa26d035ec0ffa48d526bffaf4685fed87bf740",
+        "bytes": 150014,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/16-thumb.webp",
+        "sha256": "9b17f357f5ed1e70d42aad638d7862bb433035692a2e6d65a46660af9896ec27",
+        "bytes": 25396,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 16,
+      "publishedGalleryPosition": 16
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 17,
+      "driveFileId": "102WSkrckepK9M_Byaco0x1WMd_cBKGFk",
+      "sourceName": "17 - Backyard - Approved.jpg",
+      "sourceSha256": "030c3fa6e4aa1ee8e38bf8d65f65f085967d4f0dd693dd92587a7ee3fb0ce3a3",
+      "sourceBytes": 284072,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/17.jpg",
+        "sha256": "030c3fa6e4aa1ee8e38bf8d65f65f085967d4f0dd693dd92587a7ee3fb0ce3a3",
+        "bytes": 284072,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/17-thumb.webp",
+        "sha256": "34cd58c222befa134b1fac5524524a31d8b7a319c8665db2a449a3ab652edfa1",
+        "bytes": 53194,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 17,
+      "publishedGalleryPosition": 14
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 18,
+      "driveFileId": "1VyxTwb-wNIXJ7ceUT5g_mUsLFO_p1KDR",
+      "sourceName": "18 - Garage Side Yard - Approved.jpg",
+      "sourceSha256": "66251d6f6a5660a6143e7e48523dc3de6fbc6767b50e4258973200f8c0a88a87",
+      "sourceBytes": 479607,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        960,
+        677
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/18.jpg",
+        "sha256": "66251d6f6a5660a6143e7e48523dc3de6fbc6767b50e4258973200f8c0a88a87",
+        "bytes": 479607,
+        "dimensions": [
+          960,
+          677
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/18-thumb.webp",
+        "sha256": "86f497d74837d2c3cca86eedf14a1f9227e48ff67e6648000d6f2d887aa1935a",
+        "bytes": 22424,
+        "dimensions": [
+          320,
+          226
+        ]
+      },
+      "approvedGalleryPosition": 18,
+      "publishedGalleryPosition": 15
+    },
+    {
+      "property": "115-colonial-drive",
+      "number": 19,
+      "driveFileId": "1qeXmVyeHPV0XJvGYp6fbHX2oT5B-RcqM",
+      "sourceName": "19 - Front Exterior Alternate - Approved.jpg",
+      "sourceSha256": "f0bc76d57d8ea1039fa04f01b0c6d7d48f1b54e62c4473881464d386473ef11f",
+      "sourceBytes": 180230,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        576,
+        432
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/115-colonial-drive/19.jpg",
+        "sha256": "f0bc76d57d8ea1039fa04f01b0c6d7d48f1b54e62c4473881464d386473ef11f",
+        "bytes": 180230,
+        "dimensions": [
+          576,
+          432
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/115-colonial-drive/19-thumb.webp",
+        "sha256": "a1e7df504eaa73d5962af0a7c68f3b55375a2b3f7c15d11db96df1862529f11b",
+        "bytes": 21284,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 19,
+      "publishedGalleryPosition": 17
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 1,
+      "driveFileId": "1R3kO_6J9Z3Zg-5KrTTdYmIHE9fzZG-4j",
+      "sourceName": "01 - Bedroom - Approved.jpg",
+      "sourceSha256": "9930a72b99370f643d3dbf03cedb2c1982448c14dcdb8ea3b1311ff77ef101a5",
+      "sourceBytes": 96706,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/01.jpg",
+        "sha256": "9930a72b99370f643d3dbf03cedb2c1982448c14dcdb8ea3b1311ff77ef101a5",
+        "bytes": 96706,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/01-thumb.webp",
+        "sha256": "65a9cf101d86193a4eb08ba7ea54fbce6039f5679b968056fa225f2e584e6343",
+        "bytes": 9178,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 2,
+      "publishedGalleryPosition": 9
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 2,
+      "driveFileId": "1isi29a44BK3-C8EXMyd3xqfubzhtWGGu",
+      "sourceName": "02 - Bedroom Natural Sunlight - Approved.jpg",
+      "sourceSha256": "97293971eca4ae74f1e2a733d932534c7dc8ef597ca21bcdfa59fa0fb8053b4f",
+      "sourceBytes": 98599,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/02.jpg",
+        "sha256": "97293971eca4ae74f1e2a733d932534c7dc8ef597ca21bcdfa59fa0fb8053b4f",
+        "bytes": 98599,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/02-thumb.webp",
+        "sha256": "f531704c5536c597da42cfa8ef83b04760c87e2d11a39645f658992244b6db99",
+        "bytes": 10954,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 3,
+      "publishedGalleryPosition": 10
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 3,
+      "driveFileId": "1QAbb9G-tFGP-0DqHZcdN5yHDUYs8RgTU",
+      "sourceName": "03 - Kitchen Main View - Approved.png",
+      "sourceSha256": "5d2105cab3cd328e04827b35efaf8ca3d8ffb57d2b987b41d12f80c738ecc0dd",
+      "sourceBytes": 2393348,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/03.webp",
+        "sha256": "ceee6df9493bac1073ff3255005200cdf9c5043418c350ae375d6ea30efec2b9",
+        "bytes": 191900,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/03-thumb.webp",
+        "sha256": "66a40f178203b434dd958df7a912ce33f3f2b39b154886b564a097b0386ea7d5",
+        "bytes": 7226,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 4,
+      "publishedGalleryPosition": 2
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 4,
+      "driveFileId": "1FCVJcUv-fnEv4PIqBGSV4zPe3G30yiAp",
+      "sourceName": "04 - Kitchen Alternate View - Approved.jpg",
+      "sourceSha256": "4faf623a8c64f925c18c2f89f1aed77c49d1292a9238c42951ca2813dd73807f",
+      "sourceBytes": 104471,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/04.jpg",
+        "sha256": "4faf623a8c64f925c18c2f89f1aed77c49d1292a9238c42951ca2813dd73807f",
+        "bytes": 104471,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/04-thumb.webp",
+        "sha256": "33f2e091907ad54c85bf8a27b08567c8c3e0b4759dbe8c1bc985205cad29f747",
+        "bytes": 12494,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 6,
+      "publishedGalleryPosition": 7
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 5,
+      "driveFileId": "15c0bWlg4xj_l0KFfki-ZBPFxZVOQG0T2",
+      "sourceName": "05 - Full Bathroom - Approved.jpg",
+      "sourceSha256": "1c366e480c2d74642292d372ed4d650eb39f6a5dca2643929fecdc38e90202e2",
+      "sourceBytes": 128599,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/05.jpg",
+        "sha256": "1c366e480c2d74642292d372ed4d650eb39f6a5dca2643929fecdc38e90202e2",
+        "bytes": 128599,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/05-thumb.webp",
+        "sha256": "22c1c07b20e5a6622e8ac250c954321ae1270ca2124291eea1698481a34054e3",
+        "bytes": 13286,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 8,
+      "publishedGalleryPosition": 5
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 6,
+      "driveFileId": "1DsofW6JLTRaQdldC8qy7ogFf_-FE54Zv",
+      "sourceName": "06 - Bedroom Dual Windows - Approved.jpg",
+      "sourceSha256": "907a0a7eb4130a45804dd28ffe1dd2a90cc16664480fc072c00c2b5b0a12ace1",
+      "sourceBytes": 91940,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/06.jpg",
+        "sha256": "907a0a7eb4130a45804dd28ffe1dd2a90cc16664480fc072c00c2b5b0a12ace1",
+        "bytes": 91940,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/06-thumb.webp",
+        "sha256": "f36f16674b35d016a476dd9112a08105360312fb7317d17ab066d4fb314b154c",
+        "bytes": 9782,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 9,
+      "publishedGalleryPosition": 4
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 7,
+      "driveFileId": "18jZr6tWQCgTwHtiTFhm-n4AfrnMoNHB6",
+      "sourceName": "07 - Bedroom Alternate View - Approved.jpg",
+      "sourceSha256": "46ad808d619f45519befbc95a7b184547aec3c773d0f547abbede9f46dffe793",
+      "sourceBytes": 85944,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/07.jpg",
+        "sha256": "46ad808d619f45519befbc95a7b184547aec3c773d0f547abbede9f46dffe793",
+        "bytes": 85944,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/07-thumb.webp",
+        "sha256": "236a573195cb7d9b79777b186c1c62900c972f862854566f2ecc71e2ffb18f88",
+        "bytes": 7870,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 10,
+      "publishedGalleryPosition": 11
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 8,
+      "driveFileId": "1Cn7gbDOwFFoaiMROfcsFC_6DVE26bSVo",
+      "sourceName": "08 - Sunlit Room - Approved.jpg",
+      "sourceSha256": "53c41a397fe1634b495ceba174e6c79dfc5eea9c60dd221c317b67db76c346d9",
+      "sourceBytes": 94407,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/08.jpg",
+        "sha256": "53c41a397fe1634b495ceba174e6c79dfc5eea9c60dd221c317b67db76c346d9",
+        "bytes": 94407,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/08-thumb.webp",
+        "sha256": "840431a665bb4709fe5917c5ddbd42c89721b2d55f8c3c944dea4461b9960926",
+        "bytes": 12150,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 12,
+      "publishedGalleryPosition": 3
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 9,
+      "driveFileId": "1jmNHynOf5-pBK1By-AngSJPZwccm9co9",
+      "sourceName": "09 - Sunlit Room Alternate View - Approved.jpg",
+      "sourceSha256": "27bc860f0100533994fbb085ce3fe8790eb245a465a7ffc63094cfc7bfffe692",
+      "sourceBytes": 105214,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/09.jpg",
+        "sha256": "27bc860f0100533994fbb085ce3fe8790eb245a465a7ffc63094cfc7bfffe692",
+        "bytes": 105214,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/09-thumb.webp",
+        "sha256": "5704848897ac67158a65b24cf241c9fe3ec3662325f8dcebed88159fe7fa8920",
+        "bytes": 10612,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 13,
+      "publishedGalleryPosition": 12
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 10,
+      "driveFileId": "1AZbmt9cMbVyXv8Kg5Y7nz6r8K5AbYN_x",
+      "sourceName": "10 - Bedroom Sunlight - Approved.jpg",
+      "sourceSha256": "d615ea0a765bd0385af4c343d0dff17eedba41610f883a38b850e43e2ed1479b",
+      "sourceBytes": 87663,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/10.jpg",
+        "sha256": "d615ea0a765bd0385af4c343d0dff17eedba41610f883a38b850e43e2ed1479b",
+        "bytes": 87663,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/10-thumb.webp",
+        "sha256": "f09e50ed0d2fb00570d16068854fc550a14e1b0b6db8fc50f95912a4cbed62ce",
+        "bytes": 8852,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 14,
+      "publishedGalleryPosition": 13
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 11,
+      "driveFileId": "1gaSSNmmfHvSi8yflsgq8GPXf0WoDlE0Z",
+      "sourceName": "11 - Bedroom Alternate Sunlight - Approved.jpg",
+      "sourceSha256": "db55d555f07b9ee4d728ea222738536821bb5a0a139b97a7f2717f8355880713",
+      "sourceBytes": 85919,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/11.jpg",
+        "sha256": "db55d555f07b9ee4d728ea222738536821bb5a0a139b97a7f2717f8355880713",
+        "bytes": 85919,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/11-thumb.webp",
+        "sha256": "4d3aefd8937dce14e753336d5db6719e9137c3673977f8591d91b682033323b7",
+        "bytes": 9150,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 15,
+      "publishedGalleryPosition": 14
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 12,
+      "driveFileId": "1KfjboZeQZT6Ocmr4-6IfpY95wqA5AOYN",
+      "sourceName": "12 - Utility Room - Approved.png",
+      "sourceSha256": "36ae32b48660d3d50e4d4d3ac15ca7d4d9bb343558eff97bddbf236ec03d4629",
+      "sourceBytes": 2437215,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/12.webp",
+        "sha256": "df9753ff3ccf316d6576df64e569737f03f6a9bbb0e7c1dc61696c8e12644abe",
+        "bytes": 176758,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/12-thumb.webp",
+        "sha256": "6bee5488a289148ed6de5190652e0f83695956ff4df0c4c95796fa22bbe22eec",
+        "bytes": 5224,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 16,
+      "publishedGalleryPosition": 17
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 13,
+      "driveFileId": "1s5DEy4P8SAqs_BWf4m1LsiY7mSyXBFqp",
+      "sourceName": "13 - Backyard - Approved.jpg",
+      "sourceSha256": "e75117b8f54545cb37e020fc7053b1d3221594f553dc1d9483c962103cdf1875",
+      "sourceBytes": 296974,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/13.jpg",
+        "sha256": "e75117b8f54545cb37e020fc7053b1d3221594f553dc1d9483c962103cdf1875",
+        "bytes": 296974,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/13-thumb.webp",
+        "sha256": "8ba67ebe17943a2bb7eba58ab69e411d8112c246ba530a8950ef95dd1c818853",
+        "bytes": 55426,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 17,
+      "publishedGalleryPosition": 16
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 14,
+      "driveFileId": "1sDOg6RMKVbRjamCDugN3rAT-EiQI9lD8",
+      "sourceName": "14 - Front Exterior - Approved.png",
+      "sourceSha256": "814da7f4df5819654b0822c9872ffba9c6cd0378515dc3bd62784afc64b85d76",
+      "sourceBytes": 3697382,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/14.webp",
+        "sha256": "63070dee7b3132558d5bc7c3c7c3d7b747505a805a51734c973fa629ff6dc407",
+        "bytes": 669958,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/14-thumb.webp",
+        "sha256": "d9e6a24f80b7c52ffe9703874311381ced3e271e4e376ea709b78a7e4a4c7b71",
+        "bytes": 27310,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 15,
+      "driveFileId": "1Q1UZorZtkX1DBxx4rygfEoCPMblyexOo",
+      "sourceName": "15 - Kitchen Sink View - Approved.png",
+      "sourceSha256": "e35d680ae4dc822b8a45578600daccf2b13f63a7dec053cb4d6bfa69629a1bd5",
+      "sourceBytes": 2362449,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/15.webp",
+        "sha256": "411bcb633e1e1c530a4fbe567c2434dafa772f794f325a96e2e808bbf3a0ae80",
+        "bytes": 253430,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/15-thumb.webp",
+        "sha256": "b757f420725bb087e24488808b893e069c7634f3aee16547ade8a4cfa2237df5",
+        "bytes": 12076,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 6
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 16,
+      "driveFileId": "1Ov3mtvrJWo6LfscpvPjfitCfq3uYQFFv",
+      "sourceName": "16 - Kitchen Cabinet Wall - Approved.png",
+      "sourceSha256": "83bcbd86189142865bd03ad08d0bffb926c6c404094fb1046e1270a213643d34",
+      "sourceBytes": 2663278,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1086,
+        1448
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/16.webp",
+        "sha256": "98233dfc49a305515e812a49e65ea6a388609ff489ba75f54d711f34b83cf6e0",
+        "bytes": 298960,
+        "dimensions": [
+          1086,
+          1448
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/16-thumb.webp",
+        "sha256": "0077a35d9839862f66ef32f98df6ec856a7d2c27a8ef1e891f9ace61c10b342e",
+        "bytes": 15602,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 8
+    },
+    {
+      "property": "4005-smallboat-ct",
+      "number": 17,
+      "driveFileId": "1ROE9F7i2eDaQjPZksUhekFdhIvyL2-Ht",
+      "sourceName": "17 - Carpeted Room - Approved.png",
+      "sourceSha256": "8b26936051d98c26b980bd1d4bf22448b30add71aaac01be06df609ce6146b7f",
+      "sourceBytes": 2984240,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1086,
+        1448
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/4005-smallboat-ct/17.webp",
+        "sha256": "7a735e0355d30154415e7ac0c953079c5b0c636440364fd026e1cf754942d764",
+        "bytes": 341690,
+        "dimensions": [
+          1086,
+          1448
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/4005-smallboat-ct/17-thumb.webp",
+        "sha256": "e059b296921c22c5a298c9faf6c9ea069e3190f7d36ea3a92b682cbcf20f83e8",
+        "bytes": 11386,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 11,
+      "publishedGalleryPosition": 15
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 1,
+      "driveFileId": "1MithOkCHsnTSAdTUJLhxIDtTfgW9uIRS",
+      "sourceName": "01 - Main Living Area - Approved.jpg",
+      "sourceSha256": "b32b57ba4561b393dba05e6c5c8312174232663964ff7c355cd8789607affcea",
+      "sourceBytes": 120543,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/01.jpg",
+        "sha256": "b32b57ba4561b393dba05e6c5c8312174232663964ff7c355cd8789607affcea",
+        "bytes": 120543,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/01-thumb.webp",
+        "sha256": "54e7ee0c17c2c55a7c7260eb8a4ee61754b0ba90ceba84008788413fdb586fdc",
+        "bytes": 14162,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 2,
+      "driveFileId": "19j-Cl7yU7DYL6nMgIeitAMgUJeKaiqML",
+      "sourceName": "02 - Living Area Alternate Clean Floor - Approved.png",
+      "sourceSha256": "f7f7626e924d3664f719ae8a30a594138da5a42444036da61e0c607c13bd1e0a",
+      "sourceBytes": 2010667,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1086,
+        1448
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/02.png",
+        "sha256": "f7f7626e924d3664f719ae8a30a594138da5a42444036da61e0c607c13bd1e0a",
+        "bytes": 2010667,
+        "dimensions": [
+          1086,
+          1448
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/02-thumb.webp",
+        "sha256": "203253bb619cefe63571791370729fec02a0c91e8556fb9e5d8d1484f29c4804",
+        "bytes": 9794,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 2,
+      "publishedGalleryPosition": 6
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 3,
+      "driveFileId": "1FYfQ5yXz6XoPD0ap3MX8sZGlZQsEZTKp",
+      "sourceName": "03 - Room With French Doors - Approved.jpg",
+      "sourceSha256": "dae9f90982aa3e82d83f31ffc7cb50b22c49e4028f956cb4bf432fbae802e969",
+      "sourceBytes": 94488,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/03.jpg",
+        "sha256": "dae9f90982aa3e82d83f31ffc7cb50b22c49e4028f956cb4bf432fbae802e969",
+        "bytes": 94488,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/03-thumb.webp",
+        "sha256": "cc99878f2631cfb3b1586bdc0db9c97f01d80d1e8e49cdd1a9c83782362a3f20",
+        "bytes": 6838,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 3,
+      "publishedGalleryPosition": 3
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 4,
+      "driveFileId": "1fH_Ve3zpaSWNvVua_QzLfKuOXT2XYpN9",
+      "sourceName": "04 - Additional Room Clean Floor - Approved.png",
+      "sourceSha256": "27c75fdff5ab489aaeed2c2a68c562b9115f40b1e82ca511681b9f157a010845",
+      "sourceBytes": 338713,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/04.png",
+        "sha256": "27c75fdff5ab489aaeed2c2a68c562b9115f40b1e82ca511681b9f157a010845",
+        "bytes": 338713,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/04-thumb.webp",
+        "sha256": "87e1dfed71de8c87adecf016222d16196db8c2e61c66cf53ccab43ecbdc384c2",
+        "bytes": 9726,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 4,
+      "publishedGalleryPosition": 5
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 5,
+      "driveFileId": "1Fksvppfg9xmaUcRJPKPm5MG2G4ksNvdc",
+      "sourceName": "05 - Verified Cherokee Kitchen - Approved.jpg",
+      "sourceSha256": "9fe7010ac642936c368273bfe5ceb07ff2574836d7ef1b8e85d60da663a72187",
+      "sourceBytes": 92957,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/05.jpg",
+        "sha256": "9fe7010ac642936c368273bfe5ceb07ff2574836d7ef1b8e85d60da663a72187",
+        "bytes": 92957,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/05-thumb.webp",
+        "sha256": "688562712245efdfcdc7aa7ca3384aa3e1309ecb3121698c2dd68d7488f2a23d",
+        "bytes": 13026,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 2
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 6,
+      "driveFileId": "1gSBBeaHlwZNZ3VgcG-iVVsEXRO3aM0oV",
+      "sourceName": "06 - Full Bathroom - Approved.jpg",
+      "sourceSha256": "ba0def40fc52c0c1bd5946d3786e1675cc415abb4a42ab3d72864be0e0770c6e",
+      "sourceBytes": 94148,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/06.jpg",
+        "sha256": "ba0def40fc52c0c1bd5946d3786e1675cc415abb4a42ab3d72864be0e0770c6e",
+        "bytes": 94148,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/06-thumb.webp",
+        "sha256": "7832af123b022a3f94591cab1e113144db0b9928de23ed6e294dfd9430f0e7e2",
+        "bytes": 11866,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 6,
+      "publishedGalleryPosition": 4
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 7,
+      "driveFileId": "1AYavHsHEHI-rSw8WBF3DsfKsOZt2XDvv",
+      "sourceName": "07 - Covered Walkway - Approved.png",
+      "sourceSha256": "eba12926aa55d9f45ab0d166759f8881782982a044e2990df63f87bd105df62b",
+      "sourceBytes": 606999,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/07.png",
+        "sha256": "eba12926aa55d9f45ab0d166759f8881782982a044e2990df63f87bd105df62b",
+        "bytes": 606999,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/07-thumb.webp",
+        "sha256": "ac516e546dca55d380e4533dec2dbefaf17250be88a9042cbf9726146468e333",
+        "bytes": 36596,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 8
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 8,
+      "driveFileId": "1_VCSJ8k51t7drjh4SzMu1hVrVx0BGRYZ",
+      "sourceName": "08 - Courtyard and Walkway - Approved.png",
+      "sourceSha256": "a89370e924d49e4f485f33049d2ff172696740ae728320cef4f5b752554b03d5",
+      "sourceBytes": 669779,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/08.png",
+        "sha256": "a89370e924d49e4f485f33049d2ff172696740ae728320cef4f5b752554b03d5",
+        "bytes": 669779,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/08-thumb.webp",
+        "sha256": "398931924c72a312db5fa356ab52e26d273a145d8c236c3f64b4408bd933555b",
+        "bytes": 25534,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 8,
+      "publishedGalleryPosition": 7
+    },
+    {
+      "property": "1106-cherokee-rd-unit-8",
+      "number": 9,
+      "driveFileId": "1PfrnHO_JjqgO5101D09Ka9omwllJfO_2",
+      "sourceName": "09 - Unit 8 Entrance - Approved.png",
+      "sourceSha256": "4bbcd7c6151d4084d4795e9e43efb9e85e6bac5d164f0b5c51c4e36677e881e6",
+      "sourceBytes": 441013,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "existing canonical bytes retained",
+      "output": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/09.png",
+        "sha256": "4bbcd7c6151d4084d4795e9e43efb9e85e6bac5d164f0b5c51c4e36677e881e6",
+        "bytes": 441013,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1106-cherokee-rd-unit-8/09-thumb.webp",
+        "sha256": "fa28b208263b08cd91d7ed96897198af1d2cc46b69e011c5d98fd9fe89b7390d",
+        "bytes": 17288,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 9,
+      "publishedGalleryPosition": 9
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 1,
+      "driveFileId": "1-qVav3v4_7FSbPhUCXtQhVDG82FaJCga",
+      "sourceName": "01 - Front Exterior - Approved.png",
+      "sourceSha256": "e4cb8b334d9127dcbb7d5d56c5bd6def01f9c1a828c0c7b4ba06161719556d32",
+      "sourceBytes": 806461,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1103,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/01.webp",
+        "sha256": "eeba65d97b1dd746b656cb105249453f529b664dd1012cbfe96154fcdc6b2415",
+        "bytes": 107600,
+        "dimensions": [
+          1103,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/01-thumb.webp",
+        "sha256": "c47f9d083bb63bc5b2a1ec762e6cd102cd22084cc3c9c11bb91ad7924d36be9f",
+        "bytes": 12738,
+        "dimensions": [
+          320,
+          174
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 2,
+      "driveFileId": "1wQPzEWc3eGL-cqpAo8U70pb509eznp-R",
+      "sourceName": "02 - Front Living Area - Approved.png",
+      "sourceSha256": "75074c7e6adf29b6f0b6ca12b8ec5bd37a9885c4cf3200a2c247480ad38ca9f0",
+      "sourceBytes": 278783,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        800,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/02.webp",
+        "sha256": "86aaa803834a81bea4bf793e9700605562c971f8d389bf4e65074f305ee35168",
+        "bytes": 22228,
+        "dimensions": [
+          800,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/02-thumb.webp",
+        "sha256": "94cbfafdc1b69f3fb834351786e2bb4b49712fe8f85b6c6f6f3d4c13783c78c8",
+        "bytes": 4766,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 2,
+      "publishedGalleryPosition": 2
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 3,
+      "driveFileId": "1U12MEikmeh68ZKe8LF_bZrD3EizlWMWV",
+      "sourceName": "03 - Dining Kitchen View - Approved.png",
+      "sourceSha256": "3232a114556530ae5e8e07e8cb2d6b2a9cf5a44ee24c427704b21e16ac547595",
+      "sourceBytes": 327411,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        600,
+        800
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/03.webp",
+        "sha256": "1f542a83c0e0343c777c04c63fa1f1b6d6f1320b5e936cae813bd82df5ac6918",
+        "bytes": 31058,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/03-thumb.webp",
+        "sha256": "94aa5c1b2581f8fe2b67a178096645537195f150f58d0fb6410453cad47d7dd7",
+        "bytes": 10564,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 3,
+      "publishedGalleryPosition": 9
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 4,
+      "driveFileId": "1ptjQa6LwnKK0Gzt0sajHfdunvOQxjJTB",
+      "sourceName": "04 - Dining Area - Approved.png",
+      "sourceSha256": "3795ad3f9974d2ebfe5a100aaddedd193dbba025e91fe905978b6f442fce2ea2",
+      "sourceBytes": 279061,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        600,
+        800
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/04.webp",
+        "sha256": "28f71abb6e3f6d618a83b4568d3e80cbbd1627b556e6d7127a4e8026eba8bba8",
+        "bytes": 26516,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/04-thumb.webp",
+        "sha256": "0d646dc86bb5df685cfb918528e72830ac422a998935eec80dcd9385fd8b07f6",
+        "bytes": 9264,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 4,
+      "publishedGalleryPosition": 4
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 5,
+      "driveFileId": "1TrW3R_v1XE_MdfJJeidVma0l0bcVl0j5",
+      "sourceName": "05 - Kitchen - Approved.png",
+      "sourceSha256": "9498495d323ea5b1654510b31d3243c0920f56c7138b336106025fcf58b925a2",
+      "sourceBytes": 511500,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        600,
+        800
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/05.webp",
+        "sha256": "49f6083367aa2999b68d44d3d3344e21ef458066371469284569da6db2f05a59",
+        "bytes": 54670,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/05-thumb.webp",
+        "sha256": "226fb220060b02bbd07963f9adafcdf5b99a2e0128ff7197262c568237536e21",
+        "bytes": 17936,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 3
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 6,
+      "driveFileId": "17Bap_KrAV2bcnC5X187h2U0RSz9PGi7l",
+      "sourceName": "06 - Bedroom Window View - Approved.png",
+      "sourceSha256": "e0dcf6abfde8c8c4694e15b1ef5fa706846ea7b39e26a77f4002f2183db716a8",
+      "sourceBytes": 267376,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        600,
+        800
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/06.webp",
+        "sha256": "a57c6dd7c8fbe772068bbb37ea2a7ee7a7c53f6d83da6c946cdb90f44e0b5e32",
+        "bytes": 27218,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/06-thumb.webp",
+        "sha256": "7f61a64e3c22c82f424386a66d069fbbfac32d8b9dda10affff82d0b1e95d64c",
+        "bytes": 9068,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 6,
+      "publishedGalleryPosition": 5
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 7,
+      "driveFileId": "1B_X9BPDgjmXvlsBlrWin8g3AnvGwpgp2",
+      "sourceName": "07 - Bedroom Closet View - Approved.png",
+      "sourceSha256": "78878523dae44b0e80504729377ed5c833651a77627f957358d3d47c5b7221ad",
+      "sourceBytes": 269177,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        800,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/07.webp",
+        "sha256": "1fce6ef5b1d2ad61bb0ba1d406627e2fae669f8444876e2cd961fb2ef0655440",
+        "bytes": 25398,
+        "dimensions": [
+          800,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/07-thumb.webp",
+        "sha256": "75c8340f3acf550f0456ce2a187c401998962740c5d915960ab918f552c65c06",
+        "bytes": 6232,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 10
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 8,
+      "driveFileId": "1I46majY7L8It4cfaW4o89KO3rZNXF1z5",
+      "sourceName": "08 - Additional Bedroom - Approved.png",
+      "sourceSha256": "e2e8dd31f249238809fbd45b64044fd22464a8a49304adadbb2a23f475fdef1d",
+      "sourceBytes": 278440,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        600,
+        800
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/08.webp",
+        "sha256": "2c095e309e7fdf6b2688ad0d5f205948e5d4743ea7c1398058c70b64d5667b88",
+        "bytes": 25156,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/08-thumb.webp",
+        "sha256": "17f99a257dcb66a24a413541da5c38f73d2f416142c4d66e25eac6af880fe158",
+        "bytes": 8174,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 8,
+      "publishedGalleryPosition": 6
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 9,
+      "driveFileId": "1EUH8xTCQ2GI1qornsnUNVBvC8mRgutke",
+      "sourceName": "09 - Room Alternate View - Approved.png",
+      "sourceSha256": "7a0cf98f58459fc7e685561ad1312c203f58d8f755dc77717cfe8ad5a5275809",
+      "sourceBytes": 334371,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        800,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/09.webp",
+        "sha256": "05b2a1b82a142ae560bffa2ec284b3fbf97ead8dcce81356c3153548741ff494",
+        "bytes": 28446,
+        "dimensions": [
+          800,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/09-thumb.webp",
+        "sha256": "2ae62f2d80ee381b95fa2f30f88c851f9929d68326fa183ae11b08520e491805",
+        "bytes": 6130,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 9,
+      "publishedGalleryPosition": 11
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 10,
+      "driveFileId": "14CQ2B2VjSde42np0kSXuPG409XcuRKL3",
+      "sourceName": "10 - Full Bathroom - Approved.png",
+      "sourceSha256": "b60d52c41ac604606de5f20601658decc6987c5e38445b5084075993ebfde6cd",
+      "sourceBytes": 453129,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        600,
+        938
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/10.webp",
+        "sha256": "b06c5ac853704afafeb121277bc99960161389b3828c27d430f820960d32cf12",
+        "bytes": 36354,
+        "dimensions": [
+          600,
+          938
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/10-thumb.webp",
+        "sha256": "6c211b24676b6e9a742076866f7341f01fc02e4965f943927af8bf078915b92d",
+        "bytes": 9072,
+        "dimensions": [
+          281,
+          440
+        ]
+      },
+      "approvedGalleryPosition": 10,
+      "publishedGalleryPosition": 7
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 11,
+      "driveFileId": "1Ao7xh-zaIHe6UEfL7LsR9rbG85zkbtSs",
+      "sourceName": "11 - Main Hallway - Approved.png",
+      "sourceSha256": "acbfe6704884513b61a0f617a8ad35ac1f65d67fb7f141a71bd93a6a97bef810",
+      "sourceBytes": 273846,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        600,
+        800
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/11.webp",
+        "sha256": "4463fad2926cf7a661989c373cc26b83941b32817385a92da951b05112632281",
+        "bytes": 24840,
+        "dimensions": [
+          600,
+          800
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/11-thumb.webp",
+        "sha256": "f3b26e1713247f7ca03f293565dfe4d938cce537b12d27c741d216d51d709c9d",
+        "bytes": 8332,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 11,
+      "publishedGalleryPosition": 12
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 12,
+      "driveFileId": "1pL3K3HrK_QwEpdd8Oj-c0K8vLiQhUR64",
+      "sourceName": "12 - Lower Level Main View - Approved.png",
+      "sourceSha256": "e1d6a668c9244d86a23d20155afc0c4dc2c46386f71bdffbdb2d3cc762e84055",
+      "sourceBytes": 276095,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        800,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/12.webp",
+        "sha256": "1eea18444b19478038f4d8141d9a1bd4c39547e3d48d35c6f970feeacf086cf1",
+        "bytes": 24914,
+        "dimensions": [
+          800,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/12-thumb.webp",
+        "sha256": "265872a5c09791150b21f3dab806f1dbe89148fadf0a0a3675782974fde5c5ff",
+        "bytes": 6040,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 12,
+      "publishedGalleryPosition": 8
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 13,
+      "driveFileId": "1_9RbiqSBYEJ3e3GlaITMo51Z16oBvPj6",
+      "sourceName": "13 - Lower Level Alternate View - Approved.png",
+      "sourceSha256": "0761ea3715da1c3c62a97bc6ca41c923e2ddebaa97118fc9740501a5776f94f5",
+      "sourceBytes": 223451,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        800,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/13.webp",
+        "sha256": "569be57e6ee9f46e0425f549e2fd94fa1f4c034caa6e7fcb55ffa464b638e3a3",
+        "bytes": 18522,
+        "dimensions": [
+          800,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/13-thumb.webp",
+        "sha256": "8003d4516b4b2eb8d334824f3ea693612a278334fef5e55f5b331a94fbdcb825",
+        "bytes": 4482,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 13,
+      "publishedGalleryPosition": 13
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 14,
+      "driveFileId": "1HgW5qXuF7Y7AGwcGYjFx0YlgSiOUZ3Ts",
+      "sourceName": "14 - Lower Level Side Room - Approved.png",
+      "sourceSha256": "f9f44fbedc9aa1a49ce1370c7a3c7023fec15e50969435b284c2343d3ae7f8a0",
+      "sourceBytes": 269968,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        800,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/14.webp",
+        "sha256": "f3dd8c881b707736dbab62a5bbe0345fe3fcf100136628aa3c675c330ccb1feb",
+        "bytes": 24338,
+        "dimensions": [
+          800,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/14-thumb.webp",
+        "sha256": "ac6216abc57d4867525bba873ebdb5b11f9000905ff84ccf7f7a65f423304120",
+        "bytes": 6110,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 14,
+      "publishedGalleryPosition": 14
+    },
+    {
+      "property": "1824-w-madison",
+      "number": 15,
+      "driveFileId": "1bnTlHNANoOdjZyQV_MzzX7Swfnv4Fyta",
+      "sourceName": "15 - Utility And Storage - Approved.png",
+      "sourceSha256": "5d963f11f7d1e83eb604e8c9f12c11f4c6f9c4f2082f41c615e30751663d2388",
+      "sourceBytes": 338253,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        800,
+        600
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/1824-w-madison/15.webp",
+        "sha256": "d1a7591a1a115e9923e0fe5eff053db751dd056e7cb47f5934b3865d6deb170b",
+        "bytes": 31540,
+        "dimensions": [
+          800,
+          600
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/1824-w-madison/15-thumb.webp",
+        "sha256": "f79e47480430657244135d0a845553ee81be42788991331826122adceb56b4e6",
+        "bytes": 7830,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 15,
+      "publishedGalleryPosition": 15
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 1,
+      "driveFileId": "1Lc1o84pqU_EwDF3njILDbZkfqJ8Pp1fP",
+      "sourceName": "01 - Front Exterior - Approved.jpeg",
+      "sourceSha256": "f321f2eee58ab524ad9fe52866d1527ab35f2d5017305f52aab499a7334a1826",
+      "sourceBytes": 351593,
+      "sourceFormat": "JPEG",
+      "sourceDisplayDimensions": [
+        1320,
+        896
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/01.webp",
+        "sha256": "04f87982356614257fdfed3a8c911a9178e82fc2fc9745d7aba968f004915ce2",
+        "bytes": 254784,
+        "dimensions": [
+          1320,
+          896
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/01-thumb.webp",
+        "sha256": "085ab5a5bdfb58becd96f2c66801b7acd4cbaf2680d02c3c428ea653db262f62",
+        "bytes": 16730,
+        "dimensions": [
+          320,
+          217
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 2,
+      "driveFileId": "12SaI_mTOFT2AaBTDL1f7zi5XjUQmAQ2s",
+      "sourceName": "02 - Living Room with Fireplace - Approved.jpeg",
+      "sourceSha256": "cc1d762af9446dd4aaf3aa13d7b3937e744088e81b946db1e570beae75aa729d",
+      "sourceBytes": 106436,
+      "sourceFormat": "MPO",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding with EXIF orientation applied",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/02.webp",
+        "sha256": "085555bcb0cd22481858a303fbffb5b5e67e4ef4a322acd4285f23c723164872",
+        "bytes": 31358,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/02-thumb.webp",
+        "sha256": "3aa34d62d200b97e955fdd1b117cf6e11f9028fe22d0792e35300eb61d525d67",
+        "bytes": 8932,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 2,
+      "publishedGalleryPosition": 2
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 3,
+      "driveFileId": "1Of39gUpf-kY_KKWElgy2QVHjKb-hnPqi",
+      "sourceName": "03 - Dining Area - Approved.jpeg",
+      "sourceSha256": "9cf51bcdd38979e6fb34455fd7b04fb385ebf629a9490c7649516b961bc8c56f",
+      "sourceBytes": 100178,
+      "sourceFormat": "MPO",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding with EXIF orientation applied",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/03.webp",
+        "sha256": "43e4c73b3cbb7e9e03becd6d8b260400fecb6d8b2077a7cd46e4bf8864757996",
+        "bytes": 28468,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/03-thumb.webp",
+        "sha256": "a6b97890d3f00d73d397fd25e1aca1c8e90daa185af2e7501d1a81f182e776b8",
+        "bytes": 8640,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 3,
+      "publishedGalleryPosition": 4
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 4,
+      "driveFileId": "1Mc8valrTh92TpawYnomKGSwib1DemvN7",
+      "sourceName": "04 - Kitchen - Approved.jpeg",
+      "sourceSha256": "41bbc5566c69ad1c4d59629f6cecbda7ba809414684721d2e9d5a5f5776a232a",
+      "sourceBytes": 120567,
+      "sourceFormat": "MPO",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding with EXIF orientation applied",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/04.webp",
+        "sha256": "fd7bf3a45abc8a848fcbafd2b19075338ea0bca2deb652250083995c74133688",
+        "bytes": 38738,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/04-thumb.webp",
+        "sha256": "ab092a6864c4e77d73d11e2a3df32d092ec053e5a4de8eba9c783c7dc4a93128",
+        "bytes": 11976,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 4,
+      "publishedGalleryPosition": 3
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 5,
+      "driveFileId": "12M8s3G4Mio8WZPmwVb1qNAMEjBb8VNOz",
+      "sourceName": "05 - Bedroom - Approved.jpeg",
+      "sourceSha256": "b70a7894924dffc51c656de2f669787a69cf9f9fc98320f682b83d274691fc41",
+      "sourceBytes": 116300,
+      "sourceFormat": "MPO",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding with EXIF orientation applied",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/05.webp",
+        "sha256": "1013fe50d41c6745a727f4984f6c15876a89e009ff6d5437f412a02a1d7b2b8b",
+        "bytes": 36064,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/05-thumb.webp",
+        "sha256": "49aab130ed0c2bf71233ce7a99987eb96ec1f7addbdb8a4fda3badd108244df7",
+        "bytes": 11432,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 5
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 6,
+      "driveFileId": "1WTsXG2aUiHyq2gcuhOGqAqKyAIIT81ba",
+      "sourceName": "06 - Upstairs Room - Approved.jpeg",
+      "sourceSha256": "625a0e7af1fd33b93f1ea5c758f847557c48655e1afc72505e968a8da9d77de1",
+      "sourceBytes": 109377,
+      "sourceFormat": "MPO",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding with EXIF orientation applied",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/06.webp",
+        "sha256": "c5fc457287dbebed487f66ce7035654907306a037305d67163937d0d8f58790a",
+        "bytes": 28834,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/06-thumb.webp",
+        "sha256": "cd5c9301a323c575cf4b710b5ff82108404c76449c672b627f170dd79cc9c145",
+        "bytes": 9136,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 6,
+      "publishedGalleryPosition": 7
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 7,
+      "driveFileId": "1nlxkQW9HBU2fxPcxZegQ0rH2ueoCU6mH",
+      "sourceName": "07 - Bathroom - Approved.jpeg",
+      "sourceSha256": "e1bc52fae1cdf866bf376ac30d089a0fb03ce3acdef3f06a130b5d35f48bfc31",
+      "sourceBytes": 114848,
+      "sourceFormat": "MPO",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding with EXIF orientation applied",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/07.webp",
+        "sha256": "a9e463414da90f39a4904373ec90f778db0c620247d0010c06966c7e15f5fa09",
+        "bytes": 34706,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/07-thumb.webp",
+        "sha256": "2d3a7871e80430ffa5088f748a3f98ad18806af878dc7c0335df9501f882bbe4",
+        "bytes": 12548,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 6
+    },
+    {
+      "property": "208-sloemer-ave",
+      "number": 8,
+      "driveFileId": "1D3Z-DsK7BqwmXLSYzbo5grCCWjX3T3os",
+      "sourceName": "08 - Kitchen Alternate - Approved.jpeg",
+      "sourceSha256": "789ffe06056b1e4bc4e66b64fc822803a6298167668a0c64c75ad73e66825131",
+      "sourceBytes": 112111,
+      "sourceFormat": "MPO",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding with EXIF orientation applied",
+      "output": {
+        "path": "/assets/properties/208-sloemer-ave/08.webp",
+        "sha256": "0d2837086a139cb9336786e483268d524d057cb1efb8f6e3455add8c068b29d3",
+        "bytes": 35012,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/208-sloemer-ave/08-thumb.webp",
+        "sha256": "08f3480a3bd08f96010b022608ade63cefd5b9cba6925aa4139d3cbf7714c43e",
+        "bytes": 12034,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 8,
+      "publishedGalleryPosition": 8
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 1,
+      "driveFileId": "1zKYAwsxm8ZMi4DqOPGcbqAklx55Re24S",
+      "sourceName": "01 - Front Exterior - Approved.png",
+      "sourceSha256": "f28157baa973a674355f1e3e36781daf33aa24a76a6540500b8eba75c4e2c22c",
+      "sourceBytes": 492632,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/01.webp",
+        "sha256": "0681aa96f9e6188bca018112bbc8d55ab905e3972e2ff94dbf4786cfa39af01e",
+        "bytes": 67722,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/01-thumb.webp",
+        "sha256": "4a321bffabb2421ec1b3c1092a8ee740c204e781eb5ff0df56655f0ab133bd27",
+        "bytes": 16916,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 1,
+      "publishedGalleryPosition": 1
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 2,
+      "driveFileId": "10Mi8AK_VGFMJJnZfmMKaEV4qkehLmp6G",
+      "sourceName": "02 - Front Entrance - Approved.png",
+      "sourceSha256": "21f6ffd8dbea86ec4b8cf279ac95bdc1ba15efbcf902c16dc89709c07725cd10",
+      "sourceBytes": 225672,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        384,
+        288
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/02.webp",
+        "sha256": "efe6f1161027b14e316045e179f44f7cc2584608d5467819c23d7b5ef8728396",
+        "bytes": 38232,
+        "dimensions": [
+          384,
+          288
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/02-thumb.webp",
+        "sha256": "9536128c9645d59ce335f978f1f5e7b3ea796d2fbdbdd914fc99c74ae5d4ba40",
+        "bytes": 22940,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 2,
+      "publishedGalleryPosition": 2
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 3,
+      "driveFileId": "1KtIHdLdGAGz5LdqY4wDmLqkl5x4l8dyY",
+      "sourceName": "03 - Front Exterior Alternate - Approved.png",
+      "sourceSha256": "ba9e6bd8089ca337d020bfb61597b82be4f44d7fdf8c57329dc47f78ca2d227c",
+      "sourceBytes": 616992,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/03.webp",
+        "sha256": "829d1e153540b89a3724825e8c70d450db12ad8b8a802907fd8c197a871fd046",
+        "bytes": 97222,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/03-thumb.webp",
+        "sha256": "fbeb75504cdfbe984c41da55350612db423cdcf658aa3aeec894f4f0d5896bd2",
+        "bytes": 23546,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 3,
+      "publishedGalleryPosition": 3
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 4,
+      "driveFileId": "1hdbOMXkqaukctLREvzyPT2itfNbdJOMX",
+      "sourceName": "04 - Entry Hall - Approved.png",
+      "sourceSha256": "7b0a9953d3b395bc07a34d65b0be006e0e9d0e5e4896083b27ffa2a27a8af078",
+      "sourceBytes": 347432,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/04.webp",
+        "sha256": "846b79559a3aba1c3d6c017428f512cfcade9fe18c919ea5c63c0a4d8b0e39ca",
+        "bytes": 40398,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/04-thumb.webp",
+        "sha256": "d800814cda6f92e3c06bedc88c2f831d8ca220967508a9bca63d2aa0a34633e6",
+        "bytes": 17488,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 4,
+      "publishedGalleryPosition": 4
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 5,
+      "driveFileId": "1SeFjP0FPdHvoG4u6jOjO-Hq0Q5pVwqVO",
+      "sourceName": "05 - Living Room Main View - Approved.png",
+      "sourceSha256": "1fe055a795e7d37242e05e8645cc436c4df9ffc512e838f9b760943b01605726",
+      "sourceBytes": 387198,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/05.webp",
+        "sha256": "0f6960f2f99d27caf6f7f43b5f63d82a411ccfcc335e453056aae76b6b3faf0b",
+        "bytes": 45394,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/05-thumb.webp",
+        "sha256": "9007cb8129048aeb3042c84bd8f55e5cd815a7ec0aa679801cf4b139b1bde301",
+        "bytes": 12392,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 5,
+      "publishedGalleryPosition": 5
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 6,
+      "driveFileId": "1wSmcHztjz-nT1zISvBFOCy5sMftLeZxa",
+      "sourceName": "06 - Living Room Alternate - Approved.png",
+      "sourceSha256": "39d80c400764673646105a255b7827ea509f2a63fbc80f1435dc3bee537c7198",
+      "sourceBytes": 375561,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/06.webp",
+        "sha256": "4c342cf531d58160c65eac027b8571fa6490b4a39f2cc91408f43008b1a6fcfb",
+        "bytes": 45616,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/06-thumb.webp",
+        "sha256": "d60c74131441d743f6db62ca0fb00c35af11418f2cdd0811f00bcb3bc25d3990",
+        "bytes": 11846,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 6,
+      "publishedGalleryPosition": 6
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 7,
+      "driveFileId": "1-mZoH1rQEuOFhH1U9P_J5JJ2Gt4Y2gUc",
+      "sourceName": "07 - Entry Door - Approved.png",
+      "sourceSha256": "88050cf53788b2cf2966518f04b37ffe377205bb5d0d9496f2d3dc02c87283a4",
+      "sourceBytes": 366644,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/07.webp",
+        "sha256": "83510ca8cbee188fb350ee4e14fb7b8c65081e2b74ffec8ff636ca7dbe7168ca",
+        "bytes": 46286,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/07-thumb.webp",
+        "sha256": "41238ca9c278b667cb0477f17943a0cdae71783fd201aa80ae1075a1b604d2bf",
+        "bytes": 19290,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 7,
+      "publishedGalleryPosition": 7
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 8,
+      "driveFileId": "1YkvUd-8sdTNmpNBhjWV23Tgg0MH5NA6q",
+      "sourceName": "08 - Living Room Windows - Approved.png",
+      "sourceSha256": "598a443e2b86204ea6519f417b039ffcf27f2f49ab163cb0ff1bbad9a6d3c979",
+      "sourceBytes": 346753,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/08.webp",
+        "sha256": "8a982a3762701692c7e9bc33389cc3523763ad00fb68c5fff04260859774671b",
+        "bytes": 41630,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/08-thumb.webp",
+        "sha256": "a6a95433c49aabc96e09885244fee857b826fd0b6224c616f2358a1238dc971e",
+        "bytes": 10412,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 8,
+      "publishedGalleryPosition": 8
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 9,
+      "driveFileId": "1uwtUuM0sIDfw22Zk8NYDY_R-_CQ6ODnT",
+      "sourceName": "09 - Sitting Room - Approved.png",
+      "sourceSha256": "3ae39a9263f5924f74616c934f74b95c90a52989680238ba5acc950c39606f05",
+      "sourceBytes": 347208,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/09.webp",
+        "sha256": "f1069ead2219c01f17fb736e62ee7c5038ee8a77c111e3c8142c7d3f02bec7c8",
+        "bytes": 37966,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/09-thumb.webp",
+        "sha256": "2cf0d592966825cca229f9359f3c17e64c549a901dcc6ade32eb409cb8f31da2",
+        "bytes": 10156,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 9,
+      "publishedGalleryPosition": 9
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 10,
+      "driveFileId": "1hUAbhdsK4iXyiLs9TNorqYATSRXhwEle",
+      "sourceName": "10 - Kitchen Main View - Approved.png",
+      "sourceSha256": "7c3944697c148b536cf9d3b55e3b739e55705d414c8fcf082c97d707e10def0b",
+      "sourceBytes": 417521,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/10.webp",
+        "sha256": "d77b984b788e2994d0408f2f651ae953c55164dcbf5a0ad19a12eb8273b697d9",
+        "bytes": 56184,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/10-thumb.webp",
+        "sha256": "893f227d818d59f0001500f7434b53d06f544aef13337a682fd39e771a9d4fdb",
+        "bytes": 15152,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 10,
+      "publishedGalleryPosition": 10
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 11,
+      "driveFileId": "1VlPW7klEp8dX0N5uhgxjnOFJjOik3Ekr",
+      "sourceName": "11 - Dining Area and Family Room - Approved.png",
+      "sourceSha256": "0cc8710b9b012c272121d58f51b14c314cdd61575432ef9ee1b7873bf5ab5666",
+      "sourceBytes": 416542,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/11.webp",
+        "sha256": "17340a5592ae8e1c9ffe812009d94433f950e8e482f408e4175e445c37631d11",
+        "bytes": 53268,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/11-thumb.webp",
+        "sha256": "0e882467b080933efc232a18c07669bcbd865b3598fa307930f54d1e70fe8e1b",
+        "bytes": 14868,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 11,
+      "publishedGalleryPosition": 11
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 12,
+      "driveFileId": "1ItNwHBajVcksZ1KFWL382vVuVFAi8xmw",
+      "sourceName": "12 - Kitchen Cabinet and Range - Approved.png",
+      "sourceSha256": "6ba14cb535c7a721d0e9778587fe335476b6baccc0a100d34bab0fe4bc18b0d9",
+      "sourceBytes": 397713,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/12.webp",
+        "sha256": "87610c976269d1b15ab2677b1e5655421b79ebcad66fe2c8a38a8565dfb777ee",
+        "bytes": 53122,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/12-thumb.webp",
+        "sha256": "d8e747ac04951af0ebde7af5b42c1e637493ae302f8ffe4d90a82597e2f25059",
+        "bytes": 14638,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 12,
+      "publishedGalleryPosition": 12
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 13,
+      "driveFileId": "189LRPsv7w5d7By0hkFuOE1gyXkVYDX6r",
+      "sourceName": "13 - Flooring Detail - Approved.png",
+      "sourceSha256": "a617c6621a260ecae02d94344c6f39a8cff089c2adce9328622111b3a1d5733b",
+      "sourceBytes": 393446,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/13.webp",
+        "sha256": "1225d1561c82400efeccaa7788a3b0ea7fc7532131261c7d91d52ce0dde35777",
+        "bytes": 52854,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/13-thumb.webp",
+        "sha256": "0cf0e5c7c63df969fb15f9bfe4a93a28a254aa51c6064c00d1f8d089d82676b4",
+        "bytes": 11058,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 13,
+      "publishedGalleryPosition": 13
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 14,
+      "driveFileId": "1NfWyUapB9j9CZFKij2qh4TRDWrJ6LooD",
+      "sourceName": "14 - Kitchen Dining Area - Approved.png",
+      "sourceSha256": "57b47e2128c77abe362a3b7fd0994831589e21ad1bf8be109f69fc6bd5f40e72",
+      "sourceBytes": 391688,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/14.webp",
+        "sha256": "6f34d55a123aa6547418833aee38df43fbf26f6c37402ab6d4f19725545bbccf",
+        "bytes": 49676,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/14-thumb.webp",
+        "sha256": "0de9604c934699e546181637a05c188e794fc5ed4a90d4f1bb42b69727e40e2f",
+        "bytes": 13906,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 14,
+      "publishedGalleryPosition": 14
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 15,
+      "driveFileId": "1EKA12VBRAvsM4KlfZC7vSwINrM3CeFme",
+      "sourceName": "15 - Family Room Main View - Approved.png",
+      "sourceSha256": "549f61f443808ec2da9b12e25d593a7e4ce7e6f8de2d8f138517ba31acd9bb22",
+      "sourceBytes": 476586,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/15.webp",
+        "sha256": "98881d0e95049a28f5563c703db0907b0d239f1f3b4a6346ce9fa71b42039c75",
+        "bytes": 59558,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/15-thumb.webp",
+        "sha256": "915900435e63678abaf77abd8ef512d0e86d259f252746ba3000bd9fa6ebc3b6",
+        "bytes": 15930,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 15,
+      "publishedGalleryPosition": 15
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 16,
+      "driveFileId": "1XcgkqJne2KbY5oCBdgjMBEogGloqu7JR",
+      "sourceName": "16 - Family Room Fireplace View - Approved.png",
+      "sourceSha256": "3394c1ebbea146ac0fdfe83271e71a2b69f57f191b530777bf4b61c6cac12680",
+      "sourceBytes": 384185,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/16.webp",
+        "sha256": "89a790e4a8f79e126ec03d0e8f74a0a897b07dc4cc305bd9507b7acc52da5273",
+        "bytes": 43552,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/16-thumb.webp",
+        "sha256": "acc798b31aeccdddebdb5d7a65ed8f582f4004f7f4e8f8b0b6449d0c4a9badde",
+        "bytes": 12126,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 16,
+      "publishedGalleryPosition": 16
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 17,
+      "driveFileId": "1Hwzjn1gwgqBt3NFdQvCKwOY1OzBmJcQD",
+      "sourceName": "17 - Fireplace Detail - Approved.png",
+      "sourceSha256": "5954b97be49cfdecd17b21f16449246888c997aab1ecfe89205e83d2eb20fa7c",
+      "sourceBytes": 245336,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/17.webp",
+        "sha256": "49b8bc797ab2c044889e811aad59ff24d27818aa1f9d5f3a490cd28ee2bb794f",
+        "bytes": 25588,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/17-thumb.webp",
+        "sha256": "3be1b2d9ce3a9c804dc722569c63129c9ae268cd80acb9193a9cf49b86d02d4c",
+        "bytes": 11812,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 17,
+      "publishedGalleryPosition": 17
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 18,
+      "driveFileId": "1RGfiHg86wjLtfVya-8wQPg6RYvC3bYoT",
+      "sourceName": "18 - Decorative Trim Detail - Approved.png",
+      "sourceSha256": "9daec0125eb84a22116e51d3125b65ead04b7cc5b6de47c6c5791fd483af693a",
+      "sourceBytes": 202267,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/18.webp",
+        "sha256": "2def5e9d2fb0d846661aa203928b825fbb5ea772e4a5133e3965d4a3abb9cdd0",
+        "bytes": 18984,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/18-thumb.webp",
+        "sha256": "f2911c30402c727a1008df7c515fbc776b1ad2c3b041ce3653bf8fe4bc1b138a",
+        "bytes": 7600,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 18,
+      "publishedGalleryPosition": 18
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 19,
+      "driveFileId": "1UfBAbdYRWtVMK9FkvekQtHbIKClNZphs",
+      "sourceName": "19 - Bedroom - Approved.png",
+      "sourceSha256": "a345946ca34b315b6df2fd551d18563ab0ff5830cf90d687cbb398eb62e0a1f5",
+      "sourceBytes": 372827,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        640,
+        480
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/19.webp",
+        "sha256": "13f93b14b4f0e1ae4a16bab6ee2af0665c7a13872e2eeec4bf4d8c79aa23229a",
+        "bytes": 43106,
+        "dimensions": [
+          640,
+          480
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/19-thumb.webp",
+        "sha256": "0575ab1874afd08e168c83d252ffb3890bd91003ea3c0db041d852d679335f0f",
+        "bytes": 11448,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 19,
+      "publishedGalleryPosition": 19
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 20,
+      "driveFileId": "1h7wDVNHDsuNaBbWvWrqDL0EQkQv7Znto",
+      "sourceName": "20 - Bathroom - Approved.png",
+      "sourceSha256": "a88b089fd3b24e4a6faccc2241ec266ced2ac823d7a70750b2574114ef915a8f",
+      "sourceBytes": 445615,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        480,
+        640
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/20.webp",
+        "sha256": "bc3d0ac09a42602d03446ff266b76c6a6a1c02a68a4dee1cc1bec03bb7110eee",
+        "bytes": 52824,
+        "dimensions": [
+          480,
+          640
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/20-thumb.webp",
+        "sha256": "33ed98d47356979b3a6d9641e5ee43431645c6ea2d991735a0ea8509e2546452",
+        "bytes": 23554,
+        "dimensions": [
+          320,
+          427
+        ]
+      },
+      "approvedGalleryPosition": 20,
+      "publishedGalleryPosition": 20
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 21,
+      "driveFileId": "1LyQVuyu9OxgOBHNVoLo5J4xw1hMEZzoA",
+      "sourceName": "21 - Sunroom Main View - Approved.png",
+      "sourceSha256": "5c8987aa3d44a8d96ea28d56899abda5292db9c9f216f07341e2e0526e7de339",
+      "sourceBytes": 3419303,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/21.webp",
+        "sha256": "b0f9d4fc1b50720031578eb11550c63844be18ce81a7c26edb42fa682296aa78",
+        "bytes": 533204,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/21-thumb.webp",
+        "sha256": "97f31c5377509ff94306f146dcae19eec558006d028758f659a4d4c8b7bbf2e7",
+        "bytes": 19148,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 21,
+      "publishedGalleryPosition": 21
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 22,
+      "driveFileId": "12K-LOobWtHDGFH-vUrLACsra9WoIVMKI",
+      "sourceName": "22 - Sunroom Sliding Door - Approved.png",
+      "sourceSha256": "139270957434af7b2c5a19684c67d2d5f303ec2c4f6d7478a78bd5049ce71a7a",
+      "sourceBytes": 2696025,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/22.webp",
+        "sha256": "51cdfb90cdb6add2aa980b4c2909478a21169d32dcf8325f69184fca0864a32d",
+        "bytes": 340254,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/22-thumb.webp",
+        "sha256": "84e05073a674fc4dc8bd5e6a6f3f4b2e6e886a223a70060fad0fcebc9c79dd5f",
+        "bytes": 13556,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 22,
+      "publishedGalleryPosition": 22
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 23,
+      "driveFileId": "1-Fop1P0iJY3FES_3_BIj4W9QQbkg-j0h",
+      "sourceName": "23 - Sunroom Alternate - Approved.png",
+      "sourceSha256": "826f8becad079faeb528d5444d822f635d08e4ce119e7cc01feb700166b2bcc7",
+      "sourceBytes": 3171609,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/23.webp",
+        "sha256": "e39a0bd0802de14d9093b9096e4ad995944dd5ce8d763d7aad4f3f1db574cc73",
+        "bytes": 482032,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/23-thumb.webp",
+        "sha256": "3c2169e9b6cd9541c941cccd1fcf6951e777518b39e48fe56540b0ced1f31e6b",
+        "bytes": 19232,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 23,
+      "publishedGalleryPosition": 23
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 24,
+      "driveFileId": "15oYIbGmSS__Jp-ba_MoVBkxCRpu92Gjm",
+      "sourceName": "24 - Bedroom Main View - Approved.png",
+      "sourceSha256": "ae9330a5b6bba72a596600e727aadbbf0e47791cba17f31f9915fd9ef306c4f7",
+      "sourceBytes": 2426639,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/24.webp",
+        "sha256": "48886c7acbabee6dec12e361d90982eaa97a0f31325620218193b6e324c2fe17",
+        "bytes": 237400,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/24-thumb.webp",
+        "sha256": "0e312831b9b6dc0d22a13c4ea9c02524babf906b1ec6dc599a026ee7a4edc64b",
+        "bytes": 10204,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 24,
+      "publishedGalleryPosition": 24
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 25,
+      "driveFileId": "145pbR1Pfk5jJXpZ5pSgsRQUiYuzhXDkh",
+      "sourceName": "25 - Bedroom Alternate - Approved.png",
+      "sourceSha256": "3e57a9431ba615585970d4093d5d1b883334684793bd42837ffc75f5b4fbe410",
+      "sourceBytes": 2373259,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/25.webp",
+        "sha256": "39e72c4d6789bd2b5c64b11cbee7b918520995dfe84d9c4c1eba4e58d6315245",
+        "bytes": 253308,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/25-thumb.webp",
+        "sha256": "1ce7aea4b4d78e2b0cddf1c5e61c077f548e7fd453f463de45a102305ac7a30a",
+        "bytes": 9500,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 25,
+      "publishedGalleryPosition": 25
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 26,
+      "driveFileId": "1AN_3DPRCZ0vG3oc3XZLLl_ogfGxehEm-",
+      "sourceName": "26 - Bedroom Two - Approved.png",
+      "sourceSha256": "8790cc37abdecac1c6733cdd987445f806426ebe13f3518be09fc92078d31cfb",
+      "sourceBytes": 2331563,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/26.webp",
+        "sha256": "38d3a70e2245e2ca131ec1e7fa2b9f3d5c24c8582cb7fb168f54c4d56946f7da",
+        "bytes": 228092,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/26-thumb.webp",
+        "sha256": "6e38136c7e9a3b718be8c7110658b8f41a9f6b13251032bdb37cee04d55e632f",
+        "bytes": 12320,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 26,
+      "publishedGalleryPosition": 26
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 27,
+      "driveFileId": "1JNegCDiN1PZE8LkxRMja7smDpwcjruS0",
+      "sourceName": "27 - Bedroom Three - Approved.png",
+      "sourceSha256": "a7557e86e99a061c5d2c2c708d66883b5a2bb9b6b29cd934a43b4fb0f3ed46e3",
+      "sourceBytes": 2662227,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/27.webp",
+        "sha256": "df55a1d2a396a12965c0da8fb43e9497efa4a48b38be778373d2eefc4bbb1703",
+        "bytes": 290394,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/27-thumb.webp",
+        "sha256": "18b1ff8e962d7c5cdbd6b5950b7a551c68cb80ecd3077790b6402f0dc33c6a0e",
+        "bytes": 11680,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 27,
+      "publishedGalleryPosition": 27
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 28,
+      "driveFileId": "1YTGBIBZb0HQrrBVVbco2AHqkMV7JtI8H",
+      "sourceName": "28 - Bathroom Main View - Approved.png",
+      "sourceSha256": "10a46638f6ae1f785a8055747f45b6fd2553198e7a2bd432594523df2c243bf7",
+      "sourceBytes": 2080738,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/28.webp",
+        "sha256": "981457e7dcdae82ac984d543ed1482974b79aa1cb7fb6112245b539974dcdf94",
+        "bytes": 158966,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/28-thumb.webp",
+        "sha256": "62417fec5863ee2cb83dedad6d66992323e229901b2eff7d4390f258be300c72",
+        "bytes": 11118,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 28,
+      "publishedGalleryPosition": 28
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 29,
+      "driveFileId": "1rlilFFt9gzy0ljGxMXoCk6W5WKbpsW4_",
+      "sourceName": "29 - Bathroom Vanity - Approved.png",
+      "sourceSha256": "d13d799a6147e68770cd2c771a7f33f681aab7cc737949eb4a47597a68926ed7",
+      "sourceBytes": 1977523,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/29.webp",
+        "sha256": "f29fe6f3fcdb7fd19d2c3f7ff32190907c0341eb20e3f2786277519cc43eddbc",
+        "bytes": 142204,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/29-thumb.webp",
+        "sha256": "fde1e6d5efc2f255a22543ae434c1b933bb8ed260e033c98c1d522a82519cc88",
+        "bytes": 9494,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 29,
+      "publishedGalleryPosition": 29
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 30,
+      "driveFileId": "1FskwuSyyJmI_uvyc4YCD6a-9uKeeNc1X",
+      "sourceName": "30 - Basement - Approved.png",
+      "sourceSha256": "3cac9a94b0da1d449decdaaf5511eb1e05e4a069e607afbfe78c0cf199727c9c",
+      "sourceBytes": 2805430,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/30.webp",
+        "sha256": "1228507d3cf271b975e824347a5452a2c9a98eeed99025ebe301a55fad47a65c",
+        "bytes": 372122,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/30-thumb.webp",
+        "sha256": "8ceb53e4617a918454d8fa22ef7fbff766243c7737e329ab511d00a30b3e654e",
+        "bytes": 20592,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 30,
+      "publishedGalleryPosition": 30
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 31,
+      "driveFileId": "1H81YWJBrxUv3k-USOpO-c_l8ciglvWG8",
+      "sourceName": "31 - Backyard Patio and Garden - Approved.png",
+      "sourceSha256": "1cff6b13fd83ff9e8c7a533c3099ff004f7de690db994da5cbee1ef3279b2a8c",
+      "sourceBytes": 3701621,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/31.webp",
+        "sha256": "a90acbfb58a0f333aba3be9d2c1f6417e18da6c17699feb367a17dac740345ba",
+        "bytes": 633122,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/31-thumb.webp",
+        "sha256": "83aa52f4456581c2ecbc507bd4c9ceeaa0d50e7997ffb91ba2a3e52c948a7743",
+        "bytes": 23630,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 31,
+      "publishedGalleryPosition": 31
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 32,
+      "driveFileId": "1qSnM15shodWozK6yO9D_XBdf9xvKi5L3",
+      "sourceName": "32 - Landscaped Patio - Approved.png",
+      "sourceSha256": "758519d06ff59786da496786a78537eaf5df70a4dfaf3205c2cb068ac2d63649",
+      "sourceBytes": 3698187,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/32.webp",
+        "sha256": "12c2f4c611ba3e667259898ceef845333c68644513c579a56df1a7f3cec7d2d8",
+        "bytes": 646684,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/32-thumb.webp",
+        "sha256": "c82807d438e02ac25900c1b6c2ba6c7688ba76dc8ad190a73151ff94e0b97faf",
+        "bytes": 27492,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 32,
+      "publishedGalleryPosition": 32
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 33,
+      "driveFileId": "1uQT3vR0s1Colcs6rjtXDxsmcI8t7OalP",
+      "sourceName": "33 - Rear Exterior - Approved.png",
+      "sourceSha256": "c5bb4baf8783e8b36ca78d635706c77fda5a0862d2a3054c26abd9326ca75221",
+      "sourceBytes": 3386322,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/33.webp",
+        "sha256": "d9a0517c010da4ebda7b28ee88089a000f3dd621621b635974f8353f349966ec",
+        "bytes": 568826,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/33-thumb.webp",
+        "sha256": "6a13df78b2c725eafefeb61766b0f29e761686c41de001d8550872f47ed6a7a5",
+        "bytes": 24140,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 33,
+      "publishedGalleryPosition": 33
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 34,
+      "driveFileId": "1ShCscLrRHANhHDDzrJ9uG4aIiFOX1rMt",
+      "sourceName": "34 - Brick Patio - Approved.png",
+      "sourceSha256": "721d743e887d48c3c5bc493ef7ab3986b32af216e71d41251c32d44f34da52ad",
+      "sourceBytes": 3460181,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/34.webp",
+        "sha256": "cd5c3b6bb27c66221ff7b00edea54e74b33a8fb8fb307b79079b70625cac99ce",
+        "bytes": 566996,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/34-thumb.webp",
+        "sha256": "25b09fc6750cb18fc5e1cf8fd0d8aa2511ce218af2e84761d16aa549f7077dae",
+        "bytes": 22882,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 34,
+      "publishedGalleryPosition": 34
+    },
+    {
+      "property": "8008-troutwood-ct",
+      "number": 35,
+      "driveFileId": "1Hpw7lDGTiLAfK45IHrFYPkKtmhZQflI6",
+      "sourceName": "35 - Garden Shed - Approved.png",
+      "sourceSha256": "175b50bed0d973831bc333e61583ec44adefd437a8b3262a0e57bfcc905ffe82",
+      "sourceBytes": 3033151,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1448,
+        1086
+      ],
+      "disposition": "gallery",
+      "operation": "WebP encoding",
+      "provenance": "Owner confirmed Oaktown listing source and approved publication in the follow-up release.",
+      "output": {
+        "path": "/assets/properties/8008-troutwood-ct/35.webp",
+        "sha256": "c0384888615efd7c8c08b4b0aaacf1fa2891e882cc5238a8e08368d829b53b55",
+        "bytes": 398106,
+        "dimensions": [
+          1448,
+          1086
+        ]
+      },
+      "thumbnail": {
+        "path": "/assets/properties/8008-troutwood-ct/35-thumb.webp",
+        "sha256": "1ffc06adec4acd6bb296b3d74a20d4cc7f3e55acec7ec811e68813b0d24a3237",
+        "bytes": 13834,
+        "dimensions": [
+          320,
+          240
+        ]
+      },
+      "approvedGalleryPosition": 35,
+      "publishedGalleryPosition": 35
+    },
+    {
+      "property": "8216-afterglow-drive",
+      "number": 1,
+      "driveFileId": "1IR0gNHuxDN_R2D-raheHmGV7MArk0hUE",
+      "sourceName": "01 - Afterglow Homepage Hero - Approved.png",
+      "sourceSha256": "19563d24052966313f8323224841c37db7e7c839ad5d2b5d845043f578fb951c",
+      "sourceBytes": 3511947,
+      "sourceFormat": "PNG",
+      "sourceDisplayDimensions": [
+        1672,
+        941
+      ],
+      "disposition": "deployed hero retained",
+      "derivatives": [
+        {
+          "path": "/assets/signature/afterglow-review-480.webp",
+          "sha256": "7782cbf304eb0eb97555a0e3745539e14e12583db9afb42b1181065796f9f0fe",
+          "bytes": 57498,
+          "dimensions": [
+            480,
+            270
+          ]
+        },
+        {
+          "path": "/assets/signature/afterglow-review-768.webp",
+          "sha256": "ac11dcb010e28da0990c77a4f7f5b980ee654157b5c396db3ff205fbde30210c",
+          "bytes": 143146,
+          "dimensions": [
+            768,
+            432
+          ]
+        },
+        {
+          "path": "/assets/signature/afterglow-review-1200.webp",
+          "sha256": "c19e79b7d997f38bf4d93367f0cf2fbc594140b4eb1a95c951893f83341b7ada",
+          "bytes": 338818,
+          "dimensions": [
+            1200,
+            675
+          ]
+        },
+        {
+          "path": "/assets/signature/afterglow-review-1672.webp",
+          "sha256": "890a28269713f7a61f8a77953be0c60984d7342fead6d544a623b57c8e1e9e16",
+          "bytes": 625764,
+          "dimensions": [
+            1672,
+            941
+          ]
+        }
+      ]
+    }
+  ]
+}

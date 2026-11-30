@@ -6,6 +6,17 @@
 - [ ] Review a fresh authorized D1 export and current Access route configuration. Leslie completes a real email-code sign-in. [Production procedure](docs/cms-integration/PRODUCTION.md)
 - [ ] After explicit approval, apply the reviewed reconciliation and switch the live catalogue source.
 
+# Gallery marketing order
+
+- [x] Review and arrange the five published galleries and remove the bilingual Troutwood note. [Order and rename map](docs/oaktown-photography/README.md#marketing-gallery-order)
+- [ ] Apply the Drive filenames once authenticated folder access is available.
+
+# Final property photography
+
+- [x] Reconcile all 104 approved Drive files, integrate the 64 cleared rental images and match the existing Afterglow hero and derivatives. [Provenance and preview evidence](docs/oaktown-photography/README.md)
+- [x] Verify gallery order, hashes, lazy loading, mobile and bilingual rendering. [Photography release PR #40](https://github.com/huzshk0707/oaktown-rentals-website/pull/40)
+- [x] Record the owner’s Oaktown listing-source confirmation and publication direction. Integrate Smallboat 14–17 and Troutwood 01–35 in exact approved order and distinguish historical photography in both languages. [PR #41](https://github.com/huzshk0707/oaktown-rentals-website/pull/41)
+
 # Final publication decision
 
 - [x] Replace unconfirmed dates and terms with inquiry copy. Keep unverified new photos outside the deployable gallery. [Content decisions](docs/oaktown-signature/release/CONTENT-RESOLUTION.md)
@@ -20,7 +31,7 @@
 
 | Owner | Work |
 | --- | --- |
-| Felix Junior with the owner | Complete property photography, source-rights records and current-condition review. |
+| Felix Junior with the owner | Maintain approved Drive sources and current-condition records for future photography updates. |
 | Felix | Finish lower property detail sections. Redesign the dedicated Lobster Nirvana experience. |
 | Felix | Add the premium bilingual homepage FAQ in [issue #36](https://github.com/huzshk0707/oaktown-rentals-website/issues/36). Review existing FAQ, Community and Contact pages. |
 | Felix | Complete website-wide micro-interaction polish after the page work. |

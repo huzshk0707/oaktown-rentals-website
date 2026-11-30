@@ -1,6 +1,6 @@
 # Refresh CMS rehearsal and property detail cleanup · Ravi
 
-Ravi claimed draft PR #39 on `ravi/cms-integration` at 2026-11-30T01:05:56Z. Claim expires 2026-11-30T01:35:56Z. Verified previous checkpoint `007c70870704fe8e5dfa4ce119744d597ea8b37f` and latest production foundation `0a959ea60b17e41e61aad91453b4406c1570fbd6`. NEXT STEP: merge latest `origin/main` into this draft branch, then commit the property detail cleanup independently before rerunning the CMS rehearsal for all 103 gallery photos.
+Ravi heartbeat 2026-11-30T01:06:42Z, claim expires 2026-11-30T01:36:42Z. Draft PR #39 is synced with production foundation `0a959ea`. Both handoff histories and the exact PR #42 gallery ordering are retained. NEXT STEP: commit the independent property recommendations removal, then test 103-photo CMS staging parity.
 
 # CMS rehearsal complete · Ravi released
 
@@ -17,6 +17,28 @@ Heartbeat 2026-11-29T00:44:47+00:00. Claim expires 2026-11-29T01:14:47+00:00. Dr
 Ravi heartbeat 2026-11-29T00:29:38+00:00. Claim expires 2026-11-29T00:59:38+00:00. Draft PR #39. CMS now preserves approved catalogue fields and photo references. The offline reconciliation planner accounts for draft conflicts. NEXT STEP: verify the guarded SQL and actual public and admin workflows in disposable SQLite and object storage.
 
 Ravi claimed `ravi/cms-integration` at 2026-11-29T00:24:48+00:00. Claim expires 2026-11-29T00:54:48+00:00. Base `2d1efaf`. NEXT STEP: compare the live file catalogue and CMS schemas, then reconcile and verify six listings in an isolated database.
+
+# Marketing gallery order follow-up · Felix
+
+Candidate implements the owner’s Troutwood copy change and five gallery sequences. NEXT STEP: complete browser and hosted asset checks. Heartbeat 2026-11-29T02:11:36Z, expires 2026-11-29T02:41:36Z.
+Five exact image sets reviewed and reordered. Troutwood order and files preserved. Bilingual Troutwood note removed. NEXT STEP: verify candidate and live assets. Heartbeat 2026-11-29T02:10:44Z, expires 2026-11-29T02:40:44Z.
+Claimed 2026-11-29T02:09:47Z, expires 2026-11-29T02:39:47Z. Base production 49e2a4c. NEXT STEP: review exact PR #41 photos, plan the order and remove the Troutwood note.
+
+# Complete approved property photography · Ravi
+
+Ravi heartbeat 2026-11-29T02:03:40Z, claim expires 2026-11-29T02:33:40Z. PR #41 from `ravi/complete-approved-photography` to `main`. Base and rollback `a867c7db6a8f980fe177ca1a4c6833b956671c8b`. The owner confirmed Oaktown listing provenance and authorized all approved photos. The 103-photo catalogue includes Smallboat 14–17 and Troutwood 01–35 in approved order. All relevant local regressions passed. Hosted runtime `c0f0b7b` verified 223 asset hashes, 103 ordered photo selections, bilingual desktop/mobile layouts and 72 axe scans. [Provenance and screenshots](docs/oaktown-photography/README.md). NEXT STEP: merge the verified photography-only PR #41, then run `OAKTOWN_BASE_URL=https://oaktownrentals.com node tests/verify-integration.cjs` against the updated production site. Find the production verification and claim release in PR #41.
+
+# Final photography release evidence · Ravi
+
+Ravi heartbeat 2026-11-29T01:51:34Z, claim expires 2026-11-29T02:21:34Z. PR #40 from `felix-junior/final-photography-integration` to `main`. Local unit, browser, admin, CMS and gallery regressions passed. Hosted runtime `bf8472a` passed SHA-256, gallery order, responsive and accessibility checks. [Photo evidence](docs/oaktown-photography/README.md). The 39 holds and exact source records remain in the manifest. Rollback reference `2d1efaf9e57d11b0b1e6ac3eadaf21db2377afad`. NEXT STEP: merge the verified photography-only PR #40, then run `OAKTOWN_BASE_URL=https://oaktownrentals.com node tests/verify-integration.cjs` against the updated Cloudflare deployment. See PR #40 for the final release record and claim release.
+
+# Final photography verification · Ravi
+
+Ravi heartbeat 2026-11-29T01:47:01+00:00, claim expires 2026-11-29T02:17:01+00:00. Draft PR #40. Audited all 104 canonical Drive files and integrated the cleared 64 gallery photos. The 39 tracked broker images remain held in Drive. NEXT STEP: verify requests, hashes, browser behavior and hosted deploy, then merge the cleared scope and check production. [Photo provenance](docs/oaktown-photography/README.md)
+
+# Final photography integration · Ravi
+
+Ravi took over Felix Junior’s assignment at the owner’s request. Claim 2026-11-29T01:42:27+00:00, expires 2026-11-29T02:12:27+00:00. Base `2d1efaf`. NEXT STEP: reconcile all approved Drive bytes, assess publication clearance and integrate the cleared galleries on this isolated branch.
 
 # Approved production release · Ravi
 

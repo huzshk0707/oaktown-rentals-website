@@ -1,7 +1,7 @@
 // Read-only verification for the six-listing integration. No photo interception.
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
-const { readFileSync, writeFileSync } = require('node:fs');
+const { mkdirSync, readFileSync, writeFileSync } = require('node:fs');
 const { createHash } = require('node:crypto');
 const { resolve } = require('node:path');
 
@@ -10,22 +10,33 @@ const hosted = new URL(base).protocol === 'https:';
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const expected = {
   '115-colonial-drive': 19,
-  '4005-smallboat-ct': 11,
+  '4005-smallboat-ct': 17,
   '1106-cherokee-rd-unit-8': 9,
   '1824-w-madison': 15,
-  '208-sloemer-ave': 0,
-  '8008-troutwood-ct': 0
+  '208-sloemer-ave': 8,
+  '8008-troutwood-ct': 35
 };
-const fileCounts = { '115-colonial-drive': 19, '4005-smallboat-ct': 11, '1106-cherokee-rd-unit-8': 9 };
+const manifest = JSON.parse(readFileSync(resolve(__dirname,'../docs/oaktown-photography/manifest.json'),'utf8'));
+const galleries = manifest.records.filter(record=>record.disposition==='gallery');
+const galleryRecords = Object.groupBy(galleries,record=>record.property);
+const galleryOrder = slug => (galleryRecords[slug] || []).sort((a,b)=>a.publishedGalleryPosition-b.publishedGalleryPosition);
+const evidence = process.env.OAKTOWN_PHOTOGRAPHY_EVIDENCE;
 const axePath = process.env.OAKTOWN_AXE_PATH;
 const result = { base, hosted, assets: [], properties: [], accessibility: [], errors: [] };
 
 (async () => {
   const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox'] });
   try {
+    if(evidence) mkdirSync(evidence,{recursive:true});
     const page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
     page.on('pageerror', error => result.errors.push(error.message));
-    const status = await page.goto(base + '/#homes');
+    const initialPhotoRequests = new Set();
+    const trackPhoto = request => {
+      const path = new URL(request.url()).pathname;
+      if(path.startsWith('/assets/properties/')) initialPhotoRequests.add(path);
+    };
+    page.on('request',trackPhoto);
+    const status = await page.goto(base + '/');
     assert.equal(status.status(), 200);
     await page.locator('.property-card').first().waitFor();
     const records = await page.evaluate(() => {
@@ -33,6 +44,10 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
       return properties.map(p => ({ slug: p.slug, photos: images[p.imageKey] }));
     });
     assert.deepEqual(Object.fromEntries(records.map(p => [p.slug, p.photos.length])), expected);
+    page.off('request',trackPhoto);
+    const leads = new Set(records.map(record=>record.photos[0]).filter(Boolean));
+    assert.ok([...initialPhotoRequests].every(path=>leads.has(path)),'Only card leads may be fetched on the homepage');
+    result.initialPhotoRequests = [...initialPhotoRequests];
     // Use Chromium's network session for the served-byte checks as well as images.
     const request = (path, type) => page.evaluate(async ({ path, type }) => {
       const response = await fetch(path);
@@ -52,6 +67,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
       result.assets.push({ path, sha256: value });
     };
     for (const path of ['/data.js', '/app.js', '/property-cards.js', '/collection.js', '/collection.css', '/signature.js', '/signature.css', '/cms-client.js', '/sky-header.js', '/sky-header.css', '/mint-mojo/mint-mojo.js', '/mint-mojo/mint-mojo.css', '/assets/signature/oaktown-wordmark-transparent.png']) await verifyAsset(path);
+    for(const derivative of manifest.records.find(record=>record.derivatives).derivatives) await verifyAsset(derivative.path);
     if (hosted) {
       assert.deepEqual(await request('/api/properties', 'json'), { status: 200, value: { mode: 'file' } });
       assert.match((await request('/robots.txt', 'text')).value, /Disallow:\s*\//);
@@ -61,13 +77,20 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
     }
     for (const { slug, photos } of records) {
       const local = photos.filter(path => path.startsWith('/assets/properties/'));
-      assert.equal(local.length, fileCounts[slug] || 0);
+      assert.equal(local.length, expected[slug],slug);
+      const ordered = galleryOrder(slug);
+      assert.deepEqual(photos,ordered.map(record=>record.output.path));
       await page.goto(base + '/#home/' + slug);
       await page.locator('.page-intro h1').waitFor();
       const thumbs = page.locator('[data-gallery-index]');
       assert.equal(await thumbs.count(), photos.length, slug);
       if (!photos.length) assert.equal(await page.locator('#gallery,[data-cover-gallery]').count(), 0);
-      for (const path of local) await verifyAsset(path);
+      const thumbnailPaths = await thumbs.locator('img').evaluateAll(images=>images.map(img=>img.getAttribute('src')));
+      assert.deepEqual(thumbnailPaths,ordered.map(record=>record.thumbnail.path),slug+' thumbnail order');
+      for (const record of ordered) for(const entry of [record.output,record.thumbnail]) {
+        await verifyAsset(entry.path);
+        assert.equal(entry.sha256,result.assets.at(-1).sha256);
+      }
       for (const [index, path] of photos.entries()) {
         const url = new URL(path, base).href.split('?')[0];
         await thumbs.nth(index).click();
@@ -75,6 +98,25 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
           const photo = document.querySelector('.gallery-active');
           return photo?.naturalWidth > 0 && photo.src.split('?')[0] === url;
         }, url, { timeout: 15000 });
+      }
+      if(evidence) {
+        if(photos.length) {
+          await thumbs.first().click();
+          await page.locator('.gallery-active').evaluate(img=>img.decode());
+          await page.locator('.gallery-main').scrollIntoViewIfNeeded();
+        }
+        await page.screenshot({path:resolve(evidence,'desktop-'+slug+'.jpg'),type:'jpeg',quality:87});
+        const phone=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,reducedMotion:'reduce'});
+        try {
+          await phone.addInitScript(()=>localStorage.setItem('oaktown-language','es'));
+          await phone.goto(base+'/#home/'+slug);
+          await phone.locator('.page-intro h1').waitFor();
+          if(photos.length) {
+            await phone.locator('.gallery-active').evaluate(img=>img.decode());
+            await phone.locator('.gallery-main').scrollIntoViewIfNeeded();
+          }
+          await phone.screenshot({path:resolve(evidence,'mobile-'+slug+'.jpg'),type:'jpeg',quality:87});
+        } finally { await phone.close(); }
       }
       result.properties.push({ slug, local: local.length, gallerySelections: photos.length });
     }
@@ -97,7 +139,9 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
           const updates = view.locator('.listing-availability a');
           assert.equal((await updates.textContent()).trim(), language === 'en' ? 'Contact for Updates' : 'Consultar novedades');
           assert.equal(await updates.evaluate(el => getComputedStyle(el).borderRadius), '12px');
-          assert.equal(await view.locator('#gallery,.detail-actions a[target=_blank]').count(), 0);
+          assert.equal(await view.locator('.detail-actions a[target=_blank]').count(), 0);
+          assert.equal(await view.locator('#gallery [data-gallery-index]').count(), expected['8008-troutwood-ct']);
+          assert.equal(await view.locator('#listing-photo-history').count(), 0);
         }
         if (axePath) {
           if (!await view.evaluate(() => !!window.axe)) await view.addScriptTag({ path: axePath });
@@ -115,7 +159,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
     }
     assert.deepEqual(result.errors, []);
     assert.ok(result.accessibility.every(scan => !scan.violations.length), 'See recorded axe violations');
-    console.log('PASS: six records, 39 byte-identical imports, 54 ordered image selections, eight responsive language/width pairs.');
+    console.log(`PASS: six records, ${galleries.length} local full-size photos and ${galleries.length} thumbnails, ${galleries.length} ordered image selections, eight responsive language/width pairs.`);
   } finally {
     if (process.env.OAKTOWN_REPORT) writeFileSync(process.env.OAKTOWN_REPORT, JSON.stringify(result, null, 2) + '\n');
     await browser.close();
