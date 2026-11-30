@@ -1,6 +1,6 @@
 # Lighter homepage header veil · hp
 
-Owner requested less whitening over the homepage hero photograph. Base `7628257f91c372220ddbae5e8cf30a85d6574ce9`. Claim 2026-11-30T16:06:41.514Z, expires 2026-11-30T16:36:41.514Z. Scope: homepage photographic header gradient only; preserve logo, navigation, solid ivory header and other pages. NEXT STEP: reduce veil, check scoped change and prepare preview.
+Owner requested more visible hero photography. Draft PR #53, base `7628257`. Scoped homepage sky-surface CSS: desktop top opacity 87%→74%, at 63px 72%→64%, lower fade shortened 194→166px; compact header also lightened. Original shared CSS retained; interior ivory headers, logo, navigation, headline shade and vacation page untouched. Six opacity comparisons passed; source scope verified. Hosted contrast and visual verification pending, not claimed. Claim released. NEXT STEP: review on desktop and mobile, including menu contrast on all hero scenes, then obtain release approval.
 
 # Static property grid and thumbnail refinement · hp
 
