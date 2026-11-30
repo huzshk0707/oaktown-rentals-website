@@ -124,11 +124,18 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
       const view = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
       view.on('pageerror', error => result.errors.push(error.message));
       await view.addInitScript(lang => localStorage.setItem('oaktown-language', lang), language);
-      for (const route of ['homes', 'home/1824-w-madison', 'home/208-sloemer-ave', 'home/8008-troutwood-ct']) {
+      for (const route of ['homes', ...Object.keys(expected).map(slug => 'home/' + slug)]) {
         await view.goto(base + '/#' + route);
         await view.locator(route === 'homes' ? '.property-card' : '.page-intro h1').first().waitFor();
         assert.equal(await view.locator('html').getAttribute('lang'), language);
         assert.equal(await view.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, width + ' ' + route);
+        if (route !== 'homes') {
+          assert.equal(await view.locator('.mini-cards,.mini-card').count(), 0);
+          assert.equal(await view.getByRole('heading', { name: /Find your next favorite place|Descubre otra vivienda/ }).count(), 0);
+          assert.equal(await view.locator('.amenities + #contact:last-child').count(), 1);
+          assert.equal(await view.locator('#footer').isVisible(), true);
+          assert.equal(await view.locator('.listing-intro-copy .back-link').getAttribute('href'), '#homes');
+        }
         if (route.endsWith('madison') || route.endsWith('sloemer-ave')) {
           assert.match(await view.locator('.details-bar').innerText(), language === 'en' ? /Ask for pricing/ : /Consultar precio/i);
           assert.equal(await view.locator('.listing-availability .availability-badge').count(), 0);
