@@ -1,6 +1,6 @@
 # Homepage FAQ · Felix
 
-Felix claimed `felix/homepage-faq` at 2026-11-30T02:32:21Z. Claim expires 2026-11-30T03:02:21Z. Issue #36, base `a21fc243316f3c2a09ab017dbffbfbde36b46d49`. NEXT STEP: implement the approved bilingual homepage FAQ using the existing verified answers and prepare browser evidence in a draft PR.
+Felix heartbeat 2026-11-30T02:37:18Z, claim expires 2026-11-30T03:07:18Z. Draft PR #44 tracks issue #36 from `a21fc24`. The new homepage section reuses five verified answers and the dedicated FAQ route. Native grouped disclosures use the existing site motion preference. NEXT STEP: finish Chromium layout, keyboard, motion, navigation and accessibility checks, then save screenshots and the interaction recording for visual approval.
 
 # Property detail cleanup release · Ravi
 
