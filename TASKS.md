@@ -1,3 +1,10 @@
+# Lobster Nirvana coastal redesign
+
+- [x] Owner approved direction; standalone page refreshed in draft PR #50.
+- [x] Preserve 19 gallery images, existing date inquiry, Airbnb link and EN/ES; source assertions passed.
+- [ ] Run hosted browser, accessibility and visual review; obtain release approval.
+- [ ] Booking remains separate in PR #38.
+
 # Contact page redesign
 
 - [x] Owner approved dedicated bilingual Contact design and release.
