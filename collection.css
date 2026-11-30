@@ -127,3 +127,88 @@ body.rental-site .signature-collection[data-layout=grid] .collection-bottom{disp
  body.rental-site .signature-collection .property-details-line>a{font-size:12px}
  .collection-view-switch button{padding:8px 13px}
 }
+
+
+/* Equal-height editorial cards: preserve approved gallery widths and photo controls. */
+body.rental-site .signature-collection[data-layout] .property-grid {
+  align-items:stretch;
+}
+body.rental-site .signature-collection[data-layout=grid] .property-grid {
+  grid-auto-rows:1fr;
+}
+body.rental-site .signature-collection .property-card {
+  display:grid;
+  grid-template-rows:auto minmax(0,1fr);
+  align-self:stretch;
+  container-type:inline-size;
+}
+body.rental-site .signature-collection .property-card[hidden] {display:none!important;}
+body.rental-site .signature-collection .boutique-card-body {
+  --price-rail:clamp(132px,10vw,176px);
+  grid-template-columns:minmax(0,1fr) var(--price-rail);
+  grid-template-rows:auto minmax(0,1fr);
+  align-items:stretch;
+  min-height:0;
+}
+body.rental-site .signature-collection .property-name {
+  min-block-size:2.24em;
+  text-wrap:balance;
+  overflow-wrap:break-word;
+}
+body.rental-site .signature-collection .property-location {
+  min-block-size:3em;
+  align-items:flex-start;
+}
+body.rental-site .signature-collection .property-location svg {margin-top:2px;}
+body.rental-site .signature-collection .property-price {
+  min-width:0;
+  padding-inline:12px;
+  overflow-wrap:normal;
+  word-break:normal;
+  font-size:clamp(23px,1.85vw,32px);
+}
+body.rental-site .signature-collection .property-price-label {
+  display:block;
+  font:600 clamp(18px,1.5vw,25px)/1.15 var(--serif);
+  letter-spacing:-.025em;
+}
+body.rental-site .signature-collection .property-price-label>span {
+  display:block;
+  white-space:nowrap;
+}
+body.rental-site .signature-collection .property-details-line {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:0;
+}
+body.rental-site .signature-collection .card-specs {
+  min-block-size:calc(3em + 8px);
+  align-content:flex-start;
+  gap:8px 12px;
+  width:100%;
+}
+body.rental-site .signature-collection .card-spec-area {flex-basis:100%;}
+body.rental-site .signature-collection .property-details-line>a {
+  margin-top:auto;
+  min-height:36px;
+  padding-top:6px;
+}
+@media(max-width:600px){
+  body.rental-site .signature-collection .boutique-card-body {--price-rail:118px;}
+  body.rental-site .signature-collection .property-price {font-size:24px;padding-inline:9px;}
+  body.rental-site .signature-collection .property-price-label {font-size:19px;}
+}
+@media(max-width:350px){
+  body.rental-site .signature-collection .boutique-card-body {--price-rail:106px;}
+  body.rental-site .signature-collection .property-price {font-size:22px;padding-inline:7px;}
+  body.rental-site .signature-collection .property-price-label {font-size:17px;}
+}
+@container (max-width:380px){
+  body.rental-site .signature-collection .property-name {font-size:20px;min-block-size:3.36em;}
+  body.rental-site .signature-collection .property-data>div:first-child {padding-inline:14px 10px;}
+  body.rental-site .signature-collection .property-details-line {margin-inline:14px 10px;}
+  body.rental-site .signature-collection .card-specs {font-size:13px;min-block-size:calc(4.5em + 16px);gap:8px;}
+  body.rental-site .signature-collection .property-price {font-size:23px;}
+}

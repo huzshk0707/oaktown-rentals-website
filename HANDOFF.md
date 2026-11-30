@@ -1,3 +1,7 @@
+# Homepage card consistency · hp
+
+Owner requested equal card dimensions, aligned content, consistent price rail and clean two-line unknown-price label. Scoped collection CSS and renderer implemented; gallery/grid widths, all six property records, links and slideshow markup unchanged. 52 actual-source assertions passed and JS syntax compiled; saved geometry browser test for 5 widths, EN/ES, gallery/grid. Network cannot reach repository/hosted site from browser runtime, so actual geometry/a11y/visual review is outstanding. Draft PR #51; independent from #50/#39/#38. Claim released. NEXT STEP: run `OAKTOWN_BASE_URL=<preview> node tests/card-alignment.cjs` and `node tests/collection.cjs` with same base URL; review card layout and approve release.
+
 # November 30 rental pricing · hp
 
 Owner confirmed Colonial $1,699, Smallboat $1,400, Cherokee #8 $899, Madison $1,100, equal rent/deposit. Sloemer and Troutwood remain unpriced. Updated file catalogue, Madison terms and regression expectations. 63 actual source checks passed (price, card output, other structured facts and photo preservation); data and integration test syntax compiled. Hosted browser checks unavailable here. NEXT STEP: merge and confirm prices on live website. Claim released.

@@ -24,7 +24,7 @@ test('reusable renderer retains unit identity, CMS escaping, explicit total and 
  const renderer=cards.create({data:{images:{}},getLanguage:()=>language,t,localized:(p,key)=>p[key],imageEl:()=>{throw Error('no image to render')},inquiryUrl:()=> 'sms:+15025001070'});
  const en=renderer.render(p,1,3);
  assert.match(en,/02 \/ 03/);assert.match(en,/href="#home\/unit-8"/);assert.match(en,/#8 &amp; courtyard/);assert.doesNotMatch(en,/&amp;amp;|undefined|NaN|property-deposit/);assert.match(en,/image-unavailable/);assert.match(en,/1 bed/);
- language='es';const es=renderer.render(p);assert.match(es,/1 dormitorios/);assert.match(es,/Próximamente/);assert.match(es,/Consultar precio/);
+ language='es';const es=renderer.render(p);assert.match(es,/1 dormitorios/);assert.match(es,/Próximamente/);assert.match(es,/<span>Consultar<\/span> <span>precio<\/span>/);assert.match(en,/<span>Ask for<\/span> <span>pricing<\/span>/);
 });
 test('only present structured specifications are displayed; empty gallery is safe',()=>{
  assert.deepEqual([...cards.specifications({bathrooms:1},'en',k=>k)],['1 baths']);
