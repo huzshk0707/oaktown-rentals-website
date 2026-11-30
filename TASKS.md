@@ -2,7 +2,8 @@
 
 - [x] Build the bilingual homepage FAQ after Lobster Nirvana with five verified answers. [Draft PR #44](https://github.com/huzshk0707/oaktown-rentals-website/pull/44)
 - [x] Verify the preview and save desktop, tablet, mobile and accordion recording evidence. [Browser checks](docs/oaktown-signature/homepage-faq/README.md)
-- [ ] Owner reviews the preview and records visual approval in [issue #36](https://github.com/huzshk0707/oaktown-rentals-website/issues/36).
+- [x] Owner approved the FAQ visuals at `8b802459`. [Issue #36](https://github.com/huzshk0707/oaktown-rentals-website/issues/36)
+- [x] Verify the existing production deployment of `94ed42d` and all six rental galleries. [PR #44](https://github.com/huzshk0707/oaktown-rentals-website/pull/44)
 
 # Property detail cleanup
 

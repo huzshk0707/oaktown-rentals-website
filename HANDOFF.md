@@ -1,6 +1,6 @@
-# Homepage FAQ production verification · Felix
+# Homepage FAQ production verification · Felix released
 
-Felix claimed this verification at 2026-11-30T04:04:39Z through 2026-11-30T04:34:39Z. The owner confirmed visual approval of `8b802459`. GitHub already showed PR #44 merged at `94ed42d` when verification began. This handoff is on `felix/homepage-faq`. NEXT STEP: verify the existing production deployment and record read-only regression results in issue #36.
+Felix released the verification claim at 2026-11-30T04:07:29Z. The owner confirmed visual approval for `8b802459eb2dcc24ff0490ad906a5fe86887e612` in issue #36's release task. GitHub already showed PR #44 merged when this verification began. The deployed main commit `94ed42db28c988bbfba500c4412ab4c93e76ee6f` has the same tree as the approved checkpoint. The live site and preview served exact `app.js`, `signature.css` and `data.js` bytes in file mode. Production Chromium verified both languages at four widths, 16 FAQ axe scans, all six properties, 103 ordered photos and thumbnails, 223 response hashes and navigation on 14 routes at two widths. Node syntax, 11 unit tests, Wrangler dry run and the local public browser regressions passed. Record on `felix/homepage-faq`, with the existing production deployment verified read-only. NEXT STEP: await explicit owner direction before any further production action. [Issue #36](https://github.com/huzshk0707/oaktown-rentals-website/issues/36) · [PR #44](https://github.com/huzshk0707/oaktown-rentals-website/pull/44)
 
 # Homepage FAQ ready for visual review · Felix released
 
