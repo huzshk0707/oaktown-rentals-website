@@ -1,3 +1,7 @@
+# Universal forest-green masthead · hp
+
+Owner requests the approved inset forest-green navigation on every public route and after scrolling below the homepage hero, including Lobster Nirvana. Base `67902ba36e19299fda54ede2bdd251cc94f644df`. Claim 2026-11-30T19:11:40.153Z, expires 2026-11-30T19:41:40.153Z. Preserve shared navigation functionality, logo, header dimensions, ivory dropdowns and Lobster section navigation. NEXT STEP: generalize shared masthead style and update regressions. Private admin remains out of scope.
+
 # Final masthead polish · hp
 
 Owner approved the live #56 forest-green masthead and explicitly authorized production release of the refinements. PR #57 from `2b87d74`: desktop type clamp 17/1.24vw/22 → 18/1.36vw/24; desktop gap 18/2.4vw/48 → 20/2.6vw/52; masthead radius 8→12px. All other CSS unchanged, including logo artwork, hero, mobile menu, veil and interior header. Exact reverse-diff source check passed; hosted visual and responsive fit checks remain pending. Claim released. NEXT STEP: merge approved scoped changes and verify live header in both languages, especially near desktop breakpoint.
