@@ -13,7 +13,7 @@ test('six unique catalogue records and verified new facts',()=>{
  assert.equal(s.city,'New Albany, IN 47150');assert.equal(s.bedrooms,3);assert.equal(s.bathrooms,2);
  assert.equal(s.squareFootage,1400);assert.equal(s.rent,null);assert.equal(s.deposit,null);
  assert.equal(tr.city,'Louisville, KY 40291');assert.equal(tr.availability,'coming_soon');
- assert.equal(tr.rent,null);assert.equal(tr.deposit,null);assert.equal(tr.bedrooms,null);assert.equal(tr.bathrooms,null);
+ assert.equal(tr.rent,null);assert.equal(tr.deposit,null);assert.equal(tr.bedrooms,4);assert.equal(tr.bathrooms,2);assert.equal(tr.squareFootage,1694);
  assert.equal(tr.hideRent,true);assert.equal(tr.contactOnly,true);
 });
 for(const language of ['en','es']){
@@ -24,12 +24,12 @@ for(const language of ['en','es']){
   const status=language==='en'?'Coming soon':'Próximamente';
   const sh=renderer.render(s,4,6),th=renderer.render(tr,5,6);
   assert.ok(sh.includes(price));assert.ok(sh.includes('05 / 06'));
-  assert.ok(th.includes(status));assert.ok(!th.includes(price));
+  assert.ok(th.includes(status));assert.ok(!th.includes(price));assert.ok(th.includes('4 beds'));assert.ok(th.includes('2 baths'));assert.ok(th.includes(language==='en'?'1,694 sq ft':'1,694 pies²'));
   assert.doesNotMatch(sh+th,/undefined|NaN|null beds|0 Photos/);
   const a=read('app.js'),detail=a.slice(a.indexOf('  function detailPage('),a.indexOf('  function syncCardPhotoControls('));
   const renderDetail=new Function('DATA','P','language','t','localized','photo','money','window','availabilityLabel','availabilityBadge','showingUrl','inquiryUrl','imageEl','arrow','contactSection','cards',detail+'\nreturn detailPage;')(DATA,P,language,t,localized,p=>C.gallery(DATA,p)[0],n=>C.formatMoney(n,language),scope.window,p=>C.availabilityLabel(p,language),p=>C.availabilityLabel(p,language),()=> 'sms:test',()=> 'sms:test',()=>'<img>','',()=> '',renderer);
   const sd=renderDetail(s),td=renderDetail(tr);
-  assert.ok(sd.includes(price));assert.ok(td.includes(status));assert.doesNotMatch(td,/navApply|NaN|undefined|null beds/);
+  assert.ok(sd.includes(price));assert.ok(td.includes(status));assert.ok(td.includes('1,694'));assert.doesNotMatch(td,/navApply|NaN|undefined|null beds/);
   if(!C.gallery(DATA,tr).length)assert.doesNotMatch(td,/id="gallery"|data-open-gallery/);
  });
 }
