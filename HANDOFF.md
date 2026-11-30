@@ -1,6 +1,6 @@
 # Contact preference correction · hp
 
-Claim 2026-11-30T05:06:34.327Z, expires 2026-11-30T05:36:34.327Z. Owner requests preferred SMS (502) 601-0080 and preferred email oaktown.rentals10@gmail.com on the Contact page. Preserve existing call number and alternate email; scope limited to Contact route, including its property picker. NEXT STEP: implement, verify and release the correction.
+Owner approved preferred Contact SMS (502) 601-0080 and preferred email oaktown.rentals10@gmail.com. Both highlighted on Contact route; showing picker now uses preferred SMS, existing call number and alternate email remain unchanged. Other routes retain their existing contact destinations. Syntax and 26 source-level checks passed across EN/ES and all six properties. Hosted verification unavailable here. NEXT STEP: merge approved correction and check production Contact page. Claim released.
 
 # Contact page redesign · hp
 
