@@ -1,3 +1,7 @@
+# Static property grid and thumbnail refinement · hp
+
+Owner requested grid only, remove visible count/toggle, static lead photo on home cards and property hero, existing detail gallery remains, full-thumbnail white progress effect. Base `da07663519f6b0c8f43b08211323e5df8720a2b4`. Claim 2026-11-30T15:27:57.675Z, expires 2026-11-30T15:57:57.675Z. Preserve filters, prices, gallery controls and photos. NEXT STEP: implement, test, review candidate. Separate from #50/#39/#38.
+
 # Homepage card consistency · hp
 
 Owner requested equal card dimensions, aligned content, consistent price rail and clean two-line unknown-price label. Scoped collection CSS and renderer implemented; gallery/grid widths, all six property records, links and slideshow markup unchanged. 52 actual-source assertions passed and JS syntax compiled; saved geometry browser test for 5 widths, EN/ES, gallery/grid. Network cannot reach repository/hosted site from browser runtime, so actual geometry/a11y/visual review is outstanding. Draft PR #51; independent from #50/#39/#38. Claim released. NEXT STEP: run `OAKTOWN_BASE_URL=<preview> node tests/card-alignment.cjs` and `node tests/collection.cjs` with same base URL; review card layout and approve release.
