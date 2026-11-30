@@ -1,6 +1,6 @@
-# Refresh CMS rehearsal and property detail cleanup · Ravi
+# CMS refresh verified · Ravi released
 
-Ravi heartbeat 2026-11-30T01:27:38Z, claim expires 2026-11-30T01:57:38Z. Draft PR #39 based on `0a959ea`. Independent frontend commit `64c36a4` removes recommendations on all six rental detail routes. The CMS rehearsal verified 103 photo selections and thumbnails, 40-photo capacity, a 36-photo private preview, and 35-photo save/publish parity on Troutwood. Local D1 wrote six rows, preserved the private draft, and wrote zero on retry. NEXT STEP: record complete local and hosted regressions, update the production acceptance and rollback steps, and verify the final draft checkpoint.
+Ravi released the claim at 2026-11-30T01:31:30Z. Draft PR #39 on `ravi/cms-integration` includes main `0a959ea`, standalone detail cleanup `64c36a4`, and tested CMS runtime `9e4cd5c`. Isolated file and database mode match across all six listings, 103 photos and thumbnails. The 40-photo limit was tested against the full Troutwood gallery and the shared draft workflow. Local Wrangler D1 wrote six rows, preserved the private draft, and wrote zero on retry. Production returned file mode. Anonymous custom-domain admin requests returned Worker HTTP 401. See [rehearsal and evidence](docs/cms-integration/README.md) and the [production runbook](docs/cms-integration/PRODUCTION.md). NEXT STEP: the Cloudflare owner runs the read-only D1 query in `docs/cms-integration/PRODUCTION.md`, step 2, and shares the private `rows.json` with Ravi for conflict review.
 
 # CMS rehearsal complete · Ravi released
 

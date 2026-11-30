@@ -1,0 +1,36 @@
+CMS refresh verification
+
+Main and production baseline 0a959ea60b17e41e61aad91453b4406c1570fbd6
+Independent frontend cleanup 64c36a457eaef9cbfe314539f2830729a1d403ff
+CMS runtime 9e4cd5c6de43b02f6733a1471d5b24b395a43bd7
+
+PASS npm run check
+PASS npm test (13 tests)
+PASS npm run test:cms-acceptance (file/database, six listings, 103 photos and thumbnails, EN and ES at 1440px and 390px, staged admin lifecycle)
+PASS disposable Wrangler D1 reconciliation (six writes, exact private draft retention, zero writes on retry)
+PASS npm run test:admin-browser
+PASS npm run test:admin-improvements
+PASS npm run test:photo-order
+
+Local Chromium with OAKTOWN_BASE_URL set to a loopback static server:
+PASS node tests/verify-integration.cjs (223 response hashes, 103 ordered selections, 56 automated axe scans, six property endings and back links in both languages)
+PASS node tests/universal-nav.cjs (14 routes x two viewports, mobile menu and saved preferences)
+PASS node tests/browser.cjs
+PASS node tests/signature.cjs
+PASS node tests/design.cjs
+PASS node tests/collection.cjs
+PASS node tests/boutique.cjs (after targeting the active approved gallery order in the photo failure assertion)
+PASS node tests/browsing.cjs
+PASS node tests/audit.cjs
+PASS node tests/refinement.cjs
+PASS node tests/sky-header.cjs
+PASS node tests/motion.cjs
+PASS node tests/gallery-playback.cjs
+PASS node tests/mint-mojo.cjs
+
+Production read-only baseline:
+GET https://oaktownrentals.com/api/properties returned HTTP 200 and {"mode":"file"}.
+GET https://oaktownrentals.com/data.js matched 936e8c6f4093f2d2c7b6c941561a28f509bbc055e0f0c755eed2dd0655cceb38.
+GET /admin/ and /api/admin/properties on the custom hostname returned HTTP 401 without a redirect.
+Workspace egress to the Cloudflare preview was denied. The configuration confirmation did not complete.
+Cloudflare deployment reports for the draft are linked from PR #39.

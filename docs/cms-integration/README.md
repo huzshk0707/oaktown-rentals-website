@@ -38,4 +38,6 @@ The custom hostname returned Worker HTTP 401 without an Access sign-in redirect 
 | [Troutwood 35-photo editor](evidence/refresh/desktop-troutwood-photo-editor.jpg) | [Private listing preview](evidence/refresh/mobile-private-preview.jpg) |
 | [Review saved private changes](evidence/refresh/desktop-review-private-changes.jpg) | |
 
+The public and admin regression suites passed, including the active photo-order failure recovery, hero motion, navigation and the public Lobster Nirvana page. [Regression results](evidence/refresh/regressions.txt) · [Desktop page ending](evidence/refresh/desktop-property-closing.jpg) · [Mobile page ending](evidence/refresh/mobile-property-closing.jpg)
+
 The original rehearsal remains available as [historical evidence](evidence). Production acceptance starts with a fresh private read-only D1 export. [Production runbook](PRODUCTION.md)
