@@ -1,6 +1,6 @@
 # Homepage card consistency · hp
 
-Owner requested equal-height/width property cards, aligned names, locations, specs, pricing rails and actions, and two-line unpriced label; preserve slideshow and existing visual appeal. Base `f2abf1adae3036c04a7e2e2a8e61602432ebb6fa`. Claim 2026-11-30T15:16:22.026Z, expires 2026-11-30T15:46:22.026Z. Separate from vacation #50, CMS #39 and booking #38. NEXT STEP: implement scoped collection CSS/label, add geometry regression and review candidate.
+Owner requested equal card dimensions, aligned content, consistent price rail and clean two-line unknown-price label. Scoped collection CSS and renderer implemented; gallery/grid widths, all six property records, links and slideshow markup unchanged. 52 actual-source assertions passed and JS syntax compiled; saved geometry browser test for 5 widths, EN/ES, gallery/grid. Network cannot reach repository/hosted site from browser runtime, so actual geometry/a11y/visual review is outstanding. Draft PR #51; independent from #50/#39/#38. Claim released. NEXT STEP: run `OAKTOWN_BASE_URL=<preview> node tests/card-alignment.cjs` and `node tests/collection.cjs` with same base URL; review card layout and approve release.
 
 # November 30 rental pricing · hp
 
