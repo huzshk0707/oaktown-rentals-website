@@ -1,10 +1,12 @@
 # Homepage navigation · Felix
 
-Draft [PR #56](https://github.com/huzshk0707/oaktown-rentals-website/pull/56) uses `felix/homepage-navigation` from production `c3ab002`. Felix claimed the branch at 18:00 UTC on November 30, 2026. Ownership checkpoint `8bb7c42`. Renewed 18:07 UTC, expires 18:37 UTC.
+Draft [PR #56](https://github.com/huzshk0707/oaktown-rentals-website/pull/56) uses `felix/homepage-navigation` from production `c3ab002`. Felix claimed the branch at 18:00 UTC on November 30, 2026. Ownership checkpoint `8bb7c42`. Runtime checkpoint `8a665fa` was pushed and verified. Felix released the claim at 18:09 UTC.
 
 Implemented an inset forest-green header, ivory logo and editorial navigation on the three homepage photographs in `sky-header.css`. The warm ivory menu and post-hero header use dark text. Captured production alongside the local candidate and checked desktop, tablet, mobile and the desktop breakpoint in English and Spanish. [Visual comparison and browser captures](docs/oaktown-signature/homepage-navigation). The navigation regression now checks the November 30 owner-confirmed Madison rent and deposit. Sloemer remains inquiry-only. Syntax and all 12 unit tests passed. The universal navigation suite passed on 14 routes at desktop and mobile with axe enabled.
 
-NEXT STEP: verify the pushed draft preview and present the comparison for owner visual approval.
+All 27 header scenarios passed, including reduced motion and Windows forced-colors emulation. Seven open-menu axe scans passed. The review media show the live before and locally rendered candidate. The hosted branch preview could not be verified from this workspace.
+
+NEXT STEP: owner reviews the desktop comparison and mobile menu in PR #56 for visual approval.
 
 # Darker homepage navigation · hp
 
