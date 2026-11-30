@@ -16,7 +16,8 @@
   };
   const specifications = (p,language,t) => [
     isNumber(p.bedrooms)?`${p.bedrooms} ${language==='en'&&p.bedrooms===1?'bed':t('beds')}`:'',
-    isNumber(p.bathrooms)?`${p.bathrooms} ${t('baths')}`:''
+    isNumber(p.bathrooms)?`${p.bathrooms} ${t('baths')}`:'',
+    isNumber(p.squareFootage)?`${new Intl.NumberFormat('en-US').format(p.squareFootage)} ${language==='es'?'pies²':'sq ft'}`:''
   ].filter(Boolean);
   const isSquarespacePhoto = src => {
     try {const url=new URL(src);return url.protocol==='https:' && url.hostname==='images.squarespace-cdn.com' && !url.username && !url.password;}
@@ -35,13 +36,14 @@
     const svg = path => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${path}"/></svg>`;
     const bed = svg('M3 18V6m18 12v-8H3m0 5h18M6 10V7h5v3m2 0V7h5v3');
     const bath = svg('M3 12h18m-17 0v3a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4v-3M6 19v2m12-2v2M6 12V5a2 2 0 0 1 4 0v1m-2 0h4');
+    const area = svg('M4 4h16v16H4zM4 10h3m-3 4h3m3-10v3m4-3v3');
     const pin = svg('M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0ZM14 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0');
     const arrow = svg('M4 12h16m-6-6 6 6-6 6');
     function render(p,index=0,total=1) {
       const language=getLanguage(),images=gallery(data,p);
       const specs=specifications(p,language,t);
       const action=p.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t('availability');
-      const icons=[isNumber(p.bedrooms)?bed:'',isNumber(p.bathrooms)?bath:''].filter(Boolean);
+      const icons=[isNumber(p.bedrooms)?bed:'',isNumber(p.bathrooms)?bath:'',isNumber(p.squareFootage)?area:''].filter(Boolean);
       return `<article class="property-card reveal" data-neighborhood="${p.neighborhood||''}" data-property-slug="${p.slug}" data-selected-photo="0">
         <div class="card-media"><a class="property-image-wrap" href="#home/${p.slug}" aria-label="${t('details')}: ${p.name}" data-image-error="${t('photoUnavailable')}">
           <span class="card-index" aria-hidden="true">${String(index+1).padStart(2,'0')} / ${String(total).padStart(2,'0')}</span>
@@ -60,7 +62,7 @@
           <a class="card-detail-link" href="#home/${p.slug}" aria-label="${t('details')}: ${p.name}">${arrow}</a>
         </div></article>`;
     }
-    return {render, bedIcon:bed, bathIcon:bath};
+    return {render, bedIcon:bed, bathIcon:bath, areaIcon:area};
   }
   window.OaktownCards = Object.freeze({create,formatMoney,gallery,availabilityLabel,specifications,isSquarespacePhoto,imageUrl});
 })();
