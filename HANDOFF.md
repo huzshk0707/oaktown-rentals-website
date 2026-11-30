@@ -1,3 +1,7 @@
+# Contact page redesign · hp
+
+Owner confirmed Community #45 live and approved the Contact redesign and production release. Base `686d9cc225b66688e565c56e07ab74431be9ed53`. Claim 2026-11-30T04:51:51.082Z, expires 2026-11-30T05:21:51.082Z. Scope: dedicated contact route only, existing contact details, showing picker using existing SMS routing, bilingual and responsive. NEXT STEP: implement route, CSS and verification; preserve property detail contact sections, CMS #39 and booking #38.
+
 # Community page redesign · Felix
 
 Felix heartbeat 2026-11-30T04:34:28Z, claim expires 2026-11-30T05:04:28Z. Draft PR #45 from `felix/community-redesign` to `main` at base `94ed42d`. Live FAQ #44 passed eight bilingual layouts and 16 axe scans. Local Community Chromium passed eight layouts, eight axe scans, twelve card-link journeys, nine asset hashes and both motion preferences. The 14-route navigation check passed on desktop and mobile. The review adjusted the hero caption and photo crops and added [photo and fact provenance](docs/oaktown-signature/community/PHOTOGRAPHY.md). NEXT STEP: check the new runtime on the hosted draft and save final review media and gallery verification in `docs/oaktown-signature/community/`.
