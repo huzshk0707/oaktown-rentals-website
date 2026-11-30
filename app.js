@@ -54,7 +54,6 @@
       cityPhotoAlt:'Aerial view of downtown Louisville and the Ohio River',cityPhotoCaption:'Louisville, Kentucky · On the Ohio River',aboutLabel:'02 / WHO WE ARE',aboutHeading:'Rooted in Louisville.',aboutLead:'A local perspective. A love for our city. Homes that feel like home.',aboutText:'Oaktown Rentals provides quality rental housing in Louisville, Kentucky and nearby counties. We manage homes across the city, with a particular focus on Southern and Southeastern Jefferson County. We believe finding a home should feel personal, not complicated.',aboutLink:'Get in touch',
       floridaLabel:'Our sister vacation property',floridaLink:'Visit Lobster Nirvana',
       faqLabel:'03 / GOOD TO KNOW',faqHeading:'Before you move.',faqDesc:'A little guidance on applications, pets and arranging a visit.',
-      communityLabel:'04 / DISCOVER LOUISVILLE',communityHeading:'Get to know Louisville.',communityText:'Schools, parks and local resources to help you settle in.',
       faq1q:'How do I apply?',faq1a:'Select Apply online to open our rental application. Have your contact information, residence history and supporting documents ready. For questions about the home or application charges, text our team before applying.',
       faq2q:'What does Oaktown Rentals look for?',faq2a:'We review income, rental history, references and other screening information. For questions about a home’s requirements or your circumstances, talk with our team before applying.',
       faq3q:'How long does an application take?',faq3a:'Review time depends on a complete application and the checks needed. For an update on your application, text our team with the property address.',
@@ -62,7 +61,6 @@
       faq5q:'How do I schedule a showing?',faq5a:'Select Request a showing on a listing, or text us with the address. Our team will help you with availability and arranging a visit.',
       contactLabel:'05 / LET’S TALK',contactHeading:'Ready to move?',contactDesc:'Questions, showings, applications. Tell us what you’re looking for and we’ll help you take the next step.',
       photo:'VIEW HOME',details:'View details',detailBack:'All rental homes',aboutThis:'A closer look',homeHighlights:'The details that make it yours',rent:'Monthly rent',deposit:'Security deposit',bedrooms:'Bedrooms',bathrooms:'Bathrooms',termsHeading:'Things to know',termsDisclaimer:'Questions about the lease, utilities or pets? Text us with this address before applying.',
-      communityRes1:'Jefferson County Public Schools',communityRes2:'City of Louisville',communityRes3:'Louisville Visitor Guide',communityRes4:'Louisville Public Library'
     },
     es: {
       homeFaqEyebrow:'ESTAMOS PARA AYUDARTE',homeFaqHeading:'Algunas cosas que conviene saber.',homeFaqLead:'Respuestas útiles para tu próxima etapa.',homeFaqLink:'Ver todas las preguntas frecuentes',
@@ -77,7 +75,6 @@
       cityPhotoAlt:'Vista aérea del centro de Louisville y el río Ohio',cityPhotoCaption:'Louisville, Kentucky · Junto al río Ohio',aboutLabel:'02 / QUIÉNES SOMOS',aboutHeading:'Arraigados en Louisville.',aboutLead:'Perspectiva local. Amor por nuestra ciudad. Hogares acogedores.',aboutText:'Oaktown Rentals ofrece viviendas de alquiler de calidad en Louisville, Kentucky y los condados cercanos. Gestionamos hogares por toda la ciudad, especialmente en el sur y sureste del condado de Jefferson.',aboutLink:'Contáctanos',
       floridaLabel:'Nuestra propiedad vacacional hermana',floridaLink:'Visita Lobster Nirvana',
       faqLabel:'03 / INFORMACIÓN ÚTIL',faqHeading:'Antes de mudarte.',faqDesc:'Información sobre solicitudes, mascotas y cómo programar una visita.',
-      communityLabel:'04 / DESCUBRE LOUISVILLE',communityHeading:'Conoce Louisville.',communityText:'Escuelas, parques y recursos locales para ayudarte a instalarte.',
       faq1q:'¿Cómo puedo solicitar una vivienda?',faq1a:'Selecciona Solicitar ahora para abrir nuestra solicitud de alquiler. Ten a mano tus datos de contacto, historial de residencia y documentos. Si tienes preguntas sobre la vivienda o los cargos de solicitud, escríbenos antes de solicitar.',
       faq2q:'¿Qué requisitos tiene Oaktown Rentals?',faq2a:'Revisamos los ingresos, el historial de alquiler, las referencias y otros datos de evaluación. Si tienes preguntas sobre los requisitos de una vivienda o tu situación, habla con nuestro equipo antes de solicitar.',
       faq3q:'¿Cuánto tarda una solicitud?',faq3a:'El tiempo de revisión depende de que la solicitud esté completa y de las verificaciones necesarias. Para consultar el estado de tu solicitud, escríbenos con la dirección de la vivienda.',
@@ -85,7 +82,6 @@
       faq5q:'¿Cómo programo una visita?',faq5a:'Selecciona Solicitar una visita en el anuncio o escríbenos con la dirección. Nuestro equipo te ayudará a consultar disponibilidad y organizar una visita.',
       contactLabel:'05 / HABLEMOS',contactHeading:'¿Listo para mudarte?',contactDesc:'Preguntas, visitas y solicitudes. Cuéntanos qué buscas.',
       photo:'VER VIVIENDA',details:'Ver detalles',detailBack:'Todas las viviendas',aboutThis:'Conoce la vivienda',homeHighlights:'Detalles que la hacen especial',rent:'Alquiler mensual',deposit:'Depósito de seguridad',bedrooms:'Habitaciones',bathrooms:'Baños',termsHeading:'Información importante',termsDisclaimer:'¿Tienes preguntas sobre el contrato, los servicios o las mascotas? Escríbenos con esta dirección antes de solicitar.',
-      communityRes1:'Escuelas públicas de Jefferson County',communityRes2:'Ciudad de Louisville',communityRes3:'Guía turística de Louisville',communityRes4:'Biblioteca pública de Louisville'
     }
   };
   Object.assign(words.en, {
@@ -172,9 +168,9 @@
     const options=key=>[...new Set(P.map(p=>p[key]).filter(n=>Number.isFinite(n)))].sort((a,b)=>a-b).map(n=>`<option value="${n}" ${(key==='bedrooms'?selectedBedrooms:selectedBathrooms)===String(n)?'selected':''}>${n}+ ${t(key)}</option>`).join('');
     return `<form class="signature-search" id="home-search" aria-label="${t('searchHomes')}"><div class="search-fields"><label><span>${t('neighborhood')}</span><select name="neighborhood"><option value="All">${t('anyNeighborhood')}</option>${[...new Set(P.map(p=>p.neighborhood))].map(n=>`<option value="${n}" ${n===selectedFilter?'selected':''}>${n}</option>`).join('')}</select></label><label><span>${t('bedrooms')}</span><select name="bedrooms"><option value="">${t('any')}</option>${options('bedrooms')}</select></label><label><span>${t('bathrooms')}</span><select name="bathrooms"><option value="">${t('any')}</option>${options('bathrooms')}</select></label></div><div class="search-actions"><button class="signature-button" type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>${t('searchHomes')}</button><button class="reset-filters" type="reset">${t('resetFilters')}</button></div></form>`;
   }
-  function communitySection() { return `<section class="section community-section" id="community"><div class="reveal"><div class="eyebrow section-label">${t('communityLabel')}</div><h2 class="display-title">${t('communityHeading')}</h2><p class="community-intro">${t('communityText')}</p></div><div class="community-resources reveal"><a class="resource-link" href="https://www.jefferson.kyschools.us/" target="_blank" rel="noopener noreferrer">${t('communityRes1')} <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a><a class="resource-link" href="https://louisvilleky.gov/" target="_blank" rel="noopener noreferrer">${t('communityRes2')} <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a><a class="resource-link" href="https://www.gotolouisville.com/" target="_blank" rel="noopener noreferrer">${t('communityRes3')} <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a><a class="resource-link" href="https://www.lfpl.org/" target="_blank" rel="noopener noreferrer">${t('communityRes4')} <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></div></section>`; }
   function resourcePage(section) {
-    return `<div class="resource-intro"><a class="back-link" href="#">${arrow} ${t('backHome')}</a><h1>${t(section==='faq'?'navFaq':section==='community'?'navCommunity':'contact')}</h1></div>${section==='faq'?faqSection():section==='community'?communitySection():contactSection()}`;
+    if(section==='community')return window.OaktownCommunity.render(language);
+    return `<div class="resource-intro"><a class="back-link" href="#">${arrow} ${t('backHome')}</a><h1>${t(section==='faq'?'navFaq':'contact')}</h1></div>${section==='faq'?faqSection():contactSection()}`;
   }
   function homepageFaqSection() {
     return `<section class="home-faq" aria-labelledby="home-faq-title">
@@ -487,9 +483,12 @@
     positionGeneration++;restoringPosition=false;
     const saved=savedView();
     let hash;try{hash=decodeURIComponent(location.hash.slice(1));}catch{hash='';}
+    const neighborhoodRoute=location.hash.startsWith('#homes?');
+    const neighborhood=neighborhoodRoute?new URLSearchParams(location.hash.slice(7)).get('neighborhood'):null;
+    if(neighborhoodRoute)hash='homes';
     const detailSlug=hash.startsWith('home/')?hash.substring(5):null;
     const p=detailSlug?P.find(x=>x.slug===detailSlug):null;
-    const resource=['faq','community','contact'].includes(hash)?hash:null;
+    const resource=hash==='community-neighborhoods'?'community':['faq','community','contact'].includes(hash)?hash:null;
     const view=p?'detail:'+p.slug:resource?'resource:'+resource:'home';
     const restore=!preservePosition?(view==='home'&&pendingHomeRestore?pendingHomeRestore:saved?.view===view?saved:null):null;
     pendingHomeRestore=null;
@@ -498,6 +497,9 @@
       selectedFilter=restore.filter==='All'||typeof restore.filter==='string'&&P.some(home=>restore.filter.split('|').includes(home.neighborhood))?restore.filter:'All';
       selectedBedrooms=String(restore.bedrooms||'');selectedBathrooms=String(restore.bathrooms||'');
       collectionLayout=restore.layout==='grid'?'grid':'gallery';
+    } else if(neighborhoodRoute&&!preservePosition){
+      selectedFilter=P.some(home=>home.neighborhood===neighborhood)?neighborhood:'All';
+      selectedBedrooms='';selectedBathrooms='';
     }
     const shouldRender=(view!==currentView)||app.children.length===0||preservePosition||!!restore;
     const oldScroll=window.scrollY;
@@ -534,6 +536,7 @@
       if(p&&!preservePosition){const heading=app.querySelector('h1');heading.tabIndex=-1;heading.focus({preventScroll:true});}
     }
     renderedHash=location.hash;
+    if(!shouldRender&&neighborhoodRoute)activateFilter(selectedFilter);
     if(restore){restoreViewPosition(restore);}
     else if(preservePosition) {
       const section=app.children[readingIndex];

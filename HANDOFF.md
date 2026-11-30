@@ -1,6 +1,6 @@
 # Community page redesign · Felix
 
-Felix claimed `felix/community-redesign` at 2026-11-30T04:16:22Z. Claim expires 2026-11-30T04:46:22Z. Base `94ed42db28c988bbfba500c4412ab4c93e76ee6f` includes verified live FAQ PR #44. NEXT STEP: verify neighborhood photographs and descriptions, then build and test the bilingual Community page in a draft PR.
+Felix heartbeat 2026-11-30T04:30:19Z, claim expires 2026-11-30T05:00:19Z. Draft PR #45 from `felix/community-redesign` to `main` at base `94ed42d`. Production FAQ #44 verified by comparing deployed runtime and catalogue bytes with main. The bilingual Community renderer, layout, local resource links, seven authentic images and filtered collection entry points are implemented. Syntax passed. NEXT STEP: run and record the Community browser matrix, confirm the hosted photographic crops and preserve the screenshots and recording in `docs/oaktown-signature/community/`.
 
 # Homepage FAQ ready for visual review · Felix released
 
