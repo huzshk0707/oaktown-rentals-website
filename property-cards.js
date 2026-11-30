@@ -42,6 +42,7 @@
     function render(p,index=0,total=1) {
       const language=getLanguage(),images=gallery(data,p);
       const specs=specifications(p,language,t);
+      const priceLabel=language==='es'?['Consultar','precio']:['Ask for','pricing'];
       const action=p.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t('availability');
       const icons=[isNumber(p.bedrooms)?bed:'',isNumber(p.bathrooms)?bath:'',isNumber(p.squareFootage)?area:''].filter(Boolean);
       return `<article class="property-card reveal" data-neighborhood="${p.neighborhood||''}" data-property-slug="${p.slug}" data-selected-photo="0">
@@ -56,9 +57,9 @@
         <span class="sr-only" data-card-photo-status role="status" aria-live="polite"></span></div>
         <div class="boutique-card-body">
           <div class="property-data"><div><h3 class="property-name"><a href="#home/${p.slug}">${p.name}</a></h3><span class="property-neighborhood">${p.neighborhood||''}</span>${p.city?`<span class="property-location">${pin}${p.city}</span>`:''}<p class="property-summary">${localized(p,'summary')||''}</p></div>
-            <div class="property-price">${p.hideRent?'':money(p.rent)}${!p.hideRent&&isNumber(p.rent)?`<small>${t('perMonth')}</small>`:''}${!p.hideRent&&isNumber(p.deposit)?`<span class="property-deposit">${t('deposit')}: ${money(p.deposit)}</span>`:''}</div></div>
+            <div class="property-price">${p.hideRent?'':isNumber(p.rent)?money(p.rent):`<span class="property-price-label"><span>${priceLabel[0]}</span> <span>${priceLabel[1]}</span></span>`}${!p.hideRent&&isNumber(p.rent)?`<small>${t('perMonth')}</small>`:''}${!p.hideRent&&isNumber(p.deposit)?`<span class="property-deposit">${t('deposit')}: ${money(p.deposit)}</span>`:''}</div></div>
           ${cardAmenities(p)}
-          <div class="property-details-line"><span class="card-specs">${specs.map((text,i)=>`<span class="card-spec">${icons[i]}${text}</span>`).join('')}</span><a href="${inquiryUrl(p)}" aria-label="${action}: ${p.name}">${action}</a></div>
+          <div class="property-details-line"><span class="card-specs">${specs.map((text,i)=>`<span class="card-spec${icons[i]===area?' card-spec-area':''}">${icons[i]}${text}</span>`).join('')}</span><a href="${inquiryUrl(p)}" aria-label="${action}: ${p.name}">${action}</a></div>
           <a class="card-detail-link" href="#home/${p.slug}" aria-label="${t('details')}: ${p.name}">${arrow}</a>
         </div></article>`;
     }
