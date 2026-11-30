@@ -1,6 +1,6 @@
 # Troutwood specifications · hp
 
-Owner provided a Zillow screenshot and requested 4 bedrooms, 2 bathrooms and 1,694 sq ft for 8008 Troutwood Ct. Rent remains undecided, deposit unconfirmed; preserve coming soon, contact-only and all 35 images. Base `69a71dca00c6277bc36857c83ea6475343751f4a`. Claim 2026-11-30T05:37:21.221Z, expires 2026-11-30T06:07:21.221Z. NEXT STEP: update structured specs, bilingual text and regressions, then release.
+Owner supplied 4 bedrooms, 2 bathrooms, 1,694 sq ft from Zillow screenshot. Updated bilingual listing, card and detail stats. Shared renderer now displays known square footage (also existing Sloemer 1,400); no invented fields. Rent/deposit remain null, coming soon/contact-only preserved; all 35 Troutwood photos unchanged. Syntax and 22 actual-source rendering/data assertions passed; updated property expansion tests. Hosted verification unavailable here. NEXT STEP: merge owner-requested correction and verify live Troutwood. Claim released.
 
 # Contact preference correction · hp
 
