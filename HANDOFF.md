@@ -1,6 +1,6 @@
-# Homepage FAQ · Felix
+# Homepage FAQ ready for visual review · Felix released
 
-Felix heartbeat 2026-11-30T02:42:18Z, claim expires 2026-11-30T03:12:18Z. Draft PR #44 tracks issue #36 from `a21fc24`. The FAQ uses five verified bilingual answers. Local tests passed eight language/width combinations, keyboard and touch, motion settings, link and Back navigation, 16 FAQ axe scans and the public regression checks. The viewport polish and recording are ready. NEXT STEP: run the exact refined runtime on the Cloudflare preview and commit the evidence for owner review.
+Felix released the claim at 2026-11-30T02:45:28Z. Draft PR #44 tracks issue #36 from `a21fc24`. Verified runtime `469badc` on Cloudflare. Chromium passed eight EN/ES layouts, native keyboard and touch, measured expansion and collapse, reduced motion, 16 FAQ axe scans, 103 ordered gallery photos and all 14 navigation routes at two viewports. [Preview, media and test results](docs/oaktown-signature/homepage-faq/README.md). NEXT STEP: owner opens the Cloudflare preview below Lobster Nirvana and approves the FAQ visuals in issue #36.
 
 # Property detail cleanup release · Ravi
 
