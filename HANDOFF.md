@@ -1,6 +1,6 @@
 # Darker homepage navigation · hp
 
-Owner approved existing 40% veil and requested darker logo and lettering. Base `6088aa15f745d30a08d81cc2db9019104cdde695`. Claim 2026-11-30T16:27:30.316Z, expires 2026-11-30T16:57:30.316Z. Preserve the veil, logo artwork, navigation behavior and other surfaces. NEXT STEP: improve foreground contrast and verify source scope.
+Owner approved the existing 40% veil and requested darker logo and lettering. Draft PR #55 from `6088aa1`. Added homepage sky-surface foreground-only CSS: deep forest ink #102018, logo brightness .55 and full opacity, 600-weight navigation and utility labels with subtle light edge contrast. Original artwork and background gradient unchanged, as are all other routes. Source scope and gradient preservation verified; rendered contrast and browser checks pending. Claim released. NEXT STEP: visual/release approval and production verification.
 
 # Homepage header veil — 40 percent · hp
 
