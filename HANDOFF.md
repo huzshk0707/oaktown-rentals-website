@@ -1,3 +1,7 @@
+# Final masthead polish · hp
+
+Owner approved the live #56 forest-green masthead and explicitly authorized production release of the refinements. PR #57 from `2b87d74`: desktop type clamp 17/1.24vw/22 → 18/1.36vw/24; desktop gap 18/2.4vw/48 → 20/2.6vw/52; masthead radius 8→12px. All other CSS unchanged, including logo artwork, hero, mobile menu, veil and interior header. Exact reverse-diff source check passed; hosted visual and responsive fit checks remain pending. Claim released. NEXT STEP: merge approved scoped changes and verify live header in both languages, especially near desktop breakpoint.
+
 # Homepage navigation · Felix
 
 Draft [PR #56](https://github.com/huzshk0707/oaktown-rentals-website/pull/56) uses `felix/homepage-navigation` from production `c3ab002`. Felix claimed the branch at 18:00 UTC on November 30, 2026. Ownership checkpoint `8bb7c42`. Runtime checkpoint `8a665fa` was pushed and verified. Felix released the claim at 18:09 UTC.

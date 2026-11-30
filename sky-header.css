@@ -407,7 +407,7 @@ body.rental-site:has(.signature-home .cinematic-hero) .site-header.sky-header[da
     z-index: -1;
     inset: 6px var(--masthead-inset);
     border: 1px solid #cfc5a76b;
-    border-radius: 8px;
+    border-radius: 12px;
     background: linear-gradient(100deg, #10392df8, #092a20ed);
   }
   & .wordmark .brand-logo {
@@ -435,7 +435,8 @@ body.rental-site:has(.signature-home .cinematic-hero) .site-header.sky-header[da
     border-radius: 5px;
   }
   @media (min-width: 961px) {
-    & .sky-navigation { gap: clamp(18px, 2.4vw, 48px); }
+    & .sky-navigation { gap: clamp(20px, 2.6vw, 52px); }
+    & .sky-navigation :is(summary, .sky-nav-link) { font-size: clamp(18px, 1.36vw, 24px); }
     & .sky-navigation summary .icon { margin-inline-start: 3px; }
   }
   @media (max-width: 960px) {
