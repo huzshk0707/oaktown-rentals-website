@@ -1,6 +1,6 @@
 # Homepage FAQ · Felix
 
-Felix heartbeat 2026-11-30T02:37:18Z, claim expires 2026-11-30T03:07:18Z. Draft PR #44 tracks issue #36 from `a21fc24`. The new homepage section reuses five verified answers and the dedicated FAQ route. Native grouped disclosures use the existing site motion preference. NEXT STEP: finish Chromium layout, keyboard, motion, navigation and accessibility checks, then save screenshots and the interaction recording for visual approval.
+Felix heartbeat 2026-11-30T02:42:18Z, claim expires 2026-11-30T03:12:18Z. Draft PR #44 tracks issue #36 from `a21fc24`. The FAQ uses five verified bilingual answers. Local tests passed eight language/width combinations, keyboard and touch, motion settings, link and Back navigation, 16 FAQ axe scans and the public regression checks. The viewport polish and recording are ready. NEXT STEP: run the exact refined runtime on the Cloudflare preview and commit the evidence for owner review.
 
 # Property detail cleanup release · Ravi
 

@@ -80,7 +80,9 @@ async function checkLayout(browser, width, language) {
     if (width <= 820) {
       await questions.nth(2).tap();
       assert.equal(await opened.count(), 1);
-      if (evidence && width === 390 && language === 'es') await faq.screenshot({ path: join(evidence, 'mobile-faq-es.jpg'), quality: 90 });
+      if (evidence && width === 390) {
+        await faq.screenshot({ path: join(evidence, `mobile-faq-${language}.jpg`), quality: 90 });
+      }
       await questions.nth(2).tap();
       assert.equal(await opened.count(), 0);
     }
