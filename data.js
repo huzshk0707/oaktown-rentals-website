@@ -345,16 +345,16 @@ window.OAKTOWN_DATA = {
     },
     {
       slug: '8008-troutwood-ct', name: '8008 Troutwood Ct', neighborhood: 'Fern Creek', city: 'Louisville, KY 40291',
-      rent: null, deposit: null, bedrooms: null, bathrooms: null, imageKey: 'troutwood', availability: 'coming_soon',
+      rent: null, deposit: null, bedrooms: 4, bathrooms: 2, squareFootage: 1694, imageKey: 'troutwood', availability: 'coming_soon',
       hideRent: true, contactOnly: true,
       label: 'A new addition to the collection', labelEs: 'Una nueva incorporación a la colección',
-      summary: 'Renovations underway. Contact Oaktown for updates.',
-      summaryEs: 'Renovaciones en curso. Contacta con Oaktown para conocer las novedades.',
-      description: ['This Louisville home is undergoing renovations in preparation for its next residents. Contact Oaktown for updates as the work progresses.'],
-      descriptionEs: ['Esta casa en Louisville está en proceso de renovación para sus próximos residentes. Contacta con Oaktown para conocer las novedades.'],
+      summary: 'Four-bedroom, two-bathroom home with 1,694 square feet. Renovations underway. Contact Oaktown for updates.',
+      summaryEs: 'Casa de cuatro dormitorios y dos baños con 1.694 pies cuadrados. Renovaciones en curso. Contacta con Oaktown para conocer las novedades.',
+      description: ['This four-bedroom, two-bathroom Louisville home measures 1,694 square feet and is undergoing renovations in preparation for its next residents. Contact Oaktown for updates as the work progresses.'],
+      descriptionEs: ['Esta casa en Louisville, de cuatro dormitorios, dos baños y 1.694 pies cuadrados, está en proceso de renovación para sus próximos residentes. Contacta con Oaktown para conocer las novedades.'],
       features: ['Renovations underway'], featuresEs: ['Renovaciones en curso'],
-      terms: ['Contact Oaktown for updates. Rental terms and final configuration are not yet confirmed.'],
-      termsEs: ['Contacta con Oaktown para conocer las novedades. Las condiciones y la distribución final aún no están confirmadas.'],
+      terms: ['Contact Oaktown for updates. Rent, deposit and other rental terms are not yet confirmed.'],
+      termsEs: ['Contacta con Oaktown para conocer las novedades. El alquiler, el depósito y otras condiciones del contrato aún no están confirmados.'],
       sourceUrl: 'https://www.zillow.com/homedetails/8008-Troutwood-Ct-Louisville-KY-40291/73650528_zpid/'
     }
   ]
