@@ -1,9 +1,16 @@
+# Contact page redesign
+
+- [x] Owner approved dedicated bilingual Contact design and release.
+- [x] Implement text, call, email, mailing address, quick links and property SMS picker; existing property detail contact panels unchanged.
+- [x] Verify actual renderer and SMS handler against six catalogue properties in EN/ES; preserve source test.
+- [ ] Confirm hosted preview and live production browser smoke test.
+
 # Community page redesign
 
 - [x] Confirm the homepage FAQ in production and branch from `94ed42d`.
 - [x] Redesign the bilingual Community page with six photographic neighborhood cards, direct filter links and six verified resources. [Draft PR #45](https://github.com/huzshk0707/oaktown-rentals-website/pull/45) · [Photo and fact sources](docs/oaktown-signature/community/PHOTOGRAPHY.md)
 - [ ] Record hosted browser regressions and desktop/mobile review media.
-- [ ] Owner reviews the isolated preview and gives visual approval in PR #45.
+- [x] Owner confirmed the Community redesign live and visually approved PR #45.
 
 # Homepage FAQ
 

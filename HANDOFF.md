@@ -1,3 +1,7 @@
+# Contact page redesign · hp
+
+Owner confirmed Community #45 live and approved Contact production release. Base `686d9cc`, rollback same. Dedicated Contact layout and bilingual links implemented; property detail contact panel unchanged. Actual renderer and delegated change handler tested in memory against all six source listings in EN/ES (46 assertions passed); full app.js syntax compiled. Test file: `node --test tests/contact-route.test.cjs`. Hosted browser/visual/a11y checks blocked by network DNS in this environment; no production smoke test claimed. NEXT STEP: confirm exact preview deployment and release approved scope; verify live route afterward. CMS #39 and booking #38 untouched.
+
 # Community page redesign · Felix
 
 Felix heartbeat 2026-11-30T04:34:28Z, claim expires 2026-11-30T05:04:28Z. Draft PR #45 from `felix/community-redesign` to `main` at base `94ed42d`. Live FAQ #44 passed eight bilingual layouts and 16 axe scans. Local Community Chromium passed eight layouts, eight axe scans, twelve card-link journeys, nine asset hashes and both motion preferences. The 14-route navigation check passed on desktop and mobile. The review adjusted the hero caption and photo crops and added [photo and fact provenance](docs/oaktown-signature/community/PHOTOGRAPHY.md). NEXT STEP: check the new runtime on the hosted draft and save final review media and gallery verification in `docs/oaktown-signature/community/`.

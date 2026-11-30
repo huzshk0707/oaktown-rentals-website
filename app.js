@@ -168,7 +168,25 @@
     const options=key=>[...new Set(P.map(p=>p[key]).filter(n=>Number.isFinite(n)))].sort((a,b)=>a-b).map(n=>`<option value="${n}" ${(key==='bedrooms'?selectedBedrooms:selectedBathrooms)===String(n)?'selected':''}>${n}+ ${t(key)}</option>`).join('');
     return `<form class="signature-search" id="home-search" aria-label="${t('searchHomes')}"><div class="search-fields"><label><span>${t('neighborhood')}</span><select name="neighborhood"><option value="All">${t('anyNeighborhood')}</option>${[...new Set(P.map(p=>p.neighborhood))].map(n=>`<option value="${n}" ${n===selectedFilter?'selected':''}>${n}</option>`).join('')}</select></label><label><span>${t('bedrooms')}</span><select name="bedrooms"><option value="">${t('any')}</option>${options('bedrooms')}</select></label><label><span>${t('bathrooms')}</span><select name="bathrooms"><option value="">${t('any')}</option>${options('bathrooms')}</select></label></div><div class="search-actions"><button class="signature-button" type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>${t('searchHomes')}</button><button class="reset-filters" type="reset">${t('resetFilters')}</button></div></form>`;
   }
+  function renderContactPage(data, properties, language, inquiry) {
+  const es=language==='es';
+  const copy=es?{
+    eyebrow:'ESTAMOS PARA AYUDARTE',title:'Tu próxima etapa',accent:'comienza aquí.',intro:'¿Tienes preguntas sobre una vivienda, una visita o una solicitud? Ponte en contacto con nuestro equipo.',
+    text:'Escríbenos',preferred:'Método de contacto preferido',call:'Llámanos',email:'Envíanos un correo',address:'Dirección postal',help:'¿Cómo podemos ayudarte?',find:'Encontrar una vivienda',show:'Solicitar una visita',apply:'Solicitar una vivienda',faq:'Preguntas frecuentes',choose:'Selecciona una vivienda',any:'Consulta general',hint:'Abre tu aplicación de mensajes con un texto preparado. Puedes revisarlo antes de enviarlo.',send:'Abrir mensaje'
+  }:{
+    eyebrow:'WE’RE HERE TO HELP',title:'Your next chapter',accent:'starts here.',intro:'Have a question about a home, showing or application? Get in touch with our team.',
+    text:'Text our team',preferred:'Preferred contact method',call:'Call us',email:'Email us',address:'Mailing address',help:'How can we help?',find:'Find a rental home',show:'Request a showing',apply:'Apply for a home',faq:'Frequently asked questions',choose:'Select a home',any:'General inquiry',hint:'Open your messaging app with a prepared text. You can review it before sending.',send:'Open text message'
+  };
+  const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const sms='sms:'+data.phoneHref.replace(/^tel:/,'');
+  const icons={message:'<path d="M20 11.5a8 8 0 0 1-8 8H4l2-4a8 8 0 1 1 14-4Z"/>',phone:'<path d="M7 3H4a1 1 0 0 0-1 1c0 9 7 16 16 16a1 1 0 0 0 1-1v-3l-5-2-2 2a13 13 0 0 1-5-5l2-2-3-6Z"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',arrow:'<path d="M4 12h16m-6-6 6 6-6 6"/>',external:'<path d="M6 18 18 6M6 6h12v12"/>'};
+  const icon=name=>'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+icons[name]+'</svg>';
+  const tile=(href,name,detail,symbol,primary=false)=>`<a class="contact-route-tile${primary?' contact-route-primary':''}" href="${esc(href)}">${icon(symbol)}<span><strong>${esc(name)}</strong><small>${esc(detail)}</small></span>${icon('external')}</a>`;
+  const row=(href,label,external=false)=>`<a class="contact-route-link" href="${esc(href)}"${external?' target="_blank" rel="noopener noreferrer"':''}>${esc(label)}${icon(external?'external':'arrow')}</a>`;
+  return `<section id="contact" class="resource-intro contact-route-opening" aria-labelledby="contact-route-title"><div class="contact-route-frame contact-route-grid"><div class="contact-route-copy"><p class="eyebrow">${copy.eyebrow}</p><h1 id="contact-route-title">${copy.title} <em>${copy.accent}</em></h1><p>${copy.intro}</p></div><div class="contact-route-methods">${tile(sms,copy.text,data.phoneDisplay+' · '+copy.preferred,'message',true)}${tile(data.phoneHref,copy.call,data.phoneDisplay,'phone')}${tile('mailto:'+data.email,copy.email,data.email,'mail')}<p class="contact-route-address"><strong>${copy.address}</strong><br>${esc(data.mailingAddress)}</p></div></div></section><section class="contact-route-help" aria-labelledby="contact-route-help-title"><div class="contact-route-frame contact-route-grid"><h2 id="contact-route-help-title">${copy.help}</h2><div class="contact-route-links">${row('#homes',copy.find)}<details class="contact-route-showing"><summary>${copy.show}${icon('arrow')}</summary><div class="contact-route-picker"><label for="contact-property">${copy.choose}</label><select id="contact-property" data-contact-property><option value="">${copy.any}</option>${properties.map(p=>`<option value="${esc(p.slug)}">${esc(p.name)}</option>`).join('')}</select><p>${copy.hint}</p><a class="contact-route-send" data-contact-send href="${esc(sms)}">${copy.send}${icon('arrow')}</a></div></details>${row(data.applicationUrl,copy.apply,true)}${row('#faq',copy.faq)}</div></div></section>`;
+}
   function resourcePage(section) {
+    if(section==='contact')return renderContactPage(DATA,P,language,showingUrl);
     if(section==='community')return window.OaktownCommunity.render(language);
     return `<div class="resource-intro"><a class="back-link" href="#">${arrow} ${t('backHome')}</a><h1>${t(section==='faq'?'navFaq':'contact')}</h1></div>${section==='faq'?faqSection():contactSection()}`;
   }
@@ -574,6 +592,12 @@
   if(!skyHeader)menu.addEventListener('click',()=>{const isOpening=mobileNav.hidden;mobileNav.hidden=!isOpening;menu.setAttribute('aria-expanded',String(isOpening));menu.setAttribute('aria-label',t(isOpening?'closeMenu':'openMenu'));});
   if(!skyHeader)mobileNav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
   langButton.addEventListener('click',()=>{routeGeneration++;activeTransition?.skipTransition();clearTransitionNames();language=language==='en'?'es':'en';if(privatePreview)privatePreview.language=language;else try{localStorage.setItem('oaktown-language',language);}catch{}draw(true)});
+  app.addEventListener('change',e=>{
+    if(!e.target.matches('[data-contact-property]'))return;
+    const property=P.find(p=>p.slug===e.target.value);
+    const link=app.querySelector('[data-contact-send]');
+    if(link)link.href=property?showingUrl(property):'sms:'+DATA.phoneHref.replace(/^tel:/,'');
+  });
   app.addEventListener('submit',e=>{
     if(e.target.id!=='home-search')return;
     e.preventDefault();const values=new FormData(e.target);
