@@ -47,8 +47,9 @@ test('reconcile six exact listings with private drafts and an atomic stale-expor
     const published=await (await h.app.fetch(new Request('https://site.example/api/properties'),h.env)).json();
     const catalogue=candidateCatalogue();
     assert.deepEqual(published,{mode:'database',properties:catalogue.records});
-    assert.equal(catalogue.media.length,39);
-    assert.equal(published.properties.flatMap(record=>record.photos).length,54);
+    assert.equal(catalogue.media.length,103);
+    assert.equal(new Set(catalogue.media.map(photo=>photo.thumbnail?.url)).size,103);
+    assert.deepEqual(published.properties.map(record=>record.photos.length),[19,17,9,15,8,35]);
     assert.ok(!JSON.stringify(published).includes('Unpublished staff wording'));
     h.env.PUBLIC_CATALOGUE_SOURCE='file';
     assert.deepEqual(await (await h.app.fetch(new Request('https://site.example/api/properties'),h.env)).json(),{mode:'file'});
@@ -68,9 +69,11 @@ test('validate inquiry-only terms and map repository photos to their owning list
   try {
     assert.equal(sloemer.squareFootage,1400);
     assert.equal(sloemer.rent,null);
-    assert.ok(troutwood.contactOnly && troutwood.hideRent && troutwood.photoPending);
+    assert.ok(troutwood.contactOnly && troutwood.hideRent);
+    assert.equal(troutwood.photoPending,undefined);
+    assert.equal(troutwood.photos.length,35);
     assert.equal(troutwood.bedrooms,null);
-    assert.throws(()=>validateProperty({...sloemer,photoPending:false},true),/Photos pending/);
+    assert.throws(()=>validateProperty({...sloemer,photos:[],photoPending:false},true),/Photos pending/);
     assert.throws(()=>validateProperty({...sloemer,rent:0},true),/positive monthly rent/);
     const colonial=catalogue.records[0];
     const local=colonial.photos[0];

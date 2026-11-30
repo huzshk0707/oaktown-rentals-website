@@ -1,4 +1,5 @@
 export const MAX_PHOTO_BYTES = 8 * 1024 * 1024;
+export const MAX_GALLERY_PHOTOS = 40;
 export const MAX_JSON_BYTES = 128 * 1024;
 export function fail(message, status = 400) { throw Object.assign(new Error(message), { status }); }
 export function isCataloguePhoto(url, slug) {
@@ -51,7 +52,7 @@ export function validateProperty(input, publishing = false) {
   out.availability = input.availability;
   out.sourceUrl = text('sourceUrl', 2048);
   if (out.sourceUrl && !safeExternalUrl(out.sourceUrl)) fail('The listing link must use HTTPS.');
-  if (!Array.isArray(input.photos) || input.photos.length > 20) fail('Use at most 20 photos.');
+  if (!Array.isArray(input.photos) || input.photos.length > MAX_GALLERY_PHOTOS) fail(`Use at most ${MAX_GALLERY_PHOTOS} photos.`);
   out.photos = input.photos.map(photo => {
     if (!photo || typeof photo.url !== 'string' || typeof photo.alt !== 'string' || photo.alt.length > 300) fail('Check each photo and caption.');
     const url = photo.url;

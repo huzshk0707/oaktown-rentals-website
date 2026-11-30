@@ -1,6 +1,6 @@
 # Refresh CMS rehearsal and property detail cleanup · Ravi
 
-Ravi heartbeat 2026-11-30T01:06:42Z, claim expires 2026-11-30T01:36:42Z. Draft PR #39 is synced with production foundation `0a959ea`. Both handoff histories and the exact PR #42 gallery ordering are retained. NEXT STEP: commit the independent property recommendations removal, then test 103-photo CMS staging parity.
+Ravi heartbeat 2026-11-30T01:27:38Z, claim expires 2026-11-30T01:57:38Z. Draft PR #39 based on `0a959ea`. Independent frontend commit `64c36a4` removes recommendations on all six rental detail routes. The CMS rehearsal verified 103 photo selections and thumbnails, 40-photo capacity, a 36-photo private preview, and 35-photo save/publish parity on Troutwood. Local D1 wrote six rows, preserved the private draft, and wrote zero on retry. NEXT STEP: record complete local and hosted regressions, update the production acceptance and rollback steps, and verify the final draft checkpoint.
 
 # CMS rehearsal complete · Ravi released
 

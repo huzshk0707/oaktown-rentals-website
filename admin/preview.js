@@ -2,6 +2,7 @@
 (() => {
   'use strict';
   let parentOrigin = '', authenticated = false, target = null, pending = null, update = null;
+  let maxGalleryPhotos = 20;
   let resolveFirst;
   const first = new Promise(resolve => { resolveFirst = resolve; });
   const escape = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
@@ -41,7 +42,9 @@
     property.availability=['available','coming_soon','rented'].includes(input.availability)?input.availability:'unknown';
     property.sourceUrl='';
     try { const source=new URL(input.sourceUrl);if(source.protocol==='https:'&&!source.username&&!source.password&&!source.hash)property.sourceUrl=escape(source.href); } catch {}
-    const photos=(Array.isArray(input.photos)?input.photos:[]).slice(0,20).map(photo=>({url:photographURL(photo?.url,input.slug),alt:escape(typeof photo?.alt==='string'?photo.alt.slice(0,300):'')})).filter(photo=>photo.url);
+    const gallery = Array.isArray(input.photos) ? input.photos : [];
+    if (gallery.length > maxGalleryPhotos) throw new Error(`A property can have at most ${maxGalleryPhotos} photos.`);
+    const photos=gallery.map(photo=>({url:photographURL(photo?.url,input.slug),alt:escape(typeof photo?.alt==='string'?photo.alt.slice(0,300):'')})).filter(photo=>photo.url);
     return {property,photos};
   }
   function apply(message) {
@@ -91,7 +94,7 @@
     try {
       const response=await fetch('/api/admin/session',{credentials:'same-origin',cache:'no-store',redirect:'error'});
       if(!response.ok||!response.headers.get('Content-Type')?.includes('application/json'))throw new Error('Sign in again, then reopen the private preview.');
-      await response.json();authenticated=true;
+      const session=await response.json();maxGalleryPhotos=session.maxGalleryPhotos??maxGalleryPhotos;authenticated=true;
       post({type:'oaktown-preview-ready'});
     } catch { failure('Sign in again, then reopen the private preview.'); }
   })();

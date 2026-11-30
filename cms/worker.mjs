@@ -1,5 +1,5 @@
 import { authenticate } from './auth.mjs';
-import { validateProperty, isCataloguePhoto, imageType, fail, MAX_JSON_BYTES, MAX_PHOTO_BYTES } from './model.mjs';
+import { validateProperty, isCataloguePhoto, imageType, fail, MAX_JSON_BYTES, MAX_PHOTO_BYTES, MAX_GALLERY_PHOTOS } from './model.mjs';
 
 const json = (value, status = 200) => new Response(JSON.stringify(value), { status, headers: { 'Content-Type':'application/json; charset=utf-8', 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff' } });
 const idPattern = /^[a-zA-Z0-9-]{1,100}$/;
@@ -48,7 +48,7 @@ async function mutate(db, statement, actor, id, action, now) {
 async function adminAPI(request, env, actor, path) {
   const db = env.DB;
   const origin = new URL(request.url).origin;
-  if (path === '/api/admin/session' && request.method==='GET') return json({ email:actor, photosEnabled:!!env.PHOTOS, catalogueMode:catalogueMode(env) });
+  if (path === '/api/admin/session' && request.method==='GET') return json({ email:actor, photosEnabled:!!env.PHOTOS, catalogueMode:catalogueMode(env), maxGalleryPhotos:MAX_GALLERY_PHOTOS });
   if (path === '/api/admin/properties') {
     if (request.method==='GET') {
       const rows = await db.prepare('SELECT * FROM properties ORDER BY updated_at DESC, id').all();

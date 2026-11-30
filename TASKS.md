@@ -3,6 +3,9 @@
 - [x] Verify the live Signature file catalogue and rehearse the exact six records in isolated CMS storage. [Draft PR #39](https://github.com/huzshk0707/oaktown-rentals-website/pull/39)
 - [x] Verify EN/ES render and gallery parity, Leslie’s desktop and mobile workflow, private draft preservation and the guarded reconciliation.
 - [x] Diagnose the public custom-domain admin response and record the migration and rollback procedure. [CMS report](docs/cms-integration/README.md)
+- [x] Refresh draft PR #39 from PR #42 and rehearse all 103 approved photos and thumbnails in file and database mode.
+- [x] Save, preview and publish Troutwood’s 35-photo gallery in staging using the updated 40-photo limit.
+- [x] Remove rental detail recommendations in independent commit `64c36a4` and check all six routes in English and Spanish.
 - [ ] Review a fresh authorized D1 export and current Access route configuration. Leslie completes a real email-code sign-in. [Production procedure](docs/cms-integration/PRODUCTION.md)
 - [ ] After explicit approval, apply the reviewed reconciliation and switch the live catalogue source.
 

@@ -19,15 +19,21 @@ export function candidateCatalogue() {
   const context = { window: {} };
   const source = readFileSync(new URL('../data.js',import.meta.url),'utf8');
   runInNewContext(source,context,{timeout:1000});
-  const { properties, images } = JSON.parse(JSON.stringify(context.window.OAKTOWN_DATA));
+  const { properties, images, photoThumbnails } = JSON.parse(JSON.stringify(context.window.OAKTOWN_DATA));
   const media = [];
   const records = properties.map((record,catalogueOrder) => {
     const urls = images[record.imageKey];
     if (!Array.isArray(urls)) throw new Error(`Missing gallery for ${record.slug}`);
     urls.forEach((url,index) => {
       if (!isCataloguePhoto(url,record.slug)) return;
-      const bytes = readFileSync(new URL('..'+url,import.meta.url));
-      media.push({slug:record.slug,position:index+1,url,sha256:hash(bytes)});
+      const sha256 = hash(readFileSync(new URL('..'+url,import.meta.url)));
+      const thumbnailUrl = photoThumbnails?.[url];
+      const entry = {slug:record.slug,position:index+1,url,sha256};
+      if (thumbnailUrl) {
+        if (!isCataloguePhoto(thumbnailUrl,record.slug)) throw new Error(`Invalid thumbnail for ${url}`);
+        entry.thumbnail = {url:thumbnailUrl,sha256:hash(readFileSync(new URL('..'+thumbnailUrl,import.meta.url)))};
+      }
+      media.push(entry);
     });
     return validateProperty({
       ...record,catalogueOrder,availability:record.availability || 'unknown',

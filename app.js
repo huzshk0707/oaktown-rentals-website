@@ -201,7 +201,7 @@
   }
   function detailPage(p, startPhoto=0) {
     const image = photo(p,startPhoto);
-    const showPhotoHistory = image && p.imageKey === 'smallboat';
+    const showPhotoHistory = image && p.slug === '4005-smallboat-ct';
     const known = n=>typeof n==='number'&&Number.isFinite(n);
     const action=p.contactOnly?(language==='es'?'Consultar novedades':'Contact for Updates'):t('requestShowing');
     const cardAction=p.contactOnly?action:t('availability');

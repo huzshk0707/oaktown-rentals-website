@@ -8,6 +8,7 @@ const numberFields = ['rent','deposit','bedrooms','bathrooms','squareFootage'];
 const listingOptions = ['contactOnly','hideRent','photoPending'];
 const arrays = ['description','descriptionEs','features','featuresEs','terms','termsEs'];
 let records = [], current = null, photos = [], dirty = false, busy = false, photosEnabled = false, fileMode = false;
+let maxGalleryPhotos = 20;
 const money = n => n == null ? 'Confirm with us' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n);
 const escape = text => String(text ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const photoSource = url => url.startsWith('/media/') ? '/api/admin'+url : url;
@@ -194,7 +195,7 @@ async function uploadItems(items){
     let completed=0;
     for(const item of items){
       if(!item.file||item.status==='complete')continue;
-      if(photos.length>=20){item.status='failed';item.error='A property can have at most 20 photos.';continue;}
+      if(photos.length>=maxGalleryPhotos){item.status='failed';item.error=`A property can have at most ${maxGalleryPhotos} photos.`;continue;}
       if(item.file.size>8*1024*1024){item.status='failed';item.error='Choose a photo smaller than 8 MB.';continue;}
       if(!['image/jpeg','image/png','image/webp'].includes(item.file.type)){item.status='failed';item.error='Choose a JPG, PNG or WebP photo. Convert iPhone HEIC photos before uploading.';continue;}
       item.status='uploading';item.error='';renderQueue();notice(`Uploading ${item.name}…`);
@@ -255,7 +256,7 @@ photoList.addEventListener('click',event=>{
 });
 $('#photo-upload').addEventListener('change',()=>{
   const files=[...$('#photo-upload').files];$('#photo-upload').value='';if(!files.length||busy)return;
-  if(files.length+photos.length+uploadQueue.filter(item=>item.status!=='complete').length>20){notice('A property can have at most 20 photos, including queued uploads.',true);return;}
+  if(files.length+photos.length+uploadQueue.filter(item=>item.status!=='complete').length>maxGalleryPhotos){notice(`A property can have at most ${maxGalleryPhotos} photos, including queued uploads.`,true);return;}
   const items=files.map(file=>({id:String(++uploadSequence),file,name:file.name,status:'pending',error:''}));uploadQueue.push(...items);renderQueue();updateEditorState();uploadItems(items);
 });
 $('#upload-queue').addEventListener('click',event=>{
@@ -285,4 +286,4 @@ $('#close-preview').addEventListener('click',()=>$('#preview-dialog').close());
 $('#preview-dialog').addEventListener('close',()=>{previewGeneration++;clearTimeout(previewTimeout);previewProperty=null;previewReady=false;previewRequest=null;$('#preview-frame').srcdoc='';$('#preview-content').textContent='';});
 document.addEventListener('error',event=>{if(event.target instanceof HTMLImageElement)event.target.setAttribute('data-failed','');},true);
 window.addEventListener('beforeunload',event=>{if(dirty||uploadQueue.some(item=>item.status!=='complete')){event.preventDefault();event.returnValue='';}});
-try{const session=await api('/session');photosEnabled=session.photosEnabled;fileMode=session.catalogueMode==='file';$('#catalogue-mode').hidden=!fileMode;if(fileMode)$('#publish-instructions').textContent='This version will be saved as the published CMS snapshot. The public site currently reads the file catalogue.';$('#account-email').textContent=session.email;await refresh();$('#collection').hidden=false;$('#new-property').disabled=false;notice(photosEnabled?'':'Photo uploads will be available once photo storage is connected.');}catch(error){$('#account-email').textContent='Sign-in required';notice(error.message,true);}
+try{const session=await api('/session');photosEnabled=session.photosEnabled;maxGalleryPhotos=session.maxGalleryPhotos??maxGalleryPhotos;$('#photo-limit').textContent=` · ${maxGalleryPhotos} photos per property.`;fileMode=session.catalogueMode==='file';$('#catalogue-mode').hidden=!fileMode;if(fileMode)$('#publish-instructions').textContent='This version will be saved as the published CMS snapshot. The public site currently reads the file catalogue.';$('#account-email').textContent=session.email;await refresh();$('#collection').hidden=false;$('#new-property').disabled=false;notice(photosEnabled?'':'Photo uploads will be available once photo storage is connected.');}catch(error){$('#account-email').textContent='Sign-in required';notice(error.message,true);}

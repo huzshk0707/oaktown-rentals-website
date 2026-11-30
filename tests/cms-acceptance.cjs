@@ -20,14 +20,21 @@ async function catalogueParity(browser, stage, file, records, media) {
   const publicData = await (await fetch(stage.base+'/api/properties')).json();
   assert.deepEqual(publicData,{mode:'database',properties:records});
   assert.deepEqual(await (await fetch(file.base+'/api/properties')).json(),{mode:'file'});
+  const thumbnails = new Map();
   for (const photo of media) {
-    const response = await fetch(stage.base+photo.url);
-    assert.equal(response.status,200);
-    assert.equal(checksum(Buffer.from(await response.arrayBuffer())),photo.sha256);
+    assert.ok(photo.thumbnail,photo.url+' has a catalogue thumbnail');
+    thumbnails.set(photo.url,photo.thumbnail.url);
+    for (const asset of [photo,photo.thumbnail]) {
+      const response = await fetch(stage.base+asset.url);
+      assert.equal(response.status,200);
+      assert.equal(checksum(Buffer.from(await response.arrayBuffer())),asset.sha256,asset.url);
+    }
   }
   const thumbCount = records.reduce((sum,row)=>sum+row.photos.length,0);
-  assert.equal(thumbCount,54);
-  for (const [language,width] of [['en',1440],['es',390]]) {
+  assert.equal(thumbCount,103);
+  assert.equal(new Set(thumbnails.values()).size,thumbCount);
+  const layouts = [['en',1440],['es',1440],['en',390],['es',390]];
+  for (const [language,width] of layouts) {
     const context = await browser.newContext({viewport:{width,height:900},hasTouch:width<500,reducedMotion:'reduce'});
     try {
       await context.addInitScript(lang=>localStorage.setItem('oaktown-language',lang),language);
@@ -57,14 +64,16 @@ async function catalogueParity(browser, stage, file, records, media) {
           gallery:[...document.querySelectorAll('[data-gallery-index] img')].map(img=>[img.getAttribute('src'),img.getAttribute('alt')]),
           pending:!!document.querySelector('.listing-photo-pending'),
         }));
-        assert.deepEqual(await detail(candidate),await detail(baseline),language+' '+property.slug);
+        const rendered = await detail(candidate);
+        assert.deepEqual(rendered,await detail(baseline),language+' '+property.slug);
+        assert.deepEqual(rendered.gallery.map(([src])=>src),property.photos.map(({url})=>thumbnails.get(url)),property.slug+' thumbnail order');
         assert.equal(await candidate.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
         assert.equal(await candidate.locator('[data-gallery-index]').count(),property.photos.length);
         if(property.contactOnly) {
           assert.equal(await candidate.locator('.detail-actions a').count(),0);
           assert.equal(await candidate.locator('[data-application-link]').isVisible(),false);
         }
-        if (language==='en') {
+        if (language==='en' && width===1440) {
           for (const [index,photo] of property.photos.entries()) {
             const url = new URL(photo.url,stage.base).href.split('?')[0];
             await candidate.locator('[data-gallery-index]').nth(index).click();
@@ -77,7 +86,41 @@ async function catalogueParity(browser, stage, file, records, media) {
       }
     } finally {await context.close();}
   }
-  return {listings:records.length,orderedGallerySelections:thumbCount,localMediaHashes:media.length,renderedParity:['1440px English','390px Spanish']};
+  return {listings:records.length,orderedGallerySelections:thumbCount,localMediaHashes:media.length,thumbnailHashes:thumbnails.size,renderedParity:layouts};
+}
+
+async function verifyLargeGallery(page, preview, stage, live, original) {
+  const before = await live();
+  await panel(page,'photos');
+  assert.match(await page.locator('#photo-limit').textContent(),/40 photos/);
+  assert.equal(await page.locator('.photo-card').count(),35);
+  await capture(page,'desktop-troutwood-photo-editor');
+
+  const sample = readFileSync(join(__dirname,'../assets/properties/115-colonial-drive/01.jpg'));
+  const uploads = Array.from({length:6},(_,index)=>({name:`capacity-${index+1}.jpg`,mimeType:'image/jpeg',buffer:sample}));
+  const objectCount=stage.env.PHOTOS.objects.size;
+  await page.locator('#photo-upload').setInputFiles(uploads);
+  await notice(page,'at most 40 photos');
+  assert.equal(stage.env.PHOTOS.objects.size,objectCount);
+  assert.equal(await page.locator('.photo-card').count(),35);
+
+  await page.locator('#photo-upload').setInputFiles(uploads[0]);
+  await notice(page,'Photos uploaded privately');
+  await page.locator('[data-caption="35"]').fill('Disposable upload to test the gallery limit');
+  await page.locator('#save').click();
+  await notice(page,'Draft saved');
+  assert.deepEqual(await live(),before);
+  const privateUrl = (await page.locator('#photo-list img').last().getAttribute('src')).replace('/api/admin','');
+  assert.equal((await fetch(stage.base+privateUrl)).status,404);
+  await page.locator('#preview').click();
+  await preview.locator('[data-gallery-index="35"]').waitFor();
+  assert.equal(await preview.locator('[data-gallery-index]').count(),36);
+  await page.getByRole('button',{name:'Close',exact:true}).click();
+
+  await page.locator('[data-remove="35"]').click();
+  await publish(page);
+  const published = (await live()).find(record=>record.slug===original.slug);
+  assert.deepEqual(published,original,'save and publish retain all 35 approved photos in order');
 }
 
 async function adminWorkflow(browser, stage, file) {
@@ -102,17 +145,21 @@ async function adminWorkflow(browser, stage, file) {
     const before=await live();
     const existing=page.locator('.listing').filter({hasText:'8008 Troutwood Ct'});
     await existing.getByRole('button',{name:'Edit listing'}).click();
+    const preview=page.frameLocator('#preview-frame');
     for(const field of ['rent','deposit','bedrooms','bathrooms']) assert.equal(await page.locator(`[name="${field}"]`).inputValue(),'');
     await page.locator('#save').click();
     await notice(page,'Draft saved');
     assert.deepEqual(await live(),before,'saving an imported draft must keep the published catalogue');
     const drafts=await (await context.request.get(stage.base+'/api/admin/properties',{headers:{'X-Test-Admin':'editor@example.com'}})).json();
     const troutwood=drafts.properties.find(row=>row.slug==='8008-troutwood-ct').property;
+    const original=before.find(row=>row.slug==='8008-troutwood-ct');
     assert.equal(troutwood.catalogueOrder,5);
-    assert.ok(troutwood.contactOnly&&troutwood.hideRent&&troutwood.photoPending);
+    assert.ok(troutwood.contactOnly&&troutwood.hideRent);
+    assert.equal(troutwood.photoPending,undefined);
+    assert.deepEqual(troutwood.photos,original.photos);
+    await verifyLargeGallery(page,preview,stage,live,original);
     await page.locator('#back').click();
     await page.locator('.listing').filter({hasText:'115 Colonial Drive'}).getByRole('button',{name:'Preview draft'}).click();
-    const preview=page.frameLocator('#preview-frame');
     await preview.locator('.detail-cover-photo').evaluate(img=>img.decode());
     assert.match(await preview.locator('.detail-cover-photo').getAttribute('src'),/^\/assets\/properties\/115-colonial-drive\//);
     await page.getByRole('button',{name:'Close',exact:true}).click();
@@ -197,7 +244,7 @@ async function adminWorkflow(browser, stage, file) {
     await publicPage.reload();
     await publicPage.locator('.detail-cover-photo').evaluate(img=>img.decode());
     assert.deepEqual(errors,[]);
-    return ['create','private upload and reorder','set primary photo','private preview','publish','edit rent, deposit and availability','draft isolation','archive','republish','public detail checked'];
+    return ['35-photo order preserved after save and publish','private preview of 36 photos','upload queue rejects 41 photos','create','private upload and reorder','set primary photo','private preview','publish','edit rent, deposit and availability','draft isolation','archive','republish','public detail checked'];
   } finally {await context.close();}
 }
 
