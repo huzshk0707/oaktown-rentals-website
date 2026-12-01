@@ -1,3 +1,7 @@
+# Property email inquiries · Felix
+
+PR #59 adds bilingual email drafts beside the property text action using the preferred public email. Owner authorized production release. npm run check and all 12 unit tests passed, universal-nav passed 14 routes at two widths, and the six listings passed at 320 and 1440 px in both languages. Claim released. Next step: merge and verify the live email destinations and messages.
+
 # Universal forest-green masthead · hp
 
 Owner requested the approved inset forest-green header everywhere, including below homepage hero, rental detail pages, Community, Contact, FAQ and Lobster Nirvana. Draft PR #58 from `67902ba`. Generalized exactly the existing masthead rule to both public header surfaces and the three public body classes. The approved gradient, ivory logo, 12px corner radius, serif sizes, spacing, ivory dropdowns and reduced-motion/forced-colors behavior remain unchanged. The surrounding ivory header canvas remains on non-hero routes, preventing page content showing through the margins. Header behavior and vacation local nav unchanged; private admin unaffected. Exact reverse-diff CSS check passed; updated 14-route browser assertions and scroll checks compile but were not executed here. Claim released. NEXT STEP: review/release approval and verify all public routes in browser.

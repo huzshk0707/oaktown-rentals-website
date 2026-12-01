@@ -1,3 +1,7 @@
+# Property inquiries
+
+- [x] Add and test bilingual property-specific email links alongside SMS on all six detail pages (PR #59).
+
 # Universal public masthead
 
 - [x] Extend approved forest-green masthead to all public routes and scroll surfaces; keep existing shared behavior.
