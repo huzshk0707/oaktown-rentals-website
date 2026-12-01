@@ -1,3 +1,7 @@
+# Property email inquiries · Felix
+
+Claimed 2026-12-01 13:51 UTC until 14:21 UTC on felix/property-email from 7bd7685. Next step: add and verify a bilingual email alternative to property SMS inquiries.
+
 # Universal forest-green masthead · hp
 
 Owner requested the approved inset forest-green header everywhere, including below homepage hero, rental detail pages, Community, Contact, FAQ and Lobster Nirvana. Draft PR #58 from `67902ba`. Generalized exactly the existing masthead rule to both public header surfaces and the three public body classes. The approved gradient, ivory logo, 12px corner radius, serif sizes, spacing, ivory dropdowns and reduced-motion/forced-colors behavior remain unchanged. The surrounding ivory header canvas remains on non-hero routes, preventing page content showing through the margins. Header behavior and vacation local nav unchanged; private admin unaffected. Exact reverse-diff CSS check passed; updated 14-route browser assertions and scroll checks compile but were not executed here. Claim released. NEXT STEP: review/release approval and verify all public routes in browser.
