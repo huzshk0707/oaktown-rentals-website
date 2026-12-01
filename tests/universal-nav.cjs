@@ -63,9 +63,16 @@ const application = 'https://oaktownrentalsapplication.fillout.com/95';
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, name);
         if (count !== undefined) {
           assert.equal(await page.locator('[data-gallery-index]').count(), count);
-          assert.equal(await page.locator('.listing-availability a').count(), 1);
+          assert.equal(await page.locator('.listing-availability a[href^="sms:"]').count(), 1);
+          const email = page.locator('.listing-availability a[href^="mailto:"]');
+          assert.equal(await email.isVisible(), true);
+          const destination = new URL(await email.getAttribute('href'));
+          assert.equal(destination.pathname, 'oaktown.rentals10@gmail.com');
+          const message = new URL(await page.locator('.listing-availability a[href^="sms:"]').getAttribute('href')).searchParams.get('body');
+          assert.equal(destination.searchParams.get('body'), message);
+          assert.ok(destination.searchParams.get('subject').startsWith('Inquiry about '));
           assert.equal(await page.locator('.details-bar a[href^="sms:"]').count(), 0);
-          assert.match(await page.locator('.listing-availability a').getAttribute('href'), /^sms:/);
+          assert.match(await page.locator('.listing-availability a[href^="sms:"]').getAttribute('href'), /^sms:/);
           if (count) {
             if (name === '8008-troutwood-ct') {
               assert.equal(await page.locator('.details-bar a').count(), 0);

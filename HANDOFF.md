@@ -1,6 +1,6 @@
 # Property email inquiries · Felix
 
-Claimed 2026-12-01 13:51 UTC until 14:21 UTC on felix/property-email from 7bd7685. Next step: add and verify a bilingual email alternative to property SMS inquiries.
+PR #59 adds bilingual email drafts beside the property text action using the preferred public email. Owner authorized production release. npm run check and all 12 unit tests passed, universal-nav passed 14 routes at two widths, and the six listings passed at 320 and 1440 px in both languages. Claim released. Next step: merge and verify the live email destinations and messages.
 
 # Universal forest-green masthead · hp
 

@@ -151,7 +151,7 @@ const result = { base, hosted, assets: [], properties: [], accessibility: [], er
         if (route.endsWith('troutwood-ct')) {
           assert.equal(await view.locator('.listing-availability .availability-badge').textContent(), language === 'en' ? 'Coming soon' : 'Próximamente');
           assert.doesNotMatch(await view.locator('.listing-intro-copy').innerText(), /2027/);
-          const updates = view.locator('.listing-availability a');
+          const updates = view.locator('.listing-availability a[href^="sms:"]');
           assert.equal((await updates.textContent()).trim(), language === 'en' ? 'Contact for Updates' : 'Consultar novedades');
           assert.equal(await updates.evaluate(el => getComputedStyle(el).borderRadius), '12px');
           assert.equal(await view.locator('.detail-actions a[target=_blank]').count(), 0);
